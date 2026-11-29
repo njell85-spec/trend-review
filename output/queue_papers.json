@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "41707975",
-      "title": "External validation of rules for termination of resuscitation in in-hospital cardiac arrest.",
-      "journal": "Resuscitation",
-      "score": 8.1,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 8.14,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "42184915",
       "title": "Does transthoracic impedance influence termination and recurrence of ventricular fibrillation during impedance-compensated shocks for out-of-hospital cardiac arrest? A retrospective study.",
       "journal": "Resuscitation",
@@ -861,6 +846,22 @@
       },
       "addedAt": "2026-11-14",
       "publishedAt": "2026-11-28"
+    },
+    {
+      "pmid": "41707975",
+      "title": "External validation of rules for termination of resuscitation in in-hospital cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 8.1,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8.14,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-11-29"
     }
   ],
   "rejected": [
@@ -876,9 +877,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "outcome": "published",
-    "publishedId": "42184916"
+    "publishedId": "41707975"
   },
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }
