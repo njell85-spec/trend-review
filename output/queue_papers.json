@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42184915",
-      "title": "Does transthoracic impedance influence termination and recurrence of ventricular fibrillation during impedance-compensated shocks for out-of-hospital cardiac arrest? A retrospective study.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 8.038,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "42203138",
       "title": "Airway management with a supraglottic airway device during resuscitation by basic life support providers: a systematic review.",
       "journal": "Resuscitation",
@@ -862,6 +847,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-11-29"
+    },
+    {
+      "pmid": "42184915",
+      "title": "Does transthoracic impedance influence termination and recurrence of ventricular fibrillation during impedance-compensated shocks for out-of-hospital cardiac arrest? A retrospective study.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8.038,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-11-30"
     }
   ],
   "rejected": [
@@ -877,9 +878,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "outcome": "published",
-    "publishedId": "41707975"
+    "publishedId": "42184915"
   },
-  "updatedAt": "2026-11-29"
+  "updatedAt": "2026-11-30"
 }

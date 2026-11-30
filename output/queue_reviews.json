@@ -1329,23 +1329,6 @@
       "status": "queued"
     },
     {
-      "pmid": "39653416",
-      "title": "Management of pain and sedation in the intensive care unit.",
-      "journal": "BMJ",
-      "score": 6.8,
-      "topic": "general_em_ccm",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "ICU 통증·진정 관리, 중환자 실무 핵심",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "35943569",
       "title": "Extracorporeal carbon dioxide removal for acute respiratory failure: a review of potential indications, clinical practice and open research questions.",
       "journal": "Intensive Care Med",
@@ -16458,6 +16441,82 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "39653416",
+      "title": "Management of pain and sedation in the intensive care unit.",
+      "journal": "BMJ",
+      "score": 6.8,
+      "topic": "general_em_ccm",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "ICU 통증·진정 관리, 중환자 실무 핵심",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-11-30",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "39653416",
+          "title": "Management of pain and sedation in the intensive care unit.",
+          "journal": "BMJ (Clinical research ed.)",
+          "pubDate": "2024-12-10",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39653416/",
+          "doi": "10.1136/bmj-2024-079789"
+        },
+        "title_ko": "중환자실에서의 통증 및 진정 관리",
+        "scope_ko": "성인 중환자실(ICU) 환자의 통증 조절과 진정 관리를 다루는 종설로, 수십 년간 축적된 임상시험 자료와 환자 경험을 토대로 '진통 우선(analgosedation)·얕은 진정·단시간 작용 진정제·벤조디아제핀 회피'를 핵심으로 하는 현행 권고와 그 근거, 그리고 코로나19 팬데믹이 모범진료 준수에 미친 영향을 재검토한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "배경: 통증·진정 관리의 근거는 어떻게 발전해 왔는가",
+            "body_ko": "중환자실(ICU) 환자의 통증과 진정을 다루는 접근법은 수십 년에 걸친 견고한 임상시험 자료, 환자 경험에서 얻은 지식, 그리고 통증·진정 전략이 환자의 생존과 장기 예후에 어떻게 영향을 미치는지에 대한 이해의 진전에 힘입어 발전해 왔다. 저자들은 이러한 자료가 모여 현행 진료지침을 형성했으며, 통증·진정 관리를 최적화하려면 지금의 권고를 만들어 낸 근거로 다시 돌아가 모범진료가 환자 예후에 갖는 중요성을 재검토할 필요가 있다고 본다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "현행 권고의 핵심: 진통 우선 진정(analgosedation)과 얕은 진정",
+            "body_ko": "현행 진료지침은 '진통 우선 진정 전략(analgosedation)'을 우선시한다. 구체적으로는 가능한 한 얕은 진정(light sedation)을 목표로 하고, 단시간 작용(short acting) 진정제를 사용하며, 벤조디아제핀 사용을 피하는 것이다.\n\n이러한 전략을 함께 적용하면 환자가 더 각성된 상태를 유지할 수 있어 조기 거동(early mobilization)과 가족과의 교류에 참여할 수 있게 된다. 저자들은 이 점을 환자 중심 결과의 측면에서 강조한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "코로나19 팬데믹의 영향과 팬데믹 이후 과제",
+            "body_ko": "코로나19 팬데믹은 ICU에 독특한 도전을 불러왔고, 이는 모범진료의 이행과 환자 예후에 영향을 미쳤다. 중요한 점은, 팬데믹에서 벗어난 이후에도 모범진료 준수율이 팬데믹 이전 수준으로 회복되지 못했다는 것이다.\n\n저자들은 팬데믹을 지나 ICU에서의 최적 통증·진정 관리에 다시 초점을 맞추는 지금, 현행 권고의 근거가 된 자료를 재검토하고, 모범진료가 환자 예후에 미치는 중요성을 되새기며, 환자 진료를 진전시킬 새로운 전략을 고려하는 것이 반드시 필요하다고 제언한다.",
+            "origin": "article"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "25c0e895d4d443f4a3a1b9c797035f98a338801df6520cd825ba3c7fe38f4c8b",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-11-30T02:58:27.307Z",
+          "resultFingerprint": "4cb2403fc088ebb18912516f5ce1439e25fa28cc3e76b576b316eeb297bdc5d2",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 0,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "침상에서는 진정을 먼저 올리는 대신 통증을 먼저 조절하는 진통 우선(analgosedation) 접근을 기본으로 삼고, 검증된 척도(통증: NRS·CPOT·BPS, 진정: RASS·SAS)로 정기 평가하면서 가능한 한 얕은 진정을 목표로 한다. 벤조디아제핀을 피하고 propofol·dexmedetomidine 같은 단시간 작용 약제를 우선하며, 매일 SAT/SBT와 섬망 선별, 조기 거동을 묶어 시행하는 것이 핵심이다. 특히 팬데믹 이후 이들 모범진료 준수율이 회복되지 않았으므로, 각 기관에서 번들 준수를 의식적으로 재점검할 필요가 있다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 39653416",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39653416/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1136/bmj-2024-079789",
+            "url": "https://doi.org/10.1136/bmj-2024-079789"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -16515,9 +16574,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "outcome": "published",
-    "publishedId": "38865154"
+    "publishedId": "39653416"
   },
-  "updatedAt": "2026-11-29"
+  "updatedAt": "2026-11-30"
 }
