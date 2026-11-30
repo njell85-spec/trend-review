@@ -91,6 +91,126 @@
         "llmCalled": false
       },
       "addedAt": "2026-11-22"
+    },
+    {
+      "pmid": "43050661",
+      "title": "Acute Respiratory Distress Syndrome.",
+      "journal": "The New England journal of medicine",
+      "score": 8.6,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8.108,
+        "cooldownPenalty": -0.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "41731600",
+      "title": "Critical illness-related corticosteroid insufficiency after acute brain hemorrhage surgery: a prospective cohort study with a randomized trial of hydrocortisone : HYdrocortisone theraPy in nEurocRitical illness; HYPER study.",
+      "journal": "Critical care (London, England)",
+      "score": 7.9,
+      "topic": "neuro",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.888,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "42995612",
+      "title": "Fluid-intolerance signals as bedside safety limits during early septic shock resuscitation: a multicenter randomized trial.",
+      "journal": "Critical care (London, England)",
+      "score": 7.8,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.82,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "42970133",
+      "title": "Individualized treatment effects of high flow nasal oxygen in immunocompromised patients.",
+      "journal": "Intensive care medicine",
+      "score": 8.2,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.6792,
+        "cooldownPenalty": -0.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "42545097",
+      "title": "H3.1 Nucleosomes to Predict Renal Replacement Therapy and Mortality in Sepsis-A Secondary Analysis of the SISPCT Randomized Control Trial.",
+      "journal": "Critical care medicine",
+      "score": 7.5,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.52,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "41528453",
+      "title": "Spontaneous breathing trials as predictors of extubation outcomes in neurocritical care: insights from the ENIO study.",
+      "journal": "Intensive care medicine",
+      "score": 7.5,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.9792,
+        "cooldownPenalty": -0.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "42955320",
+      "title": "Ventilator-associated pneumonia after traumatic brain injury: a timing-sensitive ecological framework of neuroimmune-pulmonary vulnerability.",
+      "journal": "Intensive care medicine",
+      "score": 6.5,
+      "topic": "trauma",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.538,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "42492622",
+      "title": "Racial and ethnic differences in bystander cardiopulmonary resuscitation for opioid-associated out-of-hospital cardiac arrests.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.95,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30"
     }
   ],
   "published": [

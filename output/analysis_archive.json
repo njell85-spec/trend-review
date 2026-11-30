@@ -6077,6 +6077,72 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-11-30",
+      "pmid": "42184915",
+      "title": "Does transthoracic impedance influence termination and recurrence of ventricular fibrillation during impedance-compensated shocks for out-of-hospital cardiac arrest? A retrospective study.",
+      "title_ko": "경흉부 임피던스(TTI)는 병원 밖 심정지에서 임피던스 보정 제세동 시 심실세동의 종료와 재발에 영향을 미치는가? 후향적 연구",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111151",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "임피던스 보정 이상파형(biphasic) 제세동으로 치료한 병원 밖 심정지에서, 경흉부 임피던스(TTI)가 VF/pVT 종료 가능성 및 성공적 종료 후 VF/pVT 재발 위험과 연관이 있는가?",
+      "pico": {
+        "population": "[Australia] Non-traumatic OHCA in patients aged ≥16 years with an initial shockable rhythm between January 2019 and October 2022; 1880 cases met the inclusion criteria, comprising 8333 analysable shocks.",
+        "intervention": "Transthoracic impedance (TTI) measured during impedance-compensated shocks, analysed at shock level as a continuous exposure and stratified at a TTI cutoff of 100 Ω (<100 Ω vs ≥100 Ω).",
+        "comparison": "Lower TTI values within the same strata (effect expressed as adjusted odds ratio per 1-Ω increase in TTI); no separate control group.",
+        "outcome": "Termination of VF/pVT (absence of a shockable rhythm within 5 s following shock delivery, resulting in asystole or an organised rhythm): adjusted OR per 1-Ω increase was 0.999 (95% CI 0.993–1.006; p=0.860) for TTI <100 Ω and 0.994 (95% CI 0.988–0.999; p=0.016) for TTI ≥100 Ω."
+      },
+      "pico_ko": {
+        "population": "[호주] 2019년 1월~2022년 10월 사이 초기 리듬이 shockable rhythm인 16세 이상의 비외상성 OHCA 환자; 포함 기준을 충족한 1880례, 분석 가능한 shock 8333건.",
+        "intervention": "임피던스 보정(impedance-compensated) shock 동안 측정한 경흉부 임피던스(TTI). shock 단위로 연속 노출 변수로 분석하고 100 Ω를 기준으로 층화(<100 Ω vs ≥100 Ω).",
+        "comparison": "같은 층 내에서 더 낮은 TTI 값(효과는 TTI 1-Ω 증가당 adjusted OR로 표현); 별도의 대조군 없음.",
+        "outcome": "VF/pVT 종료(shock 전달 후 5초 이내 shockable rhythm 소실로 asystole 또는 organised rhythm이 됨): adjusted OR per 1-Ω 증가는 TTI <100 Ω에서 0.999 (95% CI 0.993–1.006; p=0.860), TTI ≥100 Ω에서 0.994 (95% CI 0.988–0.999; p=0.016)."
+      },
+      "keyFindings": [
+        "Among 1880 OHCA cases and 8333 analysable shocks (2019–2022), TTI ≥100 Ω was associated with lower odds of VF/pVT termination (adjusted OR per 1-Ω increase 0.994; 95% CI 0.988–0.999; p=0.016) despite impedance-compensated defibrillation.",
+        "At TTI <100 Ω there was no association with termination (adjusted OR per 1-Ω increase 0.999; 95% CI 0.993–1.006; p=0.860), and the unadjusted probability of termination only declined once TTI reached ≥100 Ω.",
+        "Among successfully terminated shocks, TTI was not associated with recurrent VF/pVT (adjusted OR per 1-Ω increase 1.003; 95% CI 0.999–1.006; p=0.082)."
+      ],
+      "keyFindings_ko": [
+        "2019–2022년 OHCA 1880례, 분석 가능한 shock 8333건에서, 임피던스 보정 제세동에도 불구하고 TTI ≥100 Ω는 VF/pVT 종료 odds 감소와 연관되었다(adjusted OR per 1-Ω 증가 0.994; 95% CI 0.988–0.999; p=0.016).",
+        "TTI <100 Ω에서는 종료와 연관이 없었고(adjusted OR per 1-Ω 증가 0.999; 95% CI 0.993–1.006; p=0.860), 보정 전 종료 확률도 TTI가 ≥100 Ω에 도달한 뒤에야 감소했다.",
+        "종료에 성공한 shock 중에서 TTI는 VF/pVT 재발과 연관이 없었다(adjusted OR per 1-Ω 증가 1.003; 95% CI 0.999–1.006; p=0.082)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42184915",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42184915/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111151",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111151"
+        },
+        {
+          "label": "웹 — PubMed — article record (PMID 42184915)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42184915/"
+        },
+        {
+          "label": "웹 — Ambulance Victoria — 2026 peer-reviewed research publications (affiliation/country, journal details)",
+          "url": "https://www.ambulance.vic.gov.au/peer-reviewed-research-publications/2026-peer-reviewed-research-publications"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed — article record (PMID 42184915)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42184915/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Ambulance Victoria — 2026 peer-reviewed research publications (affiliation/country, journal details)",
+          "url": "https://www.ambulance.vic.gov.au/peer-reviewed-research-publications/2026-peer-reviewed-research-publications",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
