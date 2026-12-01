@@ -6143,6 +6143,81 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-01",
+      "pmid": "42203138",
+      "title": "Airway management with a supraglottic airway device during resuscitation by basic life support providers: a systematic review.",
+      "title_ko": "기본소생술(BLS) 제공자가 소생술 중 성문위기도유지기(SGA)로 시행하는 기도관리: 체계적 문헌고찰",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111152",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "성인 병원내 또는 병원밖 심정지 환자에서, BLS 교육을 받은 제공자가 시행하는 성문위기도유지기(SGA) 환기는 백밸브마스크(BVM) 환기와 비교하여 생존 및 신경학적 예후 같은 임상 결과를 개선하는가?",
+      "pico": {
+        "population": "[International] Adults in in-hospital or out-of-hospital cardiac arrest; 16 studies (3 randomised trials, 13 observational studies) met inclusion criteria out of 11,310 records screened, evaluating use with BLS-trained providers. No studies involved first rescuers (e.g. lifeguards) or first responders (e.g. firefighters, police). Observational neurological-outcome data included 754,697 patients across 8 studies; RCT survival analysis included 628 patients across 3 RCTs.",
+        "intervention": "Supraglottic airway device (SGA) ventilation (e.g. laryngeal masks) delivered by BLS-trained providers during cardiopulmonary resuscitation.",
+        "comparison": "Bag-valve-mask (BVM) ventilation by BLS-trained providers, with or without an oropharyngeal or nasopharyngeal airway.",
+        "outcome": "Survival to hospital discharge or 30 days (randomised trials): no significant difference between SGA and BVM, RR 1.28 (95% CI 0.46–3.55), 628 patients across 3 RCTs, low certainty of evidence (GRADE)."
+      },
+      "pico_ko": {
+        "population": "[다국가] 병원내 또는 병원밖 심정지 성인; 선별된 11,310건 중 16편(무작위 임상시험 3편, 관찰연구 13편)이 선정 기준을 충족하였고 BLS 교육을 받은 제공자의 사용을 평가함. 1차 구조자(예: 인명구조원)나 1차 대응자(예: 소방관, 경찰)를 다룬 연구는 없었음. 관찰연구의 신경학적 예후 데이터는 8편 754,697명, RCT 생존 분석은 3편 628명을 포함함.",
+        "intervention": "CPR 중 BLS 교육을 받은 제공자가 시행하는 성문위기도유지기(SGA, 예: laryngeal mask) 환기.",
+        "comparison": "BLS 교육을 받은 제공자가 시행하는 백밸브마스크(BVM) 환기(oropharyngeal 또는 nasopharyngeal airway 병용 유무 무관).",
+        "outcome": "퇴원 시 또는 30일 생존(무작위 임상시험): SGA와 BVM 간 유의한 차이 없음, RR 1.28 (95% CI 0.46–3.55), 3편 RCT 628명, 근거 확실성 낮음(GRADE low certainty)."
+      },
+      "keyFindings": [
+        "In 3 RCTs (628 patients), SGA showed no significant difference versus BVM in survival to hospital discharge or 30 days: RR 1.28 (95% CI 0.46–3.55), low certainty of evidence.",
+        "Across 13 observational studies (e.g. 754,697 patients for neurological outcome), evidence was very low certainty with inconsistent findings and no clear benefit of SGA for neurological outcome, survival, or ROSC (RCT ROSC RR 1.08, 95% CI 0.58–2.00).",
+        "One RCT found a higher chest compression fraction with SGA (75% vs 59%, p<0.01), while emesis/regurgitation rates were similar (RR 0.99, 95% CI 0.46–2.11); no studies evaluated first rescuers or first responders."
+      ],
+      "keyFindings_ko": [
+        "3편 RCT(628명)에서 SGA는 퇴원 시 또는 30일 생존에서 BVM과 유의한 차이가 없었음: RR 1.28 (95% CI 0.46–3.55), low certainty.",
+        "13편 관찰연구(신경학적 예후는 754,697명)에서 근거는 very low certainty로 결과가 불일치했고 신경학적 예후·생존·ROSC(RCT ROSC RR 1.08, 95% CI 0.58–2.00)에서 SGA의 명확한 이득이 없었음.",
+        "1편 RCT에서 SGA의 흉부압박분율이 더 높았고(75% vs 59%, p<0.01), 구토/역류율은 유사했음(RR 0.99, 95% CI 0.46–2.11); 1차 구조자나 1차 대응자를 평가한 연구는 없었음."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42203138",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42203138/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111152",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111152"
+        },
+        {
+          "label": "웹 — ILCOR COSTR BLS 2301 — Supraglottic airway insertion by BLS providers: systematic review",
+          "url": "https://costr.ilcor.org/document/bls-2301-supraglottic-airway-insertion-by-basic-life-support-providers-a-systematic-review-tf-sr-a"
+        },
+        {
+          "label": "웹 — Resuscitation Journal — article page (S0300-9572(26)00199-1)",
+          "url": "https://www.resuscitationjournal.com/article/S0300-9572(26)00199-1/pdf"
+        },
+        {
+          "label": "웹 — PubMed — PMID 42203138",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42203138/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "ILCOR COSTR BLS 2301 — Supraglottic airway insertion by BLS providers: systematic review",
+          "url": "https://costr.ilcor.org/document/bls-2301-supraglottic-airway-insertion-by-basic-life-support-providers-a-systematic-review-tf-sr-a",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Resuscitation Journal — article page (S0300-9572(26)00199-1)",
+          "url": "https://www.resuscitationjournal.com/article/S0300-9572(26)00199-1/pdf",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "PubMed — PMID 42203138",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42203138/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6150,20 +6225,23 @@
       "2026-07": "15hUHhHzkmD35XH30nn63mzx3E-65dDSXJMNXohL3ik0",
       "2026-09": "1I2zh7dRNYVtfEuUtbaZ2o_opcm9-dX8r3JTAYSzNX78",
       "2026-10": "1MeR13Ar_8rFfeMCl0v_XehUzYfaIpRLKJpCYyN6g8MA",
-      "2026-11": "1Uj1tSAix3fOZP6EUwJR0Yd23mYFhwRIUejcuImw0oXQ"
+      "2026-11": "1Uj1tSAix3fOZP6EUwJR0Yd23mYFhwRIUejcuImw0oXQ",
+      "2026-12": "1IfrLYYRHUjKxoJcFgMFotMrXrz3l_fLSd5BhK7Xw5x0"
     },
     "folderIds": {
       "2026-07": "1t3xruJeH8pDo3sYl2FAvbLRM7B9_lvW3",
       "2026-09": "1OndH01JLWYAqBZulh50HKMMXnBZU8eCP",
       "2026-10": "1UC5d98WpCecIeTKQW_0cAp7_A5URUL68",
-      "2026-11": "1d5QQhdIQD_fcpUERtgYqzTqFZdah8Iub"
+      "2026-11": "1d5QQhdIQD_fcpUERtgYqzTqFZdah8Iub",
+      "2026-12": "12WWXp8BsPgV_ZqIMBCCce6enyI8QhX7B"
     },
     "pdfFiles": {},
     "fulltextDocIds": {
       "2026-07": "1t1XkK4D9G7VQUX-BwQ_68sTvQsMvuDyxrdoBM-lD3VE",
       "2026-09": "1tPdqviRXL5SH83howmNt2OvEdvMGSm-P5vVvdv2tDB4",
       "2026-10": "1V6e_VvogNzWUA5LQXIzjBoWcewRhwig51L3kT-LgP_0",
-      "2026-11": "14t-2pYUbJlOOczWEFHrX_WqDYL3Ee4WbHiqduvjeZ-o"
+      "2026-11": "14t-2pYUbJlOOczWEFHrX_WqDYL3Ee4WbHiqduvjeZ-o",
+      "2026-12": "1tf2XEccbbMh3k-p5VpCKQ-0f8M_KqplNYq5aHt7zGYY"
     },
     "fulltextDone": {
       "2026-07": [
@@ -6233,13 +6311,17 @@
         "41369227",
         "41361939",
         "41345696"
+      ],
+      "2026-12": [
+        "42203138"
       ]
     },
     "fulltextLen": {
       "2026-07": 20987,
       "2026-09": 246949,
       "2026-10": 297559,
-      "2026-11": 2050371
+      "2026-11": 2050371,
+      "2026-12": 26871
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
