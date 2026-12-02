@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42312381",
-      "title": "Mechanical CPR Device Use and Cardiac Arrest Survival in EMS Agencies.",
-      "journal": "Circulation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.99,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "41794116",
       "title": "Incessant versus recurrent refractory ventricular fibrillation: classification and prognosis in out-of-hospital cardiac arrest.",
       "journal": "Resuscitation",
@@ -984,6 +969,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-12-01"
+    },
+    {
+      "pmid": "42312381",
+      "title": "Mechanical CPR Device Use and Cardiac Arrest Survival in EMS Agencies.",
+      "journal": "Circulation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.99,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-12-03"
     }
   ],
   "rejected": [
@@ -999,9 +1000,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "outcome": "published",
-    "publishedId": "42203138"
+    "publishedId": "42312381"
   },
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-03"
 }

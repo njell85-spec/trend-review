@@ -1346,23 +1346,6 @@
       "status": "queued"
     },
     {
-      "pmid": "36094523",
-      "title": "Complications Associated With Venovenous Extracorporeal Membrane Oxygenation-What Can Go Wrong?",
-      "journal": "Crit Care Med",
-      "score": 6.7,
-      "topic": "cardiac_resus",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "VV-ECMO 합병증 종설 — 중환자 소생 핵심",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "35607967",
       "title": "Electrical Impedance Tomography in Acute Respiratory Distress Syndrome Management.",
       "journal": "Crit Care Med",
@@ -16608,6 +16591,159 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "36094523",
+      "title": "Complications Associated With Venovenous Extracorporeal Membrane Oxygenation-What Can Go Wrong?",
+      "journal": "Crit Care Med",
+      "score": 6.7,
+      "topic": "cardiac_resus",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "VV-ECMO 합병증 종설 — 중환자 소생 핵심",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-03",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "36094523",
+          "title": "Complications Associated With Venovenous Extracorporeal Membrane Oxygenation-What Can Go Wrong?",
+          "journal": "Critical care medicine",
+          "pubDate": "2022-9-13",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36094523/",
+          "doi": "10.1097/CCM.0000000000005673"
+        },
+        "title_ko": "정맥-정맥 체외막산소공급(V-V ECMO)에 동반되는 합병증 — 무엇이 잘못될 수 있는가?",
+        "scope_ko": "중증 호흡부전/ARDS 환자에서 V-V ECMO 치료의 전 과정(환자 선정·개시 시점·전원·구성 선택·기계환기·발관)과 그 과정에서 발생할 수 있는 단기 및 장기 합병증을, 환자 선정과 관리 결정이 이 위험들을 어떻게 좌우하는지와 함께 정리한 서술형 종설(narrative review)이다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "연구 목적",
+            "body_ko": "V-V ECMO는 사용이 늘고 결과도 유망하지만, ECMO 치료의 전 스펙트럼에 걸쳐 여러 합병증의 위험을 동반한다. 이 서술형 종설은 ECMO 치료 중 발생할 수 있는 다양한 단기·장기 합병증과, 환자 선정 및 관리 결정이 이러한 합병증 위험에 어떻게 영향을 미칠 수 있는지를 기술한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "자료원·문헌 선정·자료 추출",
+            "body_ko": "V-V ECMO, 급성호흡곤란증후군(ARDS), 중증 호흡부전, 합병증과 관련된 용어를 사용해 PubMed에서 영어 논문을 검색·확인하였다. 원저, 종설, 논평(commentary), 그리고 체외생명유지기구(Extracorporeal Life Support Organization, ELSO)에서 발간한 지침을 검토 대상으로 삼았다. 관련 문헌에서 자료를 확인·검토하여 간결한 서술형 종설로 통합하였다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "환자 선정과 합병증 노출",
+            "body_ko": "V-V ECMO를 위해 환자를 선정하는 것 자체가 환자를 여러 합병증에 노출시킨다. 따라서 이러한 위험을 충분히 알고, 기대되는 치료 이득과 저울질할 수 있어야 한다. 저자들은 합병증 위험에 대한 적절한 지식이 선정 과정에서 필수적임을 강조한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "ECMO 개시 시점과 ECMO 가능 센터로의 전원",
+            "body_ko": "ECMO 개시 시점과, ECMO를 제공할 수 있는 센터로의 전원은 환자 예후에 영향을 미친다. 즉, 언제 ECMO를 시작하는지와 적절한 역량을 갖춘 센터에서 치료를 받는지가 결과를 좌우하는 요인으로 제시된다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "구성(configuration) 선택과 생리학적 지지의 적절성",
+            "body_ko": "환자의 생리학적 결손을 충분히 교정하지 못하는 구성을 선택하면, 불충분한 생리학적 지지에 따른 결과로 이어진다. 즉 환자의 필요에 맞지 않는 ECMO 구성은 산소공급·환기 지지가 부족해지는 결과를 초래할 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "ECMO 중 기계환기 관리",
+            "body_ko": "ECMO 치료 중 기계환기 관리가 최적이 아니면(suboptimal), 폐 손상의 악화, 폐 회복의 지연, 또는 인공호흡기 관련 폐렴(ventilator-associated pneumonia, VAP)으로 이어질 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "발관(decannulation) 시점 — 조기 대 지연",
+            "body_ko": "폐가 회복됨에 따라 ECMO에서 너무 이르게 발관하면 임상적 악화로 이어질 수 있다. 반대로 발관을 지나치게 늦추면 불필요하게 합병증 노출 기간을 연장시킬 수 있다. 즉 발관 시점은 어느 방향으로 어긋나도 해가 될 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "단기 합병증",
+            "body_ko": "단기 합병증에는 출혈, 혈전, 용혈(hemolysis), 신장 손상 및 신경학적 손상, 동반 감염, 그리고 기술적·기계적 문제가 포함된다. 저자들은 이들을 ECMO 치료 중 비교적 가까운 시점에 나타나는 위험군으로 묶어 제시한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "장기 합병증",
+            "body_ko": "장기 합병증은 중증 질환(critical illness)에 따른 신체적·기능적·신경학적 후유증을 반영한다. 즉 급성기 이후에도 남는 회복·기능 저하와 신경학적 손상의 잔여 영향이 장기 합병증의 핵심이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "윤리적·정서적 문제",
+            "body_ko": "ECMO는 윤리적·정서적 난제를 불러올 수 있으며, 특히 교량(bridging) 전략(예: 회복 또는 이식으로의 가교)이 실패했을 때 그러하다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결론",
+            "body_ko": "V-V ECMO는 다수의 합병증과 연관된다. ECMO 대상 선정, 개시 시점, 그리고 관리 결정이 이러한 잠재적 해악의 존재 여부와 중증도에 영향을 미친다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 항응고와 출혈·혈전·용혈·회로 합병증 — 수치로 본 세부",
+            "body_ko": "본 종설 본문을 확보하지 못해, 종설이 다루는 '출혈·혈전·용혈' 범위를 같은 주제의 2차 문헌으로 보강한다. V-V ECMO 환자의 약 50%가 최소 1회의 출혈 사건을 겪고, 약 7.7%가 수혈 또는 시술을 요하는 '생명을 위협하는 출혈'을 경험한다고 보고된다. 혈전 사건은 약 25%에서 발생한다. 혈전 사건이 더 흔하지만, 출혈이 더 나쁜 예후와 연관된다. 허혈성 뇌졸중과 뇌내출혈(intracranial hemorrhage, ICH)이 가장 높은 사망률을 동반하고, 그다음이 폐·위장관 출혈이다. ICH 위험은 V-V ECMO가 V-A ECMO보다 높으며, 개시 후 24시간 내 동맥혈 CO2 분압이 50%를 초과해 급강하하면 ICH를 포함한 신경학적 합병증 증가와 상관된다. 헤파린 저항성은 ECMO 환자의 17–50%에서 나타나고(COVID-19에서 더 흔함; >35,000 U/일 또는 >30 U/kg/h 요구로 정의), 헤파린 유발 혈소판감소증(HIT)은 ECMO 환자에서 3.5–4.5%로 일반 인구(0.5–1%)보다 높다. 모니터링 목표로 aPTT 50–70초(정상의 2–2.5배)가 고전적으로 권고되나 최근에는 더 낮은 목표(40–60초)가 늘고 있고, anti-Xa 0.3–0.5 IU/mL가 헤파린 용량과 더 잘 상관한다. ACT는 치료용량 모니터링에서 점차 역사적 지표로 간주된다. 용혈은 매우 낮은 혈류(<2 L/min)와 높은 혈류(>3 L/min) 모두에서 위험이 증가하며, 유리 혈색소 상승은 급성신손상·사망 증가와 연관된다. 회로 혈전은 산화막(oxygenator)이 주된 발생 부위로, 막간압(transmembrane pressure) 상승과 가스교환 저하가 지표가 된다.\n— 보강 출처: Anticoagulation in venovenous extracorporeal membrane oxygenation (PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11913846/)",
+            "origin": "augmented",
+            "sourceLabel": "Anticoagulation in venovenous extracorporeal membrane oxygenation (PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913846/"
+          },
+          {
+            "heading_ko": "[웹 보강] ECMO 중 기계환기 목표와 발관 기준 — 구체 수치",
+            "body_ko": "본 종설이 다루는 '기계환기 관리'와 '발관 시점'의 임상 세부를 같은 주제의 2차 문헌으로 보강한다. 장기(>14일) V-V ECMO는 ① 초(超)폐보호환기 ② 폐보호환기 ③ 자발호흡으로의 전환 ④ 이탈 시도(liberation trial) ⑤ 발관 ⑥ 발관 후 회복의 6단계로 개념화된다. 초폐보호 설정은 일회호흡량 0–4 mL/kg(예측체중), PEEP ≥10 cmH2O, 흡기압 ≤15 cmH2O 또는 평탄압(plateau) ≤25 cmH2O, 구동압(driving pressure) 최소화를 목표로 한다(구동압은 사망률과 연관). 폐보호 단계로의 진행 기준은 정적 유순도(static compliance) 약 20 mL/cmH2O, 일회호흡량 <6 mL/kg, 구동압 이상적으로 <15 cmH2O이다. 자발호흡 전환은 유순도 >25 mL/cmH2O에서 고려한다. 이탈 시도 시 사강(dead space) 평가로 EtCO2/PaCO2 비 ≥0.84가 성공적 발관에 대해 양성우도비 4.6을 보인다. 안전 관점에서 CO2를 첫 24시간에 50% 초과로 급감시키면 경련·ICH 등 신경학적 합병증과 연관된다.\n— 보강 출처: The six phases of prolonged veno-venous ECMO support (PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC13277115/)",
+            "origin": "augmented",
+            "sourceLabel": "The six phases of prolonged veno-venous ECMO support (PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277115/"
+          },
+          {
+            "heading_ko": "[웹 보강] 장기 삶의 질·기능·신경정신 예후",
+            "body_ko": "본 종설이 다루는 '장기 합병증(중증 질환의 신체적·기능적·신경학적 후유증)'을 같은 주제의 2차 문헌으로 보강한다. V-V ECMO 생존자는 대체로 V-A ECMO 생존자보다 건강관련 삶의 질(HRQoL)이 양호하나, 두 군 모두 건강한 대조군 대비 뚜렷한 저하를 보인다. 일부 연구에서 V-V ECMO 생존자는 일반 인구 대비 HRQoL(SF-36, EQ-5D)이 저하되었으나, 결과는 통상적 ARDS 치료와 비슷한 수준이었다. 직장 복귀는 제한적이어서 V-V ECMO 생존자의 26–50%가 발병 전 수준으로 복귀했고 장기 연구에서는 약 50%가 어떤 형태로든 복귀했다(ARDS-ECMO 49% 복귀, 이 중 23%는 보조가 필요). 정신건강 부담도 크다: 우울은 V-A보다 V-V 생존자에서 유의하게 높고(독립 예측인자), 신경정신 증상은 V-V 55% 대 V-A 32%로 보고된다. 신경학적 합병증은 ECMO 환자의 10–20%에서 발생하며, V-A는 허혈성 뇌졸중·저산소성 뇌손상이, V-V는 ICH 위험이 두드러진다. 한 전향적 다기관 연구에서 6개월 시점 사망 또는 중등도~중증 장애는 66%(260/391)였고 양식별로 V-A 67%, V-V 54%, eCPR 83%였다.\n— 보강 출처: Long-term quality of life and functional outcomes in ECMO survivors (PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC13227219/)",
+            "origin": "augmented",
+            "sourceLabel": "Long-term quality of life and functional outcomes in ECMO survivors (PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227219/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "46e46a84facbdbf833f77fd152f85266553d7437e9b28fe7ef02512339148dbf",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-02T17:05:49.858Z",
+          "resultFingerprint": "30618948eb73dd1df070fd6cb6733592124b0564cf4349877bcc10b65c0896ed",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 4,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "V-V ECMO 결정을 '할지 말지'가 아니라 '언제·어디서·어떤 구성으로' 할지의 문제로 접근하게 한다. 즉 개시 시점과 ECMO 가능 센터로의 적시 전원, 환자 생리에 맞는 구성 선택, ECMO 중 폐보호(초폐보호) 환기 유지, 그리고 조기·지연 어느 쪽으로도 치우치지 않는 발관 판단이 출혈·혈전·용혈·감염·신경손상 같은 합병증과 장기 후유증의 발생·중증도를 좌우한다는 점을 침상에서 의식하게 한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 36094523",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36094523/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1097/CCM.0000000000005673",
+            "url": "https://doi.org/10.1097/CCM.0000000000005673"
+          },
+          {
+            "label": "웹 — CCM 저널 — 원문 초록 페이지(전문 유료, 초록만 확인)",
+            "url": "https://journals.lww.com/ccmjournal/abstract/10.1097/ccm.0000000000005673~complications-associated-with-venovenous-extracorporeal"
+          },
+          {
+            "label": "웹 — Anticoagulation in venovenous ECMO (PMC11913846)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913846/"
+          },
+          {
+            "label": "웹 — The six phases of prolonged veno-venous ECMO support (PMC13277115)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277115/"
+          },
+          {
+            "label": "웹 — Long-term quality of life and functional outcomes in ECMO survivors (PMC13227219)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227219/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -16665,9 +16801,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "outcome": "published",
-    "publishedId": "35943569"
+    "publishedId": "36094523"
   },
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-03"
 }
