@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "41794116",
-      "title": "Incessant versus recurrent refractory ventricular fibrillation: classification and prognosis in out-of-hospital cardiac arrest.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.99,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "41761217",
       "title": "Prevalence and outcomes of in-hospital cardiac arrest in the intensive care unit: a systematic review and meta-analysis.",
       "journal": "Critical care (London, England)",
@@ -985,6 +970,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-12-03"
+    },
+    {
+      "pmid": "41794116",
+      "title": "Incessant versus recurrent refractory ventricular fibrillation: classification and prognosis in out-of-hospital cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.99,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-12-04"
     }
   ],
   "rejected": [
@@ -1000,9 +1001,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "outcome": "published",
-    "publishedId": "42312381"
+    "publishedId": "41794116"
   },
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }

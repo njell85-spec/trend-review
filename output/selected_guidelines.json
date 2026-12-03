@@ -21950,67 +21950,6 @@
       }
     },
     {
-      "id": "pmid:40833837",
-      "pmid": "40833837",
-      "title": "Management of community-acquired pneumonia in immunocompetent adults: updated Swedish guidelines.",
-      "pubDate": "2025 Oct",
-      "journal": "Infectious diseases (London, England)",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "discoveredBy": [
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-08-17T04:38:09.622Z",
-      "abstract": "",
-      "meshTerms": [],
-      "keywords": [],
-      "doi": "10.1080/23744235.2025.2543077",
-      "pmcid": "",
-      "region": "eu",
-      "by": "nationality",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": false,
-        "approvedOrgPath": false,
-        "normativeContent": false,
-        "explicitRecommendation": false,
-        "officialDocument": false,
-        "organizationId": null
-      },
-      "priority": 4.49778607828369,
-      "breakdown": {
-        "authority": 0,
-        "topic": 2,
-        "recency": 1.4977860782836907,
-        "scope": 0,
-        "confidence": 1
-      },
-      "organizationId": null,
-      "tier": null,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "needsReview",
-      "documentType": "guideline",
-      "reasons": [
-        "insufficient-positive-evidence"
-      ],
-      "lastSeenAt": "2026-08-17T04:38:51.474Z",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "성인 지역사회획득폐렴 스웨덴 지침, 응급 흔한 감염(초록없어 제목판단)",
-        "at": "2026-08-17T04:43:32.344Z"
-      },
-      "lineageKey": "unknown|management-community-acquired-pneumonia-immunocompetent-adults-swedish",
-      "supersedes": [],
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
-    },
-    {
       "id": "pmid:40751844",
       "pmid": "40751844",
       "title": "Dual pathway inhibition versus antiplatelet therapy for \"symptomatic\" lower-extremities peripheral artery disease in diabetes mellitus: a systematic review and a meta-analysis of randomized controlled trials for the development of the Italian guidelines for the treatment of diabetic foot syndrome.",
@@ -41919,13 +41858,12 @@
       "abstract": "The role of myocardial revascularization in heart failure (HF) patients with coronary artery disease by either percutaneous coronary intervention (PCI) or coronary artery bypass graft surgery (CABG) is controversial. For patients with HFrEF, prior to the advances in pharmacological heart failure therapy over the last 10 years, evidence suggests a modest, long-term benefit of CABG over guideline-recommended medical therapy. In the era of modern medical therapy, revascularization had no benefit in HFrEF. Whether a patient with HF and CAD should be advised to have revascularization and, if so, which procedure remains unclear and should be discussed by the heart team given the limited and conflicting evidence. Evidence for viability or ischaemia-guided selection strategies is controversial. In all cases with HF, establishing and optimizing guideline-directed medical therapy (GDMT) and device therapy is required. When HF symptoms dominate despite GDMT, additional invasive procedures are not indicated. When angina persists despite GDMT and device therapy, revascularization should be considered. The choice of revascularization procedure should be discussed in the heart team, considering symptoms and ischaemic burden, surgical risk, coronary complexity, and the applicable HF treatment.",
       "meshTerms": [
         "Humans",
-        "Heart Failure",
-        "Coronary Artery Disease",
-        "Percutaneous Coronary Intervention",
         "Coronary Artery Bypass",
-        "Myocardial Revascularization",
+        "Coronary Artery Disease",
         "Europe",
-        "Consensus"
+        "Heart Failure",
+        "Myocardial Revascularization",
+        "Percutaneous Coronary Intervention"
       ],
       "keywords": [
         "Coronary artery bypass graft",
@@ -41966,7 +41904,7 @@
         "format-evidence",
         "normative-evidence"
       ],
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -42239,7 +42177,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -42393,7 +42331,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -44427,7 +44365,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -45560,7 +45498,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -47016,7 +46954,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "esc|artificial-intelligence-cardiology-non-experts-decoding-key-terms-understanding-machine-learning-methodologies-working-group-e-cardiology-european-heart-rhythm-association-ehra-association-acute-cardiovascular-care-acvc-heart-failure-association-hfa-european-association-cardiovascular-imaging-eacvi-european-association-preventive-cardiology-eapc-european-association-percutaneous-cardiovascular-interventions-eapci-esc-regulatory-affairs-committee-digital-cardiology-artificial-intelligence-committee",
       "supersedes": [],
       "lineageReview": false,
@@ -47159,7 +47097,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "aha|multidisciplinary-approach-antiplatelet-management-coronary-syndromes-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47223,7 +47161,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "esc|early-ambulatory-re-evaluation-follow-up-patients-admitted-acute-cardiac-care-unit-practical-aspects-ambulatory-follow-up-acute-care-patients-acute-coronary-syndromes-heart-failure-ventricular-arrhythmias-atrial-arrhythmias-conductance-disorders-myocarditis-pericarditis-other-acute-cardiac-settings-clinical-association-acute-cardiovascular-care",
       "supersedes": [],
       "lineageReview": false,
@@ -47305,7 +47243,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "esc|adoption-directed-heart-failure-pharmacotherapy-post-discharge-outcomes-nationwide-german-claims-based-cohort-study",
       "supersedes": [],
       "lineageReview": false,
@@ -47435,7 +47373,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -47515,7 +47453,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47578,7 +47516,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47637,7 +47575,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|diastolic-function-classification-acute-myocardial-infarction-comparison-ase-eacvi-ase",
       "supersedes": [],
       "lineageReview": false,
@@ -47700,7 +47638,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|ers-clinical-practice-patients-with-idiopathic-pulmonary-fibrosis-lung-cancer",
       "supersedes": [],
       "lineageReview": false,
@@ -47780,7 +47718,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -47846,7 +47784,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47921,7 +47859,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "esc|contemporary-management-heart-failure-across-ejection-fraction-spectrum-including-improved-ejection-fraction-narrative-review-aligned-with",
       "supersedes": [],
       "lineageReview": false,
@@ -48003,7 +47941,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|semi-diagnosis-treatment-heart-failure-with-preserved-ejection-fraction-developed-by-heart-failure-atrial-fibrillation-working-group-spanish-society-internal-medicine-semi",
       "supersedes": [],
       "lineageReview": false,
@@ -48087,7 +48025,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -48167,7 +48105,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -48311,7 +48249,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -48392,7 +48330,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48468,7 +48406,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -48546,7 +48484,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48617,7 +48555,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -48706,7 +48644,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -48776,7 +48714,7 @@
       "organizationId": "aha",
       "tier": 1,
       "topicMatched": true,
-      "status": "needsReview",
+      "status": "queued",
       "verdict": "guideline",
       "documentType": "guideline",
       "reasons": [
@@ -48784,7 +48722,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -48847,7 +48785,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -48920,13 +48858,83 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
       "llmFit": {
         "version": 1,
         "score": 1,
         "keep": false,
         "reason": "지침 아닌 광대역 접근성-폐암 진료 보건서비스 연구",
         "at": "2026-12-02T16:58:25.489Z"
+      }
+    },
+    {
+      "id": "pmid:43126929",
+      "pmid": "43126929",
+      "title": "[European Society of Cardiology guidelines 2026 on heart failure].",
+      "pubDate": "2026 Dec 2",
+      "journal": "Herz",
+      "publicationTypes": [
+        "English Abstract",
+        "Journal Article",
+        "Review"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
+      "abstract": "The 2026 guidelines of the European Society of Cardiology (ESC) introduce a modified nomenclature for the classification of heart failure (HF) according to left ventricular ejection fraction (LVEF) and new recommendations for various pharmacological groups. The new classification defines HF with reduced ejection fraction (HFrEF) as LVEF <50% and HF with preserved ejection fraction (HFpEF) as LVEF ≥50%. Consequently, the former category of heart failure with mildly reduced ejection fraction (HFmrEF) has been eliminated from the new guidelines. Besides sodium-glucose transporter 2 (SGLT2) inhibitors that already had a class I recommendation in the previous update of the guidelines irrespective of LVEF, in the current guidelines mineralocorticoid receptor antagonists (MRA) also have a general class I recommendation for treatment of HF independent of LVEF. Based on the results of the DIGIT-HF trial, the recommendation for the treatment of HFrEF (EF < 40%) with digitalis has been upgraded to a class IIa recommendation.",
+      "meshTerms": [],
+      "keywords": [
+        "Digitalis",
+        "Guideline update",
+        "HFpEF",
+        "HFrEF",
+        "Medical therapy"
+      ],
+      "doi": "10.1007/s00059-026-05403-8",
+      "pmcid": "",
+      "region": "eu",
+      "by": "org-name",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": "esc"
+      },
+      "priority": 11,
+      "breakdown": {
+        "authority": 4,
+        "topic": 3,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "esc",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "needsReview",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence",
+        "normative-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-03T21:07:40.055Z",
+      "lineageReview": true,
+      "lineageReason": "same-year-ambiguous",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "ESC 심부전 지침—응급·중환자 심혈관 핵심, 급성 심부전 침상 적용",
+        "at": "2026-12-03T21:07:41.663Z"
       }
     }
   ],
@@ -66707,6 +66715,154 @@
         ]
       },
       "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "pmid:40833837",
+      "pmid": "40833837",
+      "title": "Management of community-acquired pneumonia in immunocompetent adults: updated Swedish guidelines.",
+      "pubDate": "2025 Oct",
+      "journal": "Infectious diseases (London, England)",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-08-17T04:38:09.622Z",
+      "abstract": "",
+      "meshTerms": [],
+      "keywords": [],
+      "doi": "10.1080/23744235.2025.2543077",
+      "pmcid": "",
+      "region": "eu",
+      "by": "nationality",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": false,
+        "explicitRecommendation": false,
+        "officialDocument": false,
+        "organizationId": null
+      },
+      "priority": 4.49778607828369,
+      "breakdown": {
+        "authority": 0,
+        "topic": 2,
+        "recency": 1.4977860782836907,
+        "scope": 0,
+        "confidence": 1
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "needsReview",
+      "documentType": "guideline",
+      "reasons": [
+        "insufficient-positive-evidence"
+      ],
+      "lastSeenAt": "2026-08-17T04:38:51.474Z",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "성인 지역사회획득폐렴 스웨덴 지침, 응급 흔한 감염(초록없어 제목판단)",
+        "at": "2026-08-17T04:43:32.344Z"
+      },
+      "lineageKey": "unknown|management-community-acquired-pneumonia-immunocompetent-adults-swedish",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "40833837",
+          "title": "Management of community-acquired pneumonia in immunocompetent adults: updated Swedish guidelines.",
+          "journal": "Infectious diseases (London, England)",
+          "pubDate": "2025 Oct",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40833837/",
+          "doi": "10.1080/23744235.2025.2543077"
+        },
+        "org": "Swedish Society of Infectious Diseases (SILF) — expert group for pneumonia",
+        "version": "2025 update",
+        "title_ko": "면역저하가 없는 성인의 지역사회획득폐렴(CAP) 관리 — 스웨덴 업데이트 지침 (2025)",
+        "scope_ko": "면역능이 정상인(면역저하가 없는) 성인의 지역사회획득폐렴(CAP) 진단·중증도 평가·경험적 항생제·합병증(패혈성 저혈압, 급성호흡부전, 흉막감염) 관리·예방까지 전주기를 다룬다. 스웨덴 감염학회 폐렴 전문가그룹이 2005년 이래 제공해온 지침의 최신 개정판으로, 2015년 9월–2024년 6월 MEDLINE 체계적 문헌검색에 근거한다. 면역저하자·소아·병원획득폐렴은 대상이 아니다.",
+        "summary": [
+          "Assess severity in every CAP patient with DS-CRB65 (CRB-65 plus D = concomitant serious disease/alternative serious diagnosis and S = oxygen saturation <90%); it has better sensitivity than CRB-65 for predicting severe outcomes such as ICU need or death. Use NEWS2 to monitor severity during in-hospital care.",
+          "Because the antibiotic-resistance situation in Sweden is favourable and Streptococcus pneumoniae remains the most common pathogen in the Swedish pneumonia registry, give narrow-spectrum empirical therapy aimed primarily at pneumococcus — benzylpenicillin is first-line (reported dosing benzylpenicillin 3 g × 3 for non-severe disease, escalating to 3 g × 4 in more severe disease / failing organ function).",
+          "For non-severe pneumonia (DS-CRB65 0–1), oral therapy can be used even in hospitalised patients with normal intestinal absorption; doxycycline is an option (200 mg × 1 on day 1, then 100 mg × 1). For type 1 (immediate/anaphylactic) penicillin allergy in non-severe pneumonia, oral doxycycline is recommended.",
+          "Target oxygen saturation ≥93% for most patients.",
+          "Manage sepsis-induced hypotension actively with close monitoring and parenteral (fluid/vasoactive) therapy, and provide respiratory support in acute respiratory failure — high-flow nasal oxygen and non-invasive ventilation are recommended.",
+          "In pleural infection (empyema/complicated parapneumonic effusion), intrapleural tissue plasminogen activator (tPA) plus deoxyribonuclease (DNase) instillation showed favourable effects.",
+          "Routine adjunctive statins or corticosteroids are NOT supported by sufficient evidence for general CAP therapy.",
+          "For prevention, recommend influenza and pneumococcal vaccination and smoking cessation."
+        ],
+        "summary_ko": [
+          "모든 CAP 환자에서 DS-CRB65로 중증도를 평가한다(CRB-65에 D=동반 중증질환/대체 중증진단, S=산소포화도 <90%를 추가). ICU 필요·사망 등 중증 예후 예측에서 CRB-65보다 민감도가 높다. 입원 중 중증도 추적은 NEWS2로 한다.",
+          "스웨덴은 항생제 내성 상황이 양호하고 폐렴레지스트리상 Streptococcus pneumoniae가 여전히 최다 원인균이므로, 폐렴구균을 겨냥한 좁은 스펙트럼 경험적 치료를 한다 — benzylpenicillin이 1차(보고된 용량: 비중증 benzylpenicillin 3 g × 3, 중증·장기부전 시 3 g × 4로 증량).",
+          "비중증 폐렴(DS-CRB65 0–1)은 장흡수가 정상인 입원환자라도 경구 치료가 가능하며 doxycycline이 선택지(1일차 200 mg × 1, 이후 100 mg × 1). 비중증 폐렴에서 1형(즉시형/아나필락시스형) 페니실린 알레르기가 있으면 경구 doxycycline을 권고한다.",
+          "대부분의 환자에서 산소포화도 목표는 ≥93%.",
+          "패혈성 저혈압은 면밀한 모니터링과 비경구(수액/승압) 치료로 적극 관리하고, 급성호흡부전 시 호흡 보조를 제공한다 — high-flow 비강산소와 비침습환기(NIV)를 권고한다.",
+          "흉막감염(농흉/복잡성 부폐렴삼출)에서 흉강내 tPA + DNase 병용 주입이 유리한 효과를 보였다.",
+          "보조요법으로서의 statin·corticosteroid 상시 사용은 일반 CAP 치료에 대한 근거가 충분치 않아 권고하지 않는다.",
+          "예방으로 인플루엔자·폐렴구균 백신 접종과 금연을 권고한다."
+        ],
+        "keyChanges": [
+          {
+            "topic": "중증도 평가 도구",
+            "detail": "Previous Swedish guidelines used CRB-65 (and earlier CURB-65) as the primary severity tool. The 2025 update replaces this with DS-CRB65 — CRB-65 augmented with D (concomitant serious disease / alternative serious diagnosis) and S (oxygen saturation <90%) — because CRB-65 lacked precision in identifying severe pneumonia and DS-CRB65 demonstrates better sensitivity for predicting ICU need or death while remaining educational and user-friendly. NEWS2 is now recommended for monitoring severity during in-hospital care.",
+            "detail_ko": "이전 스웨덴 지침은 CRB-65(초기엔 CURB-65)를 주된 중증도 도구로 썼다. 2025년 개정은 이를 DS-CRB65로 대체한다 — CRB-65에 D(동반 중증질환/대체 중증진단)와 S(산소포화도 <90%)를 추가한 것. CRB-65가 중증 폐렴 식별 정밀도가 떨어지는 반면 DS-CRB65는 ICU 필요·사망 예측 민감도가 더 좋으면서도 교육적·사용 편의성을 유지하기 때문. 입원 중 중증도 추적에는 NEWS2를 새로 권고한다."
+          },
+          {
+            "topic": "흉막감염 치료",
+            "detail": "The update newly incorporates evidence that intrapleural instillation of tissue plasminogen activator (tPA) combined with DNase has favourable effects in pleural infection (empyema/complicated parapneumonic effusion) — a management option not emphasised in the prior version.",
+            "detail_ko": "흉막감염(농흉/복잡성 부폐렴삼출)에서 흉강내 tPA + DNase 병용 주입이 유리한 효과를 보인다는 근거를 새로 반영했다 — 이전 판에서 강조되지 않던 관리 선택지."
+          },
+          {
+            "topic": "급성호흡부전 호흡보조",
+            "detail": "The 2025 version expands guidance on respiratory support in acute respiratory failure, explicitly recommending high-flow nasal oxygen and non-invasive ventilation, and sets an oxygen saturation target of ≥93% for most patients.",
+            "detail_ko": "2025년 판은 급성호흡부전의 호흡 보조 지침을 확장해 high-flow 비강산소와 비침습환기(NIV)를 명시적으로 권고하고, 대부분 환자의 산소포화도 목표를 ≥93%로 제시한다."
+          },
+          {
+            "topic": "패혈성 저혈압 관리",
+            "detail": "Management of sepsis-induced hypotension is now addressed in detail — monitoring and parenteral (fluid/vasoactive) therapy — reflecting closer integration of sepsis resuscitation into the CAP pathway compared with the previous version.",
+            "detail_ko": "패혈성 저혈압 관리를 모니터링과 비경구(수액/승압) 치료까지 상세히 다루게 되어, 이전 판보다 패혈증 소생 과정을 CAP 경로에 더 �밀하게 통합했다."
+          },
+          {
+            "topic": "보조 약물 (statin·steroid)",
+            "detail": "The update evaluates adjunctive statins and corticosteroids and concludes their routine use in general CAP therapy is not fully supported by evidence — i.e. it does not adopt a blanket steroid recommendation.",
+            "detail_ko": "보조 약물로서 statin·corticosteroid를 평가한 결과, 일반 CAP 치료에서의 상시 사용은 근거가 충분치 않다고 결론 내렸다 — 즉 스테로이드 일괄 권고를 채택하지 않았다."
+          },
+          {
+            "topic": "경구 치료 범위 확대",
+            "detail": "Oral antibiotic therapy can now be considered for hospitalised patients with non-severe pneumonia (DS-CRB65 0–1) and normal intestinal absorption, and doxycycline is positioned both as a non-severe option (200 mg day 1, then 100 mg daily) and as the recommended agent for type 1 penicillin allergy in non-severe pneumonia.",
+            "detail_ko": "이제 비중증 폐렴(DS-CRB65 0–1)이고 장흡수가 정상인 입원환자에서도 경구 항생제 치료를 고려할 수 있으며, doxycycline을 비중증 선택지(1일차 200 mg, 이후 100 mg/일)이자 비중증 폐렴의 1형 페니실린 알레르기 권고 약제로 자리매김했다."
+          }
+        ],
+        "changesUnavailable": false,
+        "augmentedSections": [],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "At the bedside, score every CAP patient with DS-CRB65 (add low SpO2 and serious comorbidity to CRB-65) rather than CRB-65/CURB-65 alone, and track admitted patients with NEWS2. In a favourable-resistance setting the default empirical drug stays narrow — benzylpenicillin for pneumococcus — and non-severe patients (DS-CRB65 0–1) with good gut absorption can go straight to oral therapy (doxycycline, also the type-1 penicillin-allergy choice), reducing broad-spectrum use. Titrate oxygen to ≥93%, escalate hypoxemic respiratory failure to high-flow nasal oxygen/NIV, resuscitate sepsis-induced hypotension actively, and for pleural infection consider intrapleural tPA+DNase; do not reflexively add statins or steroids for general CAP.",
+        "practiceImpact_ko": "침상에서는 CRB-65/CURB-65 단독 대신 DS-CRB65(저산소포화도·중증 동반질환을 CRB-65에 추가)로 모든 CAP 환자를 채점하고, 입원환자는 NEWS2로 추적한다. 내성 상황이 양호하므로 기본 경험적 약제는 좁게 — 폐렴구균 대상 benzylpenicillin — 유지하고, 장흡수가 좋은 비중증(DS-CRB65 0–1) 환자는 곧바로 경구(doxycycline, 1형 페니실린 알레르기 시에도 선택)로 전환해 광범위 항생제 사용을 줄인다. 산소는 ≥93%로 적정하고, 저산소성 호흡부전은 high-flow 비강산소/NIV로 단계적 상향, 패혈성 저혈압은 적극 소생하며, 흉막감염엔 흉강내 tPA+DNase를 고려한다. 일반 CAP에 statin·steroid를 반사적으로 추가하지 않는다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 40833837",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40833837/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1080/23744235.2025.2543077",
+            "url": "https://doi.org/10.1080/23744235.2025.2543077"
+          },
+          {
+            "label": "웹 — Full article (Taylor & Francis, open access) — Management of community-acquired pneumonia in immunocompetent adults: updated Swedish guidelines, Infectious Diseases 2025;57(10):979-1015",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/23744235.2025.2543077"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-04"
     }
   ],
   "rejected": [
@@ -72008,7 +72164,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -72217,7 +72373,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -72336,7 +72492,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -72371,7 +72527,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -72398,7 +72554,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "BACKGROUND: Non-invasive ventilation (NIV) is recommended for exacerbations of chronic obstructive pulmonary disease (ECOPD) complicated by respiratory acidosis, yet real-world adherence remains uncertain. We evaluated adherence to ERS/ATS recommendations, patterns of non-adherence, and their association with short-term outcomes.\nMETHODS: In this prospective multicenter cohort study, consecutive patients with ECOPD-related acute hypoxemic-hypercapnic respiratory failure were enrolled across nine Italian hospitals and classified as guideline-adherent, NIV underuse, or NIV overuse according to ERS/ATS pH-based recommendations. The primary objective was to assess adherence to recommendations; the association between adherence patterns and the composite outcome of in-hospital death or endotracheal intubation was a secondary objective.\nRESULTS: Among 456 patients, 315 (69%) were guideline-adherent, 60 (13%) had NIV underuse, and 81 (18%) had NIV overuse. Underuse occurred predominantly in patients with mild respiratory acidosis receiving alternative respiratory support, mainly high-flow nasal cannula (HFNC), whereas overuse occurred primarily in hypercapnic patients without respiratory acidosis. The composite clinical outcome occurred in 48 patients (11%) and did not differ across adherence groups. After adjustment, neither NIV underuse (odds ratio [OR] 0.85, 95% confidence interval [CI] 0.33-2.20) nor overuse (OR 0.54, 95% CI 0.20-1.46) was associated with the composite clinical outcome, whereas higher Simplified Acute Physiology Score (SAPS) II was independently associated with it (OR 1.05, 95% CI 1.02-1.08).\nCONCLUSIONS: Deviations from ERS/ATS recommendations followed distinct clinical patterns and were not independently associated with the composite clinical outcome. Overall illness severity was consistently associated with adverse outcomes, highlighting the complexity of implementing NIV recommendations in routine clinical practice.",
       "meshTerms": [],
       "keywords": [
@@ -72432,7 +72588,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -72464,7 +72620,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "Applying the Choosing Wisely® methodology, a task force mandated by the Ventilation and Oxygen-therapy group (GAVO2) of the French Pulmonary Society (SPLF) was commissioned to draw up a series of expert recommendations on practical aspects of long-term non-invasive ventilation (NIV). These guidelines are annually updated. Several themes were taken up, notably including NIV configuration, efficacy and tolerance. For each topic, the experts reviewed recent data in the literature. Based on these data and on their own clinical experience, the experts developed a comprehensive analysis of recent insights, and went on to write out practical tips, which have been grouped together in a series of three articles, of which the first is dedicated to the monitoring of non-invasive ventilation.",
       "meshTerms": [],
       "keywords": [
@@ -72498,7 +72654,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-02T16:58:12.040Z",
+      "discoveredAt": "2026-12-03T21:07:29.201Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -72570,9 +72726,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261203_015656:guideline:2026-12-03",
+    "runId": "trend_review_20261204_060558:guideline:2026-12-04",
     "outcome": "published",
-    "publishedId": "pmid:42786382",
+    "publishedId": "pmid:40833837",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -72597,15 +72753,15 @@
             "error": null
           }
         ],
-        "mergedTotal": 146,
+        "mergedTotal": 145,
         "overlapCount": 2,
         "ptOnlyCount": 2,
         "expandedOnlyCount": 6,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan-Mar 01",
         "window": {
-          "minDate": "2026/11/03",
-          "maxDate": "2026/12/03"
+          "minDate": "2026/11/04",
+          "maxDate": "2026/12/04"
         },
         "retmax": 60,
         "topics": [
@@ -72622,8 +72778,8 @@
             "id": "pubmed-topic:sepsis_shock",
             "label": "패혈증·쇼크·혈역학",
             "succeeded": true,
-            "totalFound": 8,
-            "idsFetched": 8,
+            "totalFound": 7,
+            "idsFetched": 7,
             "truncated": false,
             "error": null
           },
@@ -72631,8 +72787,8 @@
             "id": "pubmed-topic:resp_airway",
             "label": "호흡·기도·기계환기",
             "succeeded": true,
-            "totalFound": 22,
-            "idsFetched": 22,
+            "totalFound": 21,
+            "idsFetched": 21,
             "truncated": false,
             "error": null
           },
@@ -72640,8 +72796,8 @@
             "id": "pubmed-topic:infection",
             "label": "감염 (비패혈증 국소)",
             "succeeded": true,
-            "totalFound": 19,
-            "idsFetched": 19,
+            "totalFound": 18,
+            "idsFetched": 18,
             "truncated": false,
             "error": null
           },
@@ -72649,8 +72805,8 @@
             "id": "pubmed-topic:neuro",
             "label": "신경 응급",
             "succeeded": true,
-            "totalFound": 13,
-            "idsFetched": 13,
+            "totalFound": 14,
+            "idsFetched": 14,
             "truncated": false,
             "error": null
           },
@@ -72667,8 +72823,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 10,
-            "idsFetched": 10,
+            "totalFound": 9,
+            "idsFetched": 9,
             "truncated": false,
             "error": null
           },
@@ -72709,7 +72865,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 136,
+        "topicOnlyCount": 135,
         "ptPmids": [
           "43044046",
           "42786382",
@@ -72719,9 +72875,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 146,
-          "enriched": 146,
-          "withAbstract": 114,
+          "requested": 145,
+          "enriched": 145,
+          "withAbstract": 113,
           "error": null
         }
       },
@@ -72774,7 +72930,7 @@
       ],
       "collectionError": null,
       "fit": {
-        "scored": 4,
+        "scored": 1,
         "batches": 1,
         "failed": 0,
         "error": null
@@ -72819,6 +72975,13 @@
           "stage": "region",
           "pmid": "42590856",
           "title": "International multidisciplinary consensus statement on sepsis code guidelines: A Delphi approach.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43125917",
+          "title": "2026 guideline updates for acute pulmonary embolism.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73069,15 +73232,15 @@
         },
         {
           "stage": "region",
-          "pmid": "43058059",
-          "title": "Surviving sepsis guideline suggesting Selective digestive decontamination is unsafe.",
+          "pmid": "42982695",
+          "title": "Persistent hypoperfusion in the Surviving Sepsis Campaign guidelines: an insufficiently defined treatment trigger.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
         {
           "stage": "region",
-          "pmid": "42982695",
-          "title": "Persistent hypoperfusion in the Surviving Sepsis Campaign guidelines: an insufficiently defined treatment trigger.",
+          "pmid": "43130236",
+          "title": "Oral care for patients on mechanical ventilation in the intensive care unit: a retrospective observational audit using SQUIRE guidelines.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73258,6 +73421,13 @@
         },
         {
           "stage": "region",
+          "pmid": "43123527",
+          "title": "Secondary Stroke Prevention in China: From Guideline Targets to Sustained Control.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "43095188",
           "title": "Safety and Efficacy of Intravenous Thrombolysis after DOAC Use in Acute Ischemic Stroke: A Systematic Review and Meta-Analysis in Light of Current Guidelines.",
           "region": null,
@@ -73300,8 +73470,8 @@
         },
         {
           "stage": "region",
-          "pmid": "42974351",
-          "title": "Endovascular Therapy in Intracranial Atherosclerotic Stenosis-Related Large Vessel Occlusion Stroke: A Brief Practice Update and Consensus Statement From the SVIN.",
+          "pmid": "42762208",
+          "title": "Achievement of Guideline-Recommended Targets in Stroke Survivors in Guangdong Province, China.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73316,13 +73486,6 @@
           "stage": "region",
           "pmid": "43077345",
           "title": "Secondary adrenal insufficiency prevalence in patients with euvolaemic hyponatraemia - analysis of a randomized controlled, parallel-group trial (standard care versus guideline based).",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43122337",
-          "title": "Ex vivo modelling and simulation to guide aztreonam/avibactam dosing recommendations for patients receiving continuous renal replacement therapy.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73457,12 +73620,12 @@
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:42786382",
+        "candidateId": "pmid:40833837",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-02T17:02:50.178Z",
+  "updatedAt": "2026-12-03T21:11:07.626Z",
   "configVersion": "guideline-v2"
 }
