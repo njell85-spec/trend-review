@@ -6265,6 +6265,72 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-04",
+      "pmid": "41794116",
+      "title": "Incessant versus recurrent refractory ventricular fibrillation: classification and prognosis in out-of-hospital cardiac arrest.",
+      "title_ko": "불응성 심실세동에서 지속형(incessant) 대 재발형(recurrent): 병원 밖 심정지에서의 분류와 예후",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111039",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "병원 밖 심정지의 불응성 심실세동(refractory VF)에서, 쇼크별 VF 반응(재발형 vs 지속형)을 분류하는 두 가지 방법이 서로 일치하는가, 그리고 그로부터 도출된 환자 단위 아형(재발형 단독, 혼합형, 지속형 단독)이 서로 다른 예후와 연관되는가?",
+      "pico": {
+        "population": "[USA] Among 1829 VF-SCA (ventricular fibrillation sudden cardiac arrest) patients in a retrospective cohort, 1018 (56%) had refractory VF-SCA, pragmatically defined as VF requiring ≥3 defibrillation attempts.",
+        "intervention": "Classification of shock-specific VF subtype as recurrent (successful defibrillation with VF recurrence) versus incessant (unsuccessful defibrillation without VF termination), using Method 1 (recurrent if >5 s of non-VF rhythm after shock) and Method 2 (rhythm evaluated at 6/8/10-s snapshots post-shock; VF absent = recurrent, present = incessant), generating three patient-level groups: recurrent only, mixed, and incessant only.",
+        "comparison": "Recurrent versus incessant classification compared between the two methods (agreement), and the three patient-level VF subtypes (recurrent only vs mixed vs incessant only) compared for prognosis.",
+        "outcome": "Agreement between classification methods was greatest using the 8-s snapshot for method 2 (shock-specific kappa = 0.97, patient-level kappa = 0.95)."
+      },
+      "pico_ko": {
+        "population": "[미국] 후향적 코호트의 VF-SCA(ventricular fibrillation sudden cardiac arrest, 심실세동 급성 심정지) 환자 1829명 중 1018명(56%)이 불응성 VF-SCA였으며, 이는 제세동 ≥3회를 요하는 VF로 실용적으로 정의되었다.",
+        "intervention": "쇼크별 VF 아형을 재발형(제세동 성공 후 VF 재발) 대 지속형(VF가 종료되지 않는 제세동 실패)으로 분류하였으며, Method 1(쇼크 후 non-VF 리듬이 >5초이면 재발형)과 Method 2(쇼크 후 6/8/10초 시점 snapshot에서 리듬 평가; VF 없으면 재발형, 있으면 지속형)를 사용하여 환자 단위 세 군(재발형 단독, 혼합형, 지속형 단독)을 생성하였다.",
+        "comparison": "두 방법 간 재발형 대 지속형 분류 일치도 비교, 그리고 세 가지 환자 단위 VF 아형(재발형 단독 vs 혼합형 vs 지속형 단독)의 예후 비교.",
+        "outcome": "분류 방법 간 일치도는 Method 2의 8초 snapshot을 사용할 때 가장 높았다(쇼크별 kappa = 0.97, 환자 단위 kappa = 0.95)."
+      },
+      "keyFindings": [
+        "Among 1829 VF-SCA patients, 1018 (56%) had refractory VF-SCA (≥3 shocks); of these 48% were recurrent, 36% mixed, and 16% incessant.",
+        "The two classification methods showed excellent agreement, greatest with the 8-s snapshot (shock-specific kappa = 0.97, patient-level kappa = 0.95).",
+        "Patient-level subtypes had distinct, progressively declining favorable survival: recurrent only 43%, mixed 36%, incessant only 22% (p < 0.001 test-for-trend)."
+      ],
+      "keyFindings_ko": [
+        "VF-SCA 환자 1829명 중 1018명(56%)이 불응성 VF-SCA(≥3회 쇼크)였으며, 그중 48%가 재발형, 36%가 혼합형, 16%가 지속형이었다.",
+        "두 분류 방법은 뛰어난 일치도를 보였고 8초 snapshot에서 가장 높았다(쇼크별 kappa = 0.97, 환자 단위 kappa = 0.95).",
+        "환자 단위 아형은 서로 뚜렷이 구분되며 양호한 생존이 점진적으로 감소하였다: 재발형 단독 43%, 혼합형 36%, 지속형 단독 22% (p < 0.001, test-for-trend)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 41794116",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41794116/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111039",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111039"
+        },
+        {
+          "label": "웹 — PubMed listing (PMID 41794116)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41794116/"
+        },
+        {
+          "label": "웹 — OHSU / Elsevier Pure official publication page (Resuscitation 2026;222:111039)",
+          "url": "https://ohsu.elsevierpure.com/en/publications/incessant-versus-recurrent-refractory-ventricular-fibrillation-cl/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed listing (PMID 41794116)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41794116/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "OHSU / Elsevier Pure official publication page (Resuscitation 2026;222:111039)",
+          "url": "https://ohsu.elsevierpure.com/en/publications/incessant-versus-recurrent-refractory-ventricular-fibrillation-cl/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6361,7 +6427,8 @@
       ],
       "2026-12": [
         "42203138",
-        "42312381"
+        "42312381",
+        "41794116"
       ]
     },
     "fulltextLen": {
@@ -6369,7 +6436,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 37271
+      "2026-12": 51082
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
