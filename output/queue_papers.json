@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "41761217",
-      "title": "Prevalence and outcomes of in-hospital cardiac arrest in the intensive care unit: a systematic review and meta-analysis.",
-      "journal": "Critical care (London, England)",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.9792000000000005,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "42264175",
       "title": "Health inequalities in out-of-hospital cardiac arrest incidence and bystander cardiopulmonary resuscitation rates in England 2018-23.",
       "journal": "Resuscitation",
@@ -986,6 +971,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-12-04"
+    },
+    {
+      "pmid": "41761217",
+      "title": "Prevalence and outcomes of in-hospital cardiac arrest in the intensive care unit: a systematic review and meta-analysis.",
+      "journal": "Critical care (London, England)",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.9792000000000005,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-12-04"
     }
   ],
   "rejected": [
@@ -1003,7 +1004,7 @@
   "lastRun": {
     "date": "2026-12-04",
     "outcome": "published",
-    "publishedId": "41794116"
+    "publishedId": "41761217"
   },
   "updatedAt": "2026-12-04"
 }
