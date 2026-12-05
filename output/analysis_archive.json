@@ -6378,6 +6378,63 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-05",
+      "pmid": "42264175",
+      "title": "Health inequalities in out-of-hospital cardiac arrest incidence and bystander cardiopulmonary resuscitation rates in England 2018-23.",
+      "title_ko": "영국의 병원 밖 심정지(OHCA) 발생률과 목격자 심폐소생술(BCPR) 시행률의 건강 불평등, 2018-23",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111162",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "영국에서 2018년부터 2023년까지, 높은 EMS-resuscitated OHCA 발생률과 낮은 bystander CPR(BCPR) 시행률로 정의되는 지속적 '고위험' 지역은 어디이며, 이 지역의 지역사회 특성과 결과(ROSC, 생존율)는 저위험 지역과 어떻게 다른가?",
+      "pico": {
+        "population": "[England] 165,701 OHCA patients mapped to 2102 postcode districts from the OHCA Outcomes registry between 2018 and 2023, with geocoded case locations linked to 2021 Census data; MeSH indicates Female, Male, and Aged patients.",
+        "intervention": "Residence in a high-risk area (N = 499 postcode districts), defined as having high incidence of EMS-resuscitated OHCAs and low bystander cardiopulmonary resuscitation (BCPR) rates; these areas were more urban, deprived, and ethnically diverse with lower shockable rhythm and public access defibrillation rates.",
+        "comparison": "Low-risk areas (postcode districts with lower OHCA incidence and higher BCPR rates).",
+        "outcome": "Identification of high-risk areas: BCPR was received in about 71.2% of OHCAs in high-risk areas versus 79.1% in low-risk areas; around 23.6% of postcode districts remain high-risk, with geographic patterns slightly shifted since 2013-2015. Temporal changes were assessed with the Wilcoxon signed-rank test (no p-values or confidence intervals reported in the abstract)."
+      },
+      "pico_ko": {
+        "population": "[영국] OHCA Outcomes registry에서 2018년부터 2023년 사이 2102개 우편번호 구역(postcode district)에 매핑된 165,701명의 OHCA 환자; geocoded 발생 위치를 2021년 Census 자료와 연계; MeSH상 여성, 남성, 고령(Aged) 환자 포함.",
+        "intervention": "고위험 지역(high-risk area, N = 499개 우편번호 구역) 거주 — 높은 EMS-resuscitated OHCA 발생률과 낮은 bystander CPR(BCPR) 시행률로 정의; 이들 지역은 더 도시적이고, 빈곤(deprived)하며, 민족적으로 다양하고, shockable rhythm 및 public access defibrillation(PAD) 비율이 낮았다.",
+        "comparison": "저위험 지역(low-risk area) — OHCA 발생률이 더 낮고 BCPR 시행률이 더 높은 우편번호 구역.",
+        "outcome": "고위험 지역 식별: 고위험 지역에서는 약 71.2%의 OHCA가 BCPR을 받은 반면 저위험 지역은 79.1%였다; 약 23.6%의 우편번호 구역이 여전히 고위험으로 남아 있고, 지리적 패턴은 2013-2015년 이후 약간 이동했다. 시간적 변화는 Wilcoxon signed-rank test로 평가했다(초록에 p-value나 confidence interval은 보고되지 않음)."
+      },
+      "keyFindings": [
+        "Between 2018 and 2023, 165,701 OHCA patients were mapped to 2102 postcode districts; 499 districts (about 23.6%) remained high-risk, and these were more urban, deprived, and ethnically diverse with lower shockable rhythm and public access defibrillation rates.",
+        "BCPR was delivered in about 71.2% of OHCAs in high-risk areas versus 79.1% in low-risk areas, yet ROSC (27.4% vs 26.5%) and survival (8.2% vs 7.9%) were slightly higher in high-risk areas.",
+        "Geographic and socioeconomic disparities in OHCA incidence, BCPR, and survival have persisted essentially unchanged since 2013-2015, with only slight shifts in geographic patterns."
+      ],
+      "keyFindings_ko": [
+        "2018년부터 2023년까지 165,701명의 OHCA 환자가 2102개 우편번호 구역에 매핑되었고, 499개 구역(약 23.6%)이 여전히 고위험으로 남았으며 이들은 더 도시적·빈곤·민족 다양하고 shockable rhythm 및 public access defibrillation 비율이 낮았다.",
+        "고위험 지역에서는 약 71.2%의 OHCA가 BCPR을 받았고 저위험 지역은 79.1%였으나, ROSC(27.4% 대 26.5%)와 생존율(8.2% 대 7.9%)은 고위험 지역에서 오히려 약간 더 높았다.",
+        "OHCA 발생률·BCPR·생존율의 지리적·사회경제적 불평등은 2013-2015년 이후 지리적 패턴만 약간 이동했을 뿐 사실상 변하지 않고 지속되고 있다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42264175",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42264175/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111162",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111162"
+        },
+        {
+          "label": "웹 — PubMed — Health inequalities in OHCA incidence and bystander CPR rates in England 2018-23 (PMID 42264175)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42264175/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed — Health inequalities in OHCA incidence and bystander CPR rates in England 2018-23 (PMID 42264175)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42264175/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6476,7 +6533,8 @@
         "42203138",
         "42312381",
         "41794116",
-        "41761217"
+        "41761217",
+        "42264175"
       ]
     },
     "fulltextLen": {
@@ -6484,7 +6542,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 61491
+      "2026-12": 62311
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
