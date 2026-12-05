@@ -1397,23 +1397,6 @@
       "status": "queued"
     },
     {
-      "pmid": "35816237",
-      "title": "Intracranial pressure: current perspectives on physiology and monitoring.",
-      "journal": "Intensive Care Med",
-      "score": 6.4,
-      "topic": "neuro",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "두개내압 생리·모니터링 — 신경 응급 핵심",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "35833958",
       "title": "Imaging the acute respiratory distress syndrome: past, present and future.",
       "journal": "Intensive Care Med",
@@ -16844,6 +16827,130 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "35816237",
+      "title": "Intracranial pressure: current perspectives on physiology and monitoring.",
+      "journal": "Intensive Care Med",
+      "score": 6.4,
+      "topic": "neuro",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "두개내압 생리·모니터링 — 신경 응급 핵심",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-05",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "35816237",
+          "title": "Intracranial pressure: current perspectives on physiology and monitoring.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2022-7-12",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35816237/",
+          "doi": "10.1007/s00134-022-06786-y"
+        },
+        "title_ko": "두개내압(ICP): 생리와 모니터링에 대한 현재의 관점",
+        "scope_ko": "중증 외상성 뇌손상·지주막하출혈·악성 뇌경색 등 생명을 위협하는 뇌손상에서 두개내압(ICP) 모니터링을 다루는 종설로, ICP 모니터링의 역사와 기저 병태생리, 그리고 왜·언제·어떻게 ICP를 측정하고 활용하는 것이 최선인지에 대한 현재의 관점을 정리한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "ICP 모니터링의 임상적 역할",
+            "body_ko": "두개내압(ICP) 모니터링은 오늘날 중증 외상성 뇌손상, 지주막하출혈, 악성 뇌경색 등 생명을 위협하는 여러 뇌손상의 임상 진료에서 필수적인 요소로 여겨진다. ICP 모니터링은 ① 팽창하는 두개내 종괴성 병변을 경고하고, ② 탈출(herniation) 사건을 예방하거나 치료하며, ③ 뇌로의 영양 공급을 방해하는 압력 상승을 막는 역할을 한다.\n\n또한 ICP 측정은 뇌관류압(CPP)의 계산과 뇌혈관 자동조절(cerebrovascular autoregulation) 상태의 추정을 가능하게 한다. 즉 ICP는 단독 수치로서뿐 아니라, 이를 바탕으로 유도되는 CPP와 자동조절 평가를 통해 뇌 관류를 관리하는 토대가 된다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "역사와 기저 병태생리",
+            "body_ko": "저자들은 이 기술에 대한 반세기(a half century)에 걸친 경험에서 비롯된 지식의 축적을 바탕으로, ICP 모니터링의 역사와 그 기저에 있는 병태생리를 함께 개관한다.\n\n그러한 지식의 진보에도 불구하고, ICP 측정의 근본적인 측면들과 관련하여 중요한 논쟁들이 여전히 남아 있다는 점을 강조한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "남아 있는 핵심 논쟁",
+            "body_ko": "저자들은 ICP 측정의 매우 기본적인 측면에서조차 중요한 논쟁이 지속되고 있다고 지적한다. 구체적으로 ① 모니터링의 적응증(indications for monitoring), ② ICP 치료 역치(ICP treatment thresholds), ③ 두개내압 상승(intracranial hypertension)의 관리라는 세 가지 근본 쟁점을 든다.\n\n이 종설은 이러한 미해결 쟁점들을 전제로, 왜(why)·언제(when)·어떻게(how) ICP 모니터링을 사용하는 것이 최선인지에 대한 현재의 관점을 제시한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "침습적 측정과 부상하는 비침습적 기술",
+            "body_ko": "ICP는 전형적으로 침습적(invasively) 방법으로 평가된다. 그러나 본질적으로 위험이 더 낮은 여러 신흥 비침습적(non-invasive) 기술들이 등장하고 있으며, 이들이 유망한 가능성을 보이고 있다고 저자들은 기술한다.\n\n(초록은 이들 비침습 기술의 구체적 종류나 성능 수치를 나열하지 않으며, '위험이 더 낮다'와 '유망하다'는 수준의 서술에 머문다. 아래 보강 절의 구체적 방법·수치는 본 논문 본문이 아니라 별도 2차 출처에서 온 것이다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "선별적 다중 신경모니터링의 병용",
+            "body_ko": "선별된 증례(selected cases)에서는 추가적인 신경모니터링(additional neuromonitoring)을 병용하여 ICP 모니터링 정보의 해석을 보조하고, 그에 따라 표적 치료(directed treatment)를 적절히 조정할 수 있다.\n\n즉 저자들은 ICP 수치를 단독으로 해석하기보다, 보조적 신경모니터링과 함께 종합적으로 판단하여 치료를 개별화하는 접근을 제시한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "근거 기반 확충의 우선순위",
+            "body_ko": "ICP 모니터링, 그와 관련된 기술, 그리고 관리 전반에 대한 근거 기반(evidence base)을 확충하려는 추가적 노력은 신경외과와 신경집중치료(neurocritical care) 분야에서 여전히 높은 우선순위로 남아 있다고 저자들은 맺는다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] ICP 치료 역치와 CPP 목표, 그리고 ICP '부담(dose)' 개념",
+            "body_ko": "본 논문이 '치료 역치 논쟁'으로 지목한 쟁점의 구체적 수치는 동일 주제의 공개 종설에서 다음과 같이 정리된다. 초기 Brain Trauma Foundation(BTF) 지침은 'ICP 20–25 mm Hg를 초과하면 ICP 저하 치료를 시작한다'고 권고했으나, 2017년 개정에서 ICP 치료 역치를 22 mm Hg로, CPP 목표 범위를 60–70 mm Hg로 제시하였다.\n\n한편 단순한 역치 초과 여부를 넘어, 'ICP 시간 용량(time dose of ICP)' 즉 기록 기간 동안 역치 위로 쌓인 곡선하면적(AUC)이 주목받고 있다. 이는 상승의 지속시간과 강도를 함께 반영하여 '역치 초과 시간 비율'보다 이점이 있으며, 여러 연구에서 불량한 예후와 연관되지만 기존 지표 대비 우월성에 대한 합의는 아직 확립되지 않았다.\n\n파형에서 유도되는 지표로는 진폭(AMP) — 값이 높으면 두개척수 순응도(craniospinal compliance) 저하를 시사 — 와, AMP와 ICP의 상관으로 순응도를 추정하는 RAP 지수(1에 가까우면 순응도 소실)가 거론된다. 또한 수십 년에 걸쳐 역치 달성률은 개선되었음에도 중등도–중증 TBI의 사망률·이환율은 크게 변하지 않았다는 역설이 '일률적(one-size-fits-all)' 집단 기반 지침의 한계로 지적된다.\n— 보강 출처: Stein et al., Neurotrauma Reports 2023 — ICP Monitoring and Treatment Thresholds in Acute Neural Injury (narrative review, open access PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC10457629/)",
+            "origin": "augmented",
+            "sourceLabel": "Stein et al., Neurotrauma Reports 2023 — ICP Monitoring and Treatment Thresholds in Acute Neural Injury (narrative review, open access PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10457629/"
+          },
+          {
+            "heading_ko": "[웹 보강] 자동조절 기반 개별화: PRx와 CPPopt",
+            "body_ko": "본 논문이 언급한 '뇌혈관 자동조절 상태 추정'과 '치료 개별화'의 구체적 도구는 다음과 같이 정리된다. 압력반응지수(PRx, pressure reactivity index)는 동맥압과 ICP의 상관을 이용해 자동조절 상태를 추정하며, PRx를 ICP에 대해 도시하여 PRx가 +0.20 이상으로 유지되는 지점을 '개별 ICP 역치(individualized ICP threshold, iICP)'로 삼는 접근이 제시된다.\n\n최적 CPP(CPPopt) 개념에서는, 개인별로 맞춘 CPP 목표가 지침 기반의 고정 CPP 목표보다 예후와 더 강한 연관을 보인다는 연구들이 보고된다. 이는 집단 평균 역치의 한계를 보완하려는 개별화 전략의 근거로 제시된다.\n— 보강 출처: Stein et al., Neurotrauma Reports 2023 (narrative review, open access PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC10457629/)",
+            "origin": "augmented",
+            "sourceLabel": "Stein et al., Neurotrauma Reports 2023 (narrative review, open access PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10457629/"
+          },
+          {
+            "heading_ko": "[웹 보강] 실제 임상에서의 개별화·파형·비침습 활용 (전문가 서베이)",
+            "body_ko": "전 세계 전문가 대상 서베이는 본 논문이 시사한 '고정 수치에서 벗어난 개별화' 경향을 실측으로 보여준다. 응답자(109명) 중 22 mm Hg 역치를 엄격히 고수하는 비율은 27.5%에 불과했고, 약 62.4%는 '컷오프 선택에 더 유연하다'고 답했다.\n\n파형 형태(ICP pulse morphology)에 대해서는 76.1%가 해석에 자신감을 보였으며, ICP가 18–22 mm Hg이면서 순응도 저하를 시사하는 비정상 파형을 보일 때 77%가 치료 강도를 상향했다. 정량 지표로는 P2/P1 비(ratio)와 정점까지의 시간(time-to-peak)이 순응도 저하의 유망한 기술자로 부상했다. 응답자의 약 65%가 향후 지침에 ICP 파형 분석을 포함하는 데 찬성했다.\n\n비침습 기법으로는 경두개도플러(TCD, 66.1%)와 시신경초 초음파(ONSD, 60.6%)가 가장 많이 쓰였고, ONSD 사용은 중·저소득국(80%)에서 고소득국(40.7%)보다 높았다. CPP 관리에서도 60–70 mm Hg 범위를 '보조 수단으로 뒷받침될 때만' 추구한다는 응답이 40.3%, 이 범위를 아예 포기했다는 응답이 23.8%였다. 또한 55%가 동맥압 변환기 영점을 이주(tragus)가 아닌 심장 높이에 두었는데, 이는 CPP를 10–20 mm Hg 과대평가할 수 있다는 점이 지적된다.\n— 보강 출처: Robba/Citerio et al. — Global expert survey on ICP monitoring and individualized management (open access PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11599332/)",
+            "origin": "augmented",
+            "sourceLabel": "Robba/Citerio et al. — Global expert survey on ICP monitoring and individualized management (open access PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599332/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "cfedf0c61c97614f15712c0c81361e74d10f10402740f88c28bfcb4eed31b12a",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-05T03:06:29.332Z",
+          "resultFingerprint": "de1137d5ef6bcd63aa560c3392f8377994214542b27bf34682c518f49c9f972a",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 3,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "침상에서 ICP는 단일 역치(예: >22 mm Hg)를 기계적으로 적용하기보다, CPP·자동조절(PRx/CPPopt)·파형 형태·추가 신경모니터링과 함께 종합 해석하여 환자별로 개별화하는 방향으로 무게가 이동하고 있다. ICP 모니터링은 종괴 확장·탈출 경고와 뇌관류 관리의 핵심 도구로 유지되며, TCD·ONSD 등 위험이 낮은 비침습 기법은 특히 침습 모니터링이 어려운 환경에서 보조적 역할을 넓히고 있다. 다만 적응증·치료 역치·두개내압 상승 관리의 근본 논쟁은 아직 미해결로, 고정 수치를 과신하지 말고 추세·파형·관류 지표를 함께 보라는 것이 이 종설의 함의다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 35816237",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35816237/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-022-06786-y",
+            "url": "https://doi.org/10.1007/s00134-022-06786-y"
+          },
+          {
+            "label": "웹 — Stein et al., Neurotrauma Reports 2023 — ICP Monitoring and Treatment Thresholds in Acute Neural Injury (narrative review, open access)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10457629/"
+          },
+          {
+            "label": "웹 — Global expert survey on ICP monitoring and individualized management in neurocritical care (open access)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11599332/"
+          },
+          {
+            "label": "웹 — PubMed record — Hawryluk et al., Intracranial pressure: current perspectives on physiology and monitoring (Intensive Care Med 2022)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35816237/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -16901,9 +17008,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "outcome": "published",
-    "publishedId": "35802139"
+    "publishedId": "35816237"
   },
-  "updatedAt": "2026-12-04"
+  "updatedAt": "2026-12-05"
 }

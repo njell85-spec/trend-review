@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42264175",
-      "title": "Health inequalities in out-of-hospital cardiac arrest incidence and bystander cardiopulmonary resuscitation rates in England 2018-23.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.950000000000001,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "42674240",
       "title": "Cerebral tissue oxygen saturation at defibrillation and return of spontaneous circulation in out-of-hospital cardiac arrest with a shockable rhythm.",
       "journal": "Resuscitation",
@@ -987,6 +972,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-12-04"
+    },
+    {
+      "pmid": "42264175",
+      "title": "Health inequalities in out-of-hospital cardiac arrest incidence and bystander cardiopulmonary resuscitation rates in England 2018-23.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.950000000000001,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-12-05"
     }
   ],
   "rejected": [
@@ -1002,9 +1003,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "outcome": "published",
-    "publishedId": "41761217"
+    "publishedId": "42264175"
   },
-  "updatedAt": "2026-12-04"
+  "updatedAt": "2026-12-05"
 }
