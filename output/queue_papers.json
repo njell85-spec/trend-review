@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42674240",
-      "title": "Cerebral tissue oxygen saturation at defibrillation and return of spontaneous circulation in out-of-hospital cardiac arrest with a shockable rhythm.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.95,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-22"
-    },
-    {
       "pmid": "43050661",
       "title": "Acute Respiratory Distress Syndrome.",
       "journal": "The New England journal of medicine",
@@ -988,6 +973,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-12-05"
+    },
+    {
+      "pmid": "42674240",
+      "title": "Cerebral tissue oxygen saturation at defibrillation and return of spontaneous circulation in out-of-hospital cardiac arrest with a shockable rhythm.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.95,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-22",
+      "publishedAt": "2026-12-06"
     }
   ],
   "rejected": [
@@ -1003,9 +1004,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "outcome": "published",
-    "publishedId": "42264175"
+    "publishedId": "42674240"
   },
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }
