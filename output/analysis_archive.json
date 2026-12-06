@@ -6435,6 +6435,63 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-06",
+      "pmid": "42674240",
+      "title": "Cerebral tissue oxygen saturation at defibrillation and return of spontaneous circulation in out-of-hospital cardiac arrest with a shockable rhythm.",
+      "title_ko": "제세동 시점의 뇌조직 산소포화도(SctO2)와 쇼크 가능 리듬 병원외 심정지에서의 자발순환회복(ROSC)",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111286",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "병원 도착 시에도 소생술이 지속적으로 필요한 병원외 심정지(OHCA) 환자에서, 첫 병원내 제세동 시점의 뇌조직 산소포화도(SctO2)가 높을수록 그 제세동 후 자발순환회복(ROSC)과 연관되는가?",
+      "pico": {
+        "population": "[Japan] Adult patients with out-of-hospital cardiac arrest who underwent SctO2 monitoring during ongoing CPR and received in-hospital defibrillation for ventricular fibrillation or pulseless ventricular tachycardia; the first monitored defibrillation per patient was analyzed (19 ROSC vs 68 without ROSC at cutoff analysis), and all 194 monitored defibrillations (41 followed by ROSC) were analyzed secondarily.",
+        "intervention": "Cerebral tissue oxygen saturation (SctO2) measured at each patient's first defibrillation after in-hospital monitoring began; higher SctO2 as the exposure (per 1% increase), with an exploratory cut-off of 44.5%.",
+        "comparison": "Lower SctO2 at defibrillation (patients/defibrillations not achieving ROSC); median SctO2 38.1% [IQR 33.8-41.8] without ROSC versus 48.8% [47.2-53.6] with ROSC.",
+        "outcome": "Return of spontaneous circulation (ROSC) after the first monitored defibrillation. After adjusting for site, arrest-to-defibrillation time, and epinephrine within 2 min, the odds ratio was 1.48 per 1% increase in SctO2 (95% CI 1.22-1.80; P < 0.001); AUROC 0.961 (95% CI 0.917-0.991)."
+      },
+      "pico_ko": {
+        "population": "[일본] 지속적인 CPR 중 SctO2 모니터링을 받았고 심실세동 또는 무맥성 심실빈맥에 대해 병원내 제세동을 받은 성인 병원외 심정지 환자; 환자당 첫 모니터링된 제세동을 분석(cutoff 분석에서 ROSC 19명 vs 비ROSC 68명)했고, 전체 194회의 모니터링된 제세동(41회가 ROSC로 이어짐)을 이차적으로 분석했다.",
+        "intervention": "병원내 모니터링 시작 후 각 환자의 첫 제세동 시점에 측정한 뇌조직 산소포화도(SctO2); 노출 변수는 높은 SctO2(1% 증가당)이며, 탐색적 cut-off는 44.5%.",
+        "comparison": "제세동 시점의 낮은 SctO2(ROSC에 도달하지 못한 환자/제세동); 중앙값 SctO2는 비ROSC군 38.1% [IQR 33.8-41.8] 대 ROSC군 48.8% [47.2-53.6].",
+        "outcome": "첫 모니터링된 제세동 후의 자발순환회복(ROSC). site, arrest-to-defibrillation time, 2분 이내 epinephrine 투여를 보정한 후, SctO2 1% 증가당 odds ratio는 1.48 (95% CI 1.22-1.80; P < 0.001); AUROC 0.961 (95% CI 0.917-0.991)."
+      },
+      "keyFindings": [
+        "Higher SctO2 at the first monitored defibrillation was strongly associated with ROSC: adjusted OR 1.48 per 1% increase (95% CI 1.22-1.80; P < 0.001), with excellent discrimination (AUROC 0.961, 95% CI 0.917-0.991).",
+        "Median SctO2 was markedly higher with ROSC (48.8% [IQR 47.2-53.6]) than without ROSC (38.1% [33.8-41.8]); an exploratory cutoff of 44.5% gave sensitivity 94.7% (18/19) and specificity 89.7% (61/68).",
+        "The association was consistent in the secondary GLMM of all 194 monitored defibrillations (41 followed by ROSC): OR 1.56 per 1% increase (95% CI 1.34-1.82; P < 0.001)."
+      ],
+      "keyFindings_ko": [
+        "첫 모니터링된 제세동 시점의 높은 SctO2는 ROSC와 강하게 연관됨: 보정 OR 1.48/1% 증가 (95% CI 1.22-1.80; P < 0.001), 판별력도 우수(AUROC 0.961, 95% CI 0.917-0.991).",
+        "중앙값 SctO2는 ROSC군(48.8% [IQR 47.2-53.6])이 비ROSC군(38.1% [33.8-41.8])보다 뚜렷이 높았고, 탐색적 cut-off 44.5%에서 sensitivity 94.7% (18/19), specificity 89.7% (61/68).",
+        "전체 194회 모니터링된 제세동(41회 ROSC)을 분석한 이차 GLMM에서도 연관성이 일관됨: OR 1.56/1% 증가 (95% CI 1.34-1.82; P < 0.001)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42674240",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42674240/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111286",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111286"
+        },
+        {
+          "label": "웹 — PubMed — Cerebral tissue oxygen saturation at defibrillation and ROSC in OHCA with a shockable rhythm (PMID 42674240)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42674240/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed — Cerebral tissue oxygen saturation at defibrillation and ROSC in OHCA with a shockable rhythm (PMID 42674240)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42674240/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6534,7 +6591,8 @@
         "42312381",
         "41794116",
         "41761217",
-        "42264175"
+        "42264175",
+        "42674240"
       ]
     },
     "fulltextLen": {
@@ -6542,7 +6600,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 62311
+      "2026-12": 63255
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
