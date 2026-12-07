@@ -6492,6 +6492,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-07",
+      "pmid": "43050661",
+      "title": "Acute Respiratory Distress Syndrome.",
+      "title_ko": "급성호흡곤란증후군(ARDS)",
+      "journal": "The New England journal of medicine",
+      "doi": "10.1056/NEJMra2601172",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "급성 저산소성 호흡부전 성인 환자에서 ARDS를 어떻게 정의·진단·관리해야 하며, 예후를 개선할 수 있는 새로운 정밀의학(precision medicine) 접근법은 무엇인가?",
+      "pico": {
+        "population": "[International] Patients with acute hypoxemic respiratory failure due to ARDS, a common cause arising in patients with pneumonia, sepsis, aspiration of gastric contents, severe trauma, or other inciting triggers; the syndrome is defined by the core elements of acute onset, hypoxemia, and bilateral radiographic opacities. (Narrative review article — no enrolled cohort; sample size not applicable.)",
+        "intervention": "Management strategies including identification and treatment of the underlying cause of ARDS, avoidance of ventilator-induced lung injury and volume overload, strategies for supporting nonintubated patients, personalization of positive end-expiratory pressure, innovative ventilatory strategies, use of glucocorticoids, and precision-medicine approaches focused on discrete biologic, radiographic, or physiological subphenotypes. (No specific doses or thresholds stated in the abstract.)",
+        "comparison": null,
+        "outcome": "No quantitative primary outcome reported; as a narrative review the article states no sample size, effect sizes, confidence intervals, or p-values. The authors conclude that precision-medicine approaches targeting subphenotypes may improve outcomes and that prospective trials of these approaches are ongoing."
+      },
+      "pico_ko": {
+        "population": "[다국가] ARDS로 인한 급성 저산소성 호흡부전 환자. ARDS는 폐렴, 패혈증(sepsis), 위 내용물 흡인(aspiration), 중증 외상 또는 기타 유발 요인을 가진 환자에서 흔히 발생하며, 급성 발병·저산소혈증·양측 방사선학적 음영이라는 핵심 요소로 정의된다. (서술적 종설 논문 — 등록 코호트 없음, 표본 수 해당 없음.)",
+        "intervention": "ARDS 기저 원인의 식별 및 치료, 인공호흡기 유발 폐손상(ventilator-induced lung injury) 및 용적 과부하 회피, 비삽관 환자 지지 전략, 호기말양압(PEEP)의 개인화, 혁신적 환기 전략, 글루코코르티코이드(glucocorticoid) 사용, 그리고 생물학적·방사선학적·생리학적 아표현형(subphenotype)에 초점을 둔 정밀의학 접근법을 포함한 관리 전략. (초록에 구체적 용량·역치는 명시되지 않음.)",
+        "comparison": null,
+        "outcome": "정량적 일차 결과는 보고되지 않음. 서술적 종설이므로 표본 수, 효과 크기, 신뢰구간, p-value가 제시되지 않는다. 저자들은 아표현형을 표적으로 하는 정밀의학 접근법이 예후를 개선할 수 있으며, 이에 대한 전향적 임상시험이 진행 중이라고 결론짓는다."
+      },
+      "keyFindings": [
+        "Although the ARDS definition has evolved over decades, its core elements remain consistent: acute onset, hypoxemia, and bilateral radiographic opacities, with common triggers being pneumonia, sepsis, aspiration of gastric contents, and severe trauma.",
+        "The foundations of management are identification and treatment of the underlying cause together with avoidance of ventilator-induced lung injury and volume overload.",
+        "Ongoing controversies include support of nonintubated patients, personalization of PEEP, innovative ventilatory strategies, and glucocorticoid use; precision-medicine approaches targeting biologic, radiographic, or physiological subphenotypes may improve outcomes, with prospective trials ongoing."
+      ],
+      "keyFindings_ko": [
+        "ARDS의 정의는 수십 년에 걸쳐 변화했지만 핵심 요소(급성 발병, 저산소혈증, 양측 방사선학적 음영)는 일관되게 유지되며, 흔한 유발 요인은 폐렴·패혈증(sepsis)·위 내용물 흡인(aspiration)·중증 외상이다.",
+        "관리의 기본은 기저 원인의 식별 및 치료와 함께 인공호흡기 유발 폐손상(ventilator-induced lung injury) 및 용적 과부하의 회피이다.",
+        "비삽관 환자 지지, PEEP 개인화, 혁신적 환기 전략, 글루코코르티코이드(glucocorticoid) 사용 등이 지속적 논쟁거리이며, 생물학적·방사선학적·생리학적 아표현형(subphenotype)을 표적으로 하는 정밀의학 접근법이 예후를 개선할 수 있어 전향적 임상시험이 진행 중이다."
+      ],
+      "evidenceLevel": "Very Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 43050661",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43050661/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1056/NEJMra2601172",
+          "url": "https://doi.org/10.1056/NEJMra2601172"
+        },
+        {
+          "label": "웹 — NEJM official article page (DOI 10.1056/NEJMra2601172)",
+          "url": "https://www.nejm.org/doi/abs/10.1056/NEJMra2601172"
+        },
+        {
+          "label": "웹 — PubMed record PMID 43050661",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43050661/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "NEJM official article page (DOI 10.1056/NEJMra2601172)",
+          "url": "https://www.nejm.org/doi/abs/10.1056/NEJMra2601172",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "PubMed record PMID 43050661",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43050661/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6592,7 +6658,8 @@
         "41794116",
         "41761217",
         "42264175",
-        "42674240"
+        "42674240",
+        "43050661"
       ]
     },
     "fulltextLen": {
@@ -6600,7 +6667,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 63255
+      "2026-12": 64271
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
