@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "43050661",
-      "title": "Acute Respiratory Distress Syndrome.",
-      "journal": "The New England journal of medicine",
-      "score": 8.6,
-      "topic": "resp_airway",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 8.108,
-        "cooldownPenalty": -0.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-30"
-    },
-    {
       "pmid": "41731600",
       "title": "Critical illness-related corticosteroid insufficiency after acute brain hemorrhage surgery: a prospective cohort study with a randomized trial of hydrocortisone : HYdrocortisone theraPy in nEurocRitical illness; HYPER study.",
       "journal": "Critical care (London, England)",
@@ -989,6 +974,22 @@
       },
       "addedAt": "2026-11-22",
       "publishedAt": "2026-12-06"
+    },
+    {
+      "pmid": "43050661",
+      "title": "Acute Respiratory Distress Syndrome.",
+      "journal": "The New England journal of medicine",
+      "score": 8.6,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8.108,
+        "cooldownPenalty": -0.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30",
+      "publishedAt": "2026-12-07"
     }
   ],
   "rejected": [
@@ -1004,9 +1005,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "outcome": "published",
-    "publishedId": "42674240"
+    "publishedId": "43050661"
   },
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07"
 }
