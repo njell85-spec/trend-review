@@ -91,6 +91,126 @@
         "llmCalled": false
       },
       "addedAt": "2026-11-30"
+    },
+    {
+      "pmid": "43001740",
+      "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
+      "journal": "The New England journal of medicine",
+      "score": 9.5,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42878628",
+      "title": "Weaning Strategies for High-Flow Nasal Cannula in Critically Ill Adults: A Randomized Clinical Trial.",
+      "journal": "Critical care medicine",
+      "score": 9,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.9792000000000005,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42904879",
+      "title": "Music Therapy During Weaning From Invasive Mechanical Ventilation in the ICU: A Randomized Controlled Trial.",
+      "journal": "Critical care medicine",
+      "score": 8.5,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.539200000000001,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42895015",
+      "title": "ICare-FASTER (Improving Care by Faster Risk Stratification Through Use of High-Sensitivity Point-of-Care Troponin in Patients Presenting With Possible Acute Coronary Syndrome in the Emergency Department): A Stepped-Wedge Cluster-Randomized Trial.",
+      "journal": "Circulation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.460000000000001,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42492623",
+      "title": "Associations between pulsed oxygen saturation during out-of-hospital cardiopulmonary resuscitation, cardiopulmonary resuscitation quality and return of spontaneous circulation.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42378681",
+      "title": "Modeling the Cost-Effectiveness of Incorporating Extracorporeal Cardiopulmonary Resuscitation Strategy in Out-of-Hospital Cardiac Arrest Patients.",
+      "journal": "Critical care medicine",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42379417",
+      "title": "Pre-hospital neurological risk stratification at return of spontaneous circulation (ROSC) after out-of-hospital cardiac arrest - the Pre-MIRACLE score.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42264174",
+      "title": "Temporal trends in treatment and outcomes of patients with cardiac arrest due to pulmonary embolism: a nationwide inpatient database study.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08"
     }
   ],
   "published": [
