@@ -1686,23 +1686,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "36808215",
-      "title": "How to manage coagulopathies in critically ill patients.",
-      "journal": "Intensive Care Med",
-      "score": 5.6,
-      "topic": "general_em_ccm",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "중환자 응고장애 관리 — 중환자 실무 종설",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "37552332",
       "title": "Precision management of acute kidney injury in the intensive care unit: current state of the art.",
       "journal": "Intensive Care Med",
@@ -17177,6 +17160,133 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "36808215",
+      "title": "How to manage coagulopathies in critically ill patients.",
+      "journal": "Intensive Care Med",
+      "score": 5.6,
+      "topic": "general_em_ccm",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "중환자 응고장애 관리 — 중환자 실무 종설",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-08",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "36808215",
+          "title": "How to manage coagulopathies in critically ill patients.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2023-2-23",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36808215/",
+          "doi": "10.1007/s00134-023-06980-6"
+        },
+        "title_ko": "중증 환자의 응고장애를 어떻게 관리할 것인가",
+        "scope_ko": "중환자에서 흔하고 중대한 합병증인 응고장애를, 바탕 질환에 따라 달라지는 병태생리와 임상 양상을 근거로 '지배적 임상 표현형(phenotype)'에 따라 출혈성 응고장애와 혈전성 응고장애로 나누어, 각각의 병태생리와 치료의 차이를 논하는 종설이다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "개요 — 표현형에 따른 응고장애 분류",
+            "body_ko": "응고장애는 중증 환자에서 흔하게 발생하는 중대한 합병증이며, 그 병태생리와 임상 양상은 바탕이 되는 질환에 따라 다양하게 나타난다. 이 종설은 지배적인 임상 표현형(dominant clinical phenotype)을 기준으로 응고장애를 두 가지로 구분한다. 하나는 저응고(hypocoagulable) 및 과섬유소용해(hyperfibrinolysis) 상태를 특징으로 하는 '출혈성 응고장애(hemorrhagic coagulopathies)'이고, 다른 하나는 전신적 혈전경향(prothrombotic)과 항섬유소용해(antifibrinolytic) 표현형을 특징으로 하는 '혈전성 응고장애(thrombotic coagulopathies)'이다. 저자들은 이 흔한 응고장애들 사이의 병태생리와 치료의 차이를 논의한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "출혈성 응고장애(hemorrhagic coagulopathies)",
+            "body_ko": "출혈성 응고장애는 저응고(hypocoagulable) 상태와 과섬유소용해(hyperfibrinolysis) 상태를 특징으로 하는 표현형이다. 본 종설은 이 표현형을 지배적 임상 양상이 출혈인 응고장애군으로 묶어, 그 병태생리와 치료를 혈전성 표현형과 구분하여 다룬다. (제공된 초록 수준에서 확인된 내용이며, 세부 치료 역치·용량은 본문 전문에서 다루어지나 본 과제에서 전문을 확보하지 못했다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "혈전성 응고장애(thrombotic coagulopathies)",
+            "body_ko": "혈전성 응고장애는 전신적 혈전경향(prothrombotic)과 항섬유소용해(antifibrinolytic) 표현형을 특징으로 한다. 본 종설은 지배적 임상 양상이 혈전형성인 응고장애군을 이 범주로 묶어, 출혈성 표현형과는 다른 병태생리와 치료 접근을 논한다. (제공된 초록 수준에서 확인된 내용이다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 진단과 점수체계 — SIC / ISTH overt DIC",
+            "body_ko": "※ 아래는 본 논문 전문을 확보하지 못해, 같은 주제를 다룬 권위 있는 2차 종설에서 보강한 내용이다(본 논문 자체의 서술이 아님).\n\n패혈증유발응고장애(SIC) 점수는 혈소판 수, PT, SOFA 점수 등을 조합하며, ≥4점일 때 SIC로 정의하고 20%를 넘는 사망률과 연관된다. ISTH 명백(overt) DIC 점수는 혈소판 수, 피브리노겐, PT, D-dimer를 사용하며 ≥5점일 때 명백 DIC로 판정한다. 중증 환자의 응고장애는 이처럼 표준화된 점수체계로 조기에 포착하고, 바탕 질환(감염·조직손상 등)을 함께 평가한다.\n— 보강 출처: Druml 외, 'Evaluation and management of coagulopathies in the intensive therapy units', EHJ Acute Cardiovasc Care 2023 (https://academic.oup.com/ehjacc/article/12/6/399/7161007)",
+            "origin": "augmented",
+            "sourceLabel": "Druml 외, 'Evaluation and management of coagulopathies in the intensive therapy units', EHJ Acute Cardiovasc Care 2023",
+            "sourceUrl": "https://academic.oup.com/ehjacc/article/12/6/399/7161007"
+          },
+          {
+            "heading_ko": "[웹 보강] 출혈성 표현형의 치료 — 수혈 역치와 항섬유소용해제",
+            "body_ko": "※ 본 논문 전문 미확보로 2차 종설에서 보강한 내용이다.\n\n출혈 표현형에서는 용적 소생과 쇼크 교정을 우선하고, 지혈 목적의 수혈 및 응고인자 농축제를 사용한다. 통상 제시되는 역치는 다음과 같다: 혈소판은 활동성 출혈 시 30–50 ×10⁹/L 미만에서 수혈하여 50 ×10⁹/L 이상 유지, 피브리노겐은 1.5 g/L 이상 유지(출혈 동반 시 <1.5 g/L에서 cryoprecipitate 투여), 신선동결혈장(FFP)은 PT/aPTT를 정상 대조의 1.5배 미만으로 유지(대량 출혈 소생 시 약 15–20 mL/kg). 외상에서는 혈장:적혈구를 1:2 이상의 고비율로 투여하는 전략이 쓰인다. 과섬유소용해가 동반된 출혈에서는 tranexamic acid 같은 항섬유소용해제를 보조적으로 사용한다(외상에서는 수상 후 3시간 이내 투여가 강조된다).\n— 보강 출처: EHJACC 종설(Evaluation and management of coagulopathies in the intensive therapy units) 및 Iba 외 TIC/SIC/DIC 종설(J Thromb Haemost 2023) (https://academic.oup.com/ehjacc/article/12/6/399/7161007)",
+            "origin": "augmented",
+            "sourceLabel": "EHJACC 종설(Evaluation and management of coagulopathies in the intensive therapy units) 및 Iba 외 TIC/SIC/DIC 종설(J Thromb Haemost 2023)",
+            "sourceUrl": "https://academic.oup.com/ehjacc/article/12/6/399/7161007"
+          },
+          {
+            "heading_ko": "[웹 보강] 혈전성 표현형의 치료 — 항응고와 생리적 항응고제",
+            "body_ko": "※ 본 논문 전문 미확보로 2차 종설에서 보강한 내용이다.\n\n혈전 표현형에서는 과도한 응고활성을 예방·완화하기 위해 항응고를 고려하며, 헤파린 및 그 유도체가 가장 흔히 쓰인다. 중증 환자에서는 안전성 측면에서 저분자량헤파린(LMWH)이 저용량 미분획헤파린(UFH)보다 선호된다. DIC에서 중요한 단서: 항섬유소용해제(tranexamic acid 등)는 내인성 섬유소용해를 억제하므로 DIC에서는 일반적으로 사용하지 않는다. 또한 패혈증에서 생리적 항응고제인 antithrombin, protein C, activated protein C를 약리학적 용량으로 투여한 임상시험들은 임상 결과를 개선하지 못했다. 재조합 thrombomodulin은 일본 가이드라인 등에서 사용되며 일부 하위군 분석에서 사망률 감소 가능성이 제시되었으나 근거는 제한적이다.\n— 보강 출처: Iba 외, 'Mechanisms and management of the coagulopathy of trauma and sepsis: TIC, SIC, and DIC', J Thromb Haemost 2023 (본 리뷰를 인용) 및 consumptive coagulopathy in the ICU 종설(PMC) (https://pmc.ncbi.nlm.nih.gov/articles/PMC10873124/)",
+            "origin": "augmented",
+            "sourceLabel": "Iba 외, 'Mechanisms and management of the coagulopathy of trauma and sepsis: TIC, SIC, and DIC', J Thromb Haemost 2023 (본 리뷰를 인용) 및 consumptive coagulopathy in the ICU 종설(PMC)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10873124/"
+          },
+          {
+            "heading_ko": "[웹 보강] 헤파린유발혈소판감소증(HIT)과 VTE 예방",
+            "body_ko": "※ 본 논문 전문 미확보로 2차 종설에서 보강한 내용이다.\n\nHIT가 의심되거나 확진되면 모든 형태의 헤파린을 즉시 중단하고, bivalirudin이나 fondaparinux 등 대체 항응고제를 치료 용량으로 사용한다. 항응고 기간은 혈전이 없는 단독 HIT는 약 4주, 혈전을 동반한 경우 약 3개월이 제시된다. 정맥혈전색전증(VTE) 예방에 대해서는, 금기가 없는 한 모든 중증 환자에게 약물적 예방을 권고하며, 저용량 헤파린보다 LMWH를 선호한다. 하대정맥 필터(IVC filter)를 VTE 일차 예방 목적으로 일상적으로 사용하는 것은 권장되지 않는다.\n— 보강 출처: EHJACC 종설(Evaluation and management of coagulopathies in the intensive therapy units) (https://academic.oup.com/ehjacc/article/12/6/399/7161007)",
+            "origin": "augmented",
+            "sourceLabel": "EHJACC 종설(Evaluation and management of coagulopathies in the intensive therapy units)",
+            "sourceUrl": "https://academic.oup.com/ehjacc/article/12/6/399/7161007"
+          },
+          {
+            "heading_ko": "[웹 보강] TIC·SIC·DIC — 시간에 따른 표현형 변화",
+            "body_ko": "※ 본 논문 전문 미확보로, 본 리뷰를 인용한 동일 저자군의 2차 종설에서 보강한 내용이다.\n\n외상유발응고장애(TIC)는 초기에는 지혈 손상과 출혈 표현형으로 나타난 뒤 혈전경향으로 진행하며, 섬유소용해가 초기 활성화 후 '섬유소용해 셧다운(fibrinolytic shutdown)'으로 전환되는 이상성(biphasic) 경과를 보인다. 반면 패혈증유발응고장애(SIC)는 초기 TIC에서 보이는 출혈기가 없고 발현 시점부터 주로 저섬유소용해(hypofibrinolytic) 상태이다. 이처럼 같은 환자에서도 시간 경과와 바탕 질환에 따라 출혈성·혈전성 표현형이 달라지므로, 치료는 그 시점의 지배적 표현형에 맞추어 조정해야 한다.\n— 보강 출처: Iba 외, 'Mechanisms and management of the coagulopathy of trauma and sepsis: TIC, SIC, and DIC', J Thromb Haemost 2023 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10873124/)",
+            "origin": "augmented",
+            "sourceLabel": "Iba 외, 'Mechanisms and management of the coagulopathy of trauma and sepsis: TIC, SIC, and DIC', J Thromb Haemost 2023",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10873124/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "502e2204811610ff00bbc21d61f7ac42747f7528d2f71f7516b4baeae5db5552",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-08T07:21:09.908Z",
+          "resultFingerprint": "60515036e6fe0861ff9e395fa3bc66454ce4c8cd2c70e86c70f94a9361b814c8",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 4,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "침상에서의 핵심은 응고장애를 단일 질환이 아니라 '지금 이 환자의 지배적 표현형'으로 판단하는 것이다 — 저응고·과섬유소용해의 출혈 표현형이면 용적 소생과 역치 기반 수혈·필요 시 TXA로, 혈전경향·항섬유소용해의 혈전 표현형이면 (LMWH 중심의) 항응고로 접근하고, 고립된 검사 수치 자체가 아니라 임상 출혈/혈전 여부에 따라 치료한다. 다만 본 과제에서는 논문 전문을 확보하지 못해 세부 역치·용량은 2차 출처로 보강한 것이므로, 실제 적용 전 원문 전문 확인이 필요하다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 36808215",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36808215/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-023-06980-6",
+            "url": "https://doi.org/10.1007/s00134-023-06980-6"
+          },
+          {
+            "label": "웹 — Scholars@Duke — 'How to manage coagulopathies in critically ill patients' (본 논문 초록/서지)",
+            "url": "https://scholars.duke.edu/individual/pub1567138"
+          },
+          {
+            "label": "웹 — Iba 외, TIC/SIC/DIC 기전과 관리 종설 (본 리뷰를 ref로 인용), J Thromb Haemost 2023 (PMC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10873124/"
+          },
+          {
+            "label": "웹 — EHJACC — Evaluation and management of coagulopathies in the intensive therapy units (2023)",
+            "url": "https://academic.oup.com/ehjacc/article/12/6/399/7161007"
+          },
+          {
+            "label": "웹 — Consumptive coagulopathy in the ICU 종설 (PMC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727004/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -17234,9 +17344,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "outcome": "published",
-    "publishedId": "35945344"
+    "publishedId": "36808215"
   },
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-08"
 }

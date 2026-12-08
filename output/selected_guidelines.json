@@ -31485,85 +31485,6 @@
       }
     },
     {
-      "id": "pmid:41514030",
-      "pmid": "41514030",
-      "title": "Blood pressure management in stroke: comparative review of the 2025 AHA/ACC/AANP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM, 2024 ESC, 2023 ESH, and 2025 JSH guidelines.",
-      "pubDate": "2026 Mar",
-      "journal": "Hypertension research : official journal of the Japanese Society of Hypertension",
-      "publicationTypes": [
-        "Comparative Study",
-        "Journal Article",
-        "Review",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "discoveredBy": [
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-08-17T04:39:22.746Z",
-      "abstract": "Hypertension is the primary modifiable risk factor for both ischemic stroke and intracerebral hemorrhage (ICH), yet recommendations for blood pressure (BP) management vary across contemporary guidelines. This narrative review compares BP targets and therapeutic strategies in the 2025 American Heart Association (AHA), 2024 European Society of Cardiology (ESC), 2023 European Society of Hypertension (ESH), and 2025 Japanese Society of Hypertension (JSH) guidelines, with emphasis on acute and chronic phases of ischemic stroke and ICH. In acute ischemic stroke without reperfusion therapy, all four guidelines discourage routine BP lowering unless systolic BP (SBP) is ≥220 mmHg or diastolic BP ≥ 120 (110) mmHg, and then recommend only modest reductions of about 15% within 24 hours. For patients receiving IV thrombolysis or mechanical thrombectomy, the guidelines converge on pre-treatment BP<185/110 mmHg and maintenance <180/105 mmHg during the first 24 hours, with JSH specifying micro-infusion calcium channel blockers as preferred agents. In chronic ischemic stroke, AHA, ESH, and JSH generally endorse BP<130/80 mmHg, whereas ESC prioritizes an SBP range of 120-9 mmHg. For acute ICH, all guidelines support rapid but carefully titrated SBP reduction toward approximately 140 mmHg, while emphasizing avoidance of overshoot, large variability, and excessive early declines, particularly when baseline SBP exceeds 220 mmHg in the AHA and ESC guidelines. Long-term after ICH, targets of <130/80 mmHg are widely recommended. Thiazide diuretics, ACE inhibitors, and angiotensin receptor blockers remain foundational for secondary prevention, with calcium channel blockers central to acute parenteral therapy and β-blockers reserved for specific indications. Despite regional nuances, the guidelines converge on conservative acute management in ischemic stroke, proactive early lowering in ICH, and intensive long-term BP control as the global benchmark for secondary cerebrovascular prevention.",
-      "meshTerms": [
-        "Humans",
-        "Antihypertensive Agents",
-        "Blood Pressure",
-        "Hypertension",
-        "Practice Guidelines as Topic",
-        "Stroke",
-        "United States"
-      ],
-      "keywords": [
-        "Acute stroke",
-        "History of stroke",
-        "Intracerebral hemorrhage",
-        "Ischemic stroke"
-      ],
-      "doi": "10.1038/s41440-025-02517-0",
-      "pmcid": "PMC12960239",
-      "region": "us",
-      "by": "org-acronym",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": true,
-        "approvedOrgPath": false,
-        "normativeContent": true,
-        "explicitRecommendation": true,
-        "officialDocument": false,
-        "organizationId": "aha"
-      },
-      "priority": 12,
-      "breakdown": {
-        "authority": 4,
-        "topic": 4,
-        "recency": 2,
-        "scope": 0,
-        "confidence": 2
-      },
-      "organizationId": "aha",
-      "tier": 1,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "guideline",
-      "documentType": "guideline",
-      "reasons": [
-        "format-evidence",
-        "publisher-evidence",
-        "normative-evidence"
-      ],
-      "lastSeenAt": "2026-08-17T04:40:05.137Z",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "뇌졸중 급성기 혈압 목표 비교, 응급·신경 실무",
-        "at": "2026-08-17T04:43:32.344Z"
-      },
-      "lineageKey": "aha|blood-pressure-management-stroke-comparative-review-acc-aanp-acpm-ags-ama-aspc-nma-pcna-sgim-esc-esh-jsh",
-      "supersedes": [],
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
-    },
-    {
       "id": "pmid:40484642",
       "pmid": "40484642",
       "title": "Stroke rehabilitation: NICE guideline update.",
@@ -41638,7 +41559,7 @@
         "format-evidence",
         "normative-evidence"
       ],
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -41911,7 +41832,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -42065,7 +41986,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -44099,7 +44020,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -44398,14 +44319,27 @@
       "journal": "Archives of cardiovascular diseases",
       "publicationTypes": [
         "Journal Article",
-        "Review"
+        "Consensus Statement",
+        "Review",
+        "Practice Guideline"
       ],
       "discoveredBy": [
         "pubmed-topic"
       ],
       "discoveredAt": "2026-10-01T00:43:11.681Z",
       "abstract": "Patients with congenital and acquired heart disease are exposed to a lifelong thromboembolic risk that increases progressively from adolescence to adulthood because of residual lesions, arrhythmias, venous congestion, repeated interventions and acquired co-morbidities. Management is further complicated by concurrent bleeding risk. To provide practical expert consensus recommendations on thromboprophylaxis in congenital and acquired heart disease from adolescence to adulthood. A multidisciplinary expert panel from the Paediatric and Congenital Cardiology Branch of the French Society of Cardiology conducted a focused literature review and structured consensus process. Recommendations were graded pragmatically according to available evidence and expert agreement. Major clinical scenarios include Fontan circulation, Eisenmenger syndrome and Kawasaki coronary sequelae. From adolescence, bleeding risk may increase in girls and women as a result of dysovulation, menstruation and anticoagulant-related uterine bleeding, warranting gynaecological referral. In adulthood, thrombotic burden progressively increases through cumulative exposure to arrhythmias and reinterventions, such as transcatheter pulmonary valve replacement. Management should therefore rely on individualized treatment integrating thrombosis-bleeding balance, serial reassessment, patient education and tailored choice among antiplatelet therapy, vitamin K antagonists and direct oral anticoagulants. Thromboprophylaxis from adolescence to adulthood should move towards lifelong personalized care based on cumulative risk exposure, changing clinical status and sex-specific issues. Large prospective studies are required to refine risk stratification and optimize treatment pathways.",
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "Adolescent",
+        "Female",
+        "Anticoagulants",
+        "Age Factors",
+        "Risk Factors",
+        "Risk Assessment",
+        "Consensus",
+        "Adult",
+        "Young Adult"
+      ],
       "keywords": [
         "Adult congenital heart disease",
         "Atrial arrhythmias",
@@ -44418,35 +44352,37 @@
       "region": "eu",
       "by": "nationality",
       "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
         "expandedTitle": false,
         "approvedOrganization": false,
         "approvedOrgPath": false,
         "normativeContent": true,
         "explicitRecommendation": true,
-        "officialDocument": false,
+        "officialDocument": true,
         "organizationId": null
       },
-      "priority": 4,
+      "priority": 5,
       "breakdown": {
         "authority": 0,
         "topic": 1,
         "recency": 2,
         "scope": 0,
-        "confidence": 1
+        "confidence": 2
       },
       "organizationId": null,
       "tier": null,
       "topicMatched": true,
       "status": "needsReview",
-      "verdict": "needsReview",
-      "documentType": null,
+      "verdict": "guideline",
+      "documentType": "guideline",
       "reasons": [
-        "insufficient-positive-evidence"
+        "format-evidence",
+        "normative-evidence",
+        "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -45232,7 +45168,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -46831,7 +46767,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "aha|multidisciplinary-approach-antiplatelet-management-coronary-syndromes-from",
       "supersedes": [],
       "lineageReview": false,
@@ -46895,7 +46831,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "esc|early-ambulatory-re-evaluation-follow-up-patients-admitted-acute-cardiac-care-unit-practical-aspects-ambulatory-follow-up-acute-care-patients-acute-coronary-syndromes-heart-failure-ventricular-arrhythmias-atrial-arrhythmias-conductance-disorders-myocarditis-pericarditis-other-acute-cardiac-settings-clinical-association-acute-cardiovascular-care",
       "supersedes": [],
       "lineageReview": false,
@@ -47107,7 +47043,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -47187,7 +47123,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47250,7 +47186,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47309,7 +47245,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|diastolic-function-classification-acute-myocardial-infarction-comparison-ase-eacvi-ase",
       "supersedes": [],
       "lineageReview": false,
@@ -47372,7 +47308,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|ers-clinical-practice-patients-with-idiopathic-pulmonary-fibrosis-lung-cancer",
       "supersedes": [],
       "lineageReview": false,
@@ -47452,7 +47388,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -47518,7 +47454,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47593,7 +47529,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "esc|contemporary-management-heart-failure-across-ejection-fraction-spectrum-including-improved-ejection-fraction-narrative-review-aligned-with",
       "supersedes": [],
       "lineageReview": false,
@@ -47759,7 +47695,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -47839,7 +47775,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -47983,7 +47919,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -48064,7 +48000,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48140,7 +48076,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -48218,7 +48154,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48289,7 +48225,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -48378,7 +48314,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -48456,7 +48392,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -48519,7 +48455,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -48592,7 +48528,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -48660,7 +48596,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -48721,7 +48657,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -48784,7 +48720,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -48846,7 +48782,7 @@
       "organizationId": "aha",
       "tier": 1,
       "topicMatched": true,
-      "status": "needsReview",
+      "status": "queued",
       "verdict": "guideline",
       "documentType": "guideline",
       "reasons": [
@@ -48854,7 +48790,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-07T02:47:37.369Z",
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -48865,6 +48801,155 @@
         "keep": false,
         "reason": "지침 자체가 아니라 가이드라인 적용 후향적 분석 논문, 만성 심부전 대상",
         "at": "2026-12-07T02:47:39.307Z"
+      }
+    },
+    {
+      "id": "pmid:42831646",
+      "pmid": "42831646",
+      "title": "ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis.",
+      "pubDate": "2026 Dec 1",
+      "journal": "The American journal of gastroenterology",
+      "publicationTypes": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
+      "abstract": "Cirrhosis affects more than 2 million Americans and drives substantial healthcare utilization, impaired quality of life, and mortality. Because early-stage disease carries a favorable prognosis and decompensated patients can recompensate, systematic delivery of preventive care is essential. Under the auspices of the American College of Gastroenterology Practice Parameters Committee, a writing group of hepatology experts and 2 Grading of Recommendations, Assessment, Development, and Evaluation methodologists developed PICO questions, conducted librarian-assisted searches of PubMed, Embase, and the Cochrane Library, and prioritized systematic reviews, meta-analyses, and randomized trials. The resulting guidance comprises 18 Grading of Recommendations, Assessment, Development, and Evaluation-assessed recommendations and 6 key concept statements spanning 4 domains: prevention of cirrhosis-specific complications, infection prevention, lifestyle factors, and non-liver-specific conditions. Strong recommendations include carvedilol or variceal ligation of high-risk esophageal varices, semiannual hepatocellular carcinoma surveillance, hepatitis A testing and vaccination, influenza, severe acute respiratory syndrome coronavirus 2, respiratory syncytial virus immunization, and smoking-cessation counseling. Conditional recommendations address lactulose for minimal hepatic encephalopathy, adjunctive rifaximin after hospitalization, short-course antibiotic prophylaxis for upper gastrointestinal bleeding, postdischarge behavioral therapy for alcohol use disorder, dietitian-guided nutrition, structured exercise, and bisphosphonates for osteoporosis. Most evidence was of low certainty. We provide an implementation framework of education, stakeholder engagement, and practice integration to translate these recommendations into routine care.",
+      "meshTerms": [
+        "Humans",
+        "Liver Cirrhosis",
+        "Gastroenterology",
+        "Esophageal and Gastric Varices",
+        "COVID-19",
+        "Hepatic Encephalopathy"
+      ],
+      "keywords": [
+        "ascites",
+        "hepatic encephalopathy",
+        "liver disease",
+        "varices"
+      ],
+      "doi": "10.14309/ajg.0000000000004186",
+      "pmcid": "PMC13836221",
+      "region": "us",
+      "by": "org-acronym",
+      "signals": {
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
+        "expandedTitle": false,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": true,
+        "organizationId": null
+      },
+      "priority": 5,
+      "breakdown": {
+        "authority": 0,
+        "topic": 1,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "needsReview",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "normative-evidence",
+        "official-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
+      "llmFit": {
+        "version": 1,
+        "score": 3,
+        "keep": false,
+        "reason": "간경변 예방진료는 외래 만성관리, 침상 응급판단과 거리",
+        "at": "2026-12-08T07:15:06.969Z"
+      }
+    },
+    {
+      "id": "pmid:42614082",
+      "pmid": "42614082",
+      "title": "Online hemodiafiltration for kidney failure: guidance and best clinical practice recommendations from the Italian Society of Nephrology.",
+      "pubDate": "2026 Dec 4",
+      "journal": "Journal of nephrology",
+      "publicationTypes": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
+      "abstract": "BACKGROUND: Online hemodiafiltration enhances the removal of middle molecules, including large-middle molecules, through the combined action of diffusion and convection. Randomized controlled trials and individual participant data meta-analyses demonstrate improved cardiovascular outcomes and, importantly, a reduction in all-cause mortality when hemodiafiltration is delivered with sufficiently high convective volumes in post-dilution mode. These findings underscore that an adequate convective dose is a critical determinant of clinical benefits compared to high-flux hemodialysis. However, translation into consistent clinical practice remains heterogeneous. Therefore, the Italian Society of Nephrology convened an international, multidisciplinary panel to synthesize randomized evidence comparing online post-dilution hemodiafiltration with high-flux hemodialysis in adults receiving maintenance hemodialysis.\nMETHODS: The critical outcomes included all-cause and cardiovascular mortality, whereas the important outcomes included selected patient-reported health domains, including physical function, patient-perceived cognitive function, pain interference, social participation, and health-related quality of life. The certainty of the evidence was appraised using the GRADE methodology. Structured guidance recommendations and best practice statements were developed through a consensus. Sensitivity analyses were performed to assess the robustness of the observed mortality effect.\nRESULTS: High-volume post-dilution hemodiafiltration reduces all-cause mortality (hazard ratio 0.84; 95% CI, 0.74-0.95; moderate-certainty evidence) and cardiovascular mortality (hazard ratio 0.78; 95% CI, 0.64-0.96; moderate-certainty evidence; data from an individual participant data analysis of trials of high volume hemodiafiltration versus high-flux hemodialysis). Emerging evidence suggests slower deterioration in selected patient-reported domains, including physical function, patient-perceived cognitive function, pain interference, and social participation (low-certainty evidence). Safety with online post-dilution hemodiafiltration has been demonstrated to be similar to that of high-flux hemodialysis.\nCONCLUSIONS: Online post-dilution hemodiafiltration should be regarded as a dose-dependent therapy. We recommend its use to reduce cardiovascular mortality and suggest high-volume hemodiafiltration to reduce all-cause mortality and slow deterioration in selected patient-reported health domains. Effective implementation in clinical practice requires a targeted and individualized approach with careful optimization and monitoring of convective volume, along with appropriate treatment time, blood flow rate, supporting infrastructure, and consideration of patient preferences. This guidance provides evidence-based recommendations and best practice statements for its use.",
+      "meshTerms": [
+        "Humans",
+        "Hemodiafiltration",
+        "Italy",
+        "Treatment Outcome",
+        "Nephrology",
+        "Cardiovascular Diseases",
+        "Consensus",
+        "Quality of Life",
+        "Renal Insufficiency",
+        "Evidence-Based Medicine"
+      ],
+      "keywords": [
+        "cardiovascular mortality",
+        "guideline",
+        "online hemodiafiltration"
+      ],
+      "doi": "10.1093/joneph/aajag225",
+      "pmcid": "",
+      "region": "eu",
+      "by": "nationality",
+      "signals": {
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
+        "expandedTitle": false,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": true,
+        "organizationId": null
+      },
+      "priority": 4,
+      "breakdown": {
+        "authority": 0,
+        "topic": 0,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": false,
+      "status": "needsReview",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "normative-evidence",
+        "official-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-08T07:15:04.990Z",
+      "llmFit": {
+        "version": 1,
+        "score": 3,
+        "keep": false,
+        "reason": "만성 유지투석 HDF 지침, 응급·중환자 급성처치와 무관",
+        "at": "2026-12-08T07:15:06.969Z"
       }
     }
   ],
@@ -67345,6 +67430,186 @@
         ]
       },
       "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "pmid:41514030",
+      "pmid": "41514030",
+      "title": "Blood pressure management in stroke: comparative review of the 2025 AHA/ACC/AANP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM, 2024 ESC, 2023 ESH, and 2025 JSH guidelines.",
+      "pubDate": "2026 Mar",
+      "journal": "Hypertension research : official journal of the Japanese Society of Hypertension",
+      "publicationTypes": [
+        "Comparative Study",
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-08-17T04:39:22.746Z",
+      "abstract": "Hypertension is the primary modifiable risk factor for both ischemic stroke and intracerebral hemorrhage (ICH), yet recommendations for blood pressure (BP) management vary across contemporary guidelines. This narrative review compares BP targets and therapeutic strategies in the 2025 American Heart Association (AHA), 2024 European Society of Cardiology (ESC), 2023 European Society of Hypertension (ESH), and 2025 Japanese Society of Hypertension (JSH) guidelines, with emphasis on acute and chronic phases of ischemic stroke and ICH. In acute ischemic stroke without reperfusion therapy, all four guidelines discourage routine BP lowering unless systolic BP (SBP) is ≥220 mmHg or diastolic BP ≥ 120 (110) mmHg, and then recommend only modest reductions of about 15% within 24 hours. For patients receiving IV thrombolysis or mechanical thrombectomy, the guidelines converge on pre-treatment BP<185/110 mmHg and maintenance <180/105 mmHg during the first 24 hours, with JSH specifying micro-infusion calcium channel blockers as preferred agents. In chronic ischemic stroke, AHA, ESH, and JSH generally endorse BP<130/80 mmHg, whereas ESC prioritizes an SBP range of 120-9 mmHg. For acute ICH, all guidelines support rapid but carefully titrated SBP reduction toward approximately 140 mmHg, while emphasizing avoidance of overshoot, large variability, and excessive early declines, particularly when baseline SBP exceeds 220 mmHg in the AHA and ESC guidelines. Long-term after ICH, targets of <130/80 mmHg are widely recommended. Thiazide diuretics, ACE inhibitors, and angiotensin receptor blockers remain foundational for secondary prevention, with calcium channel blockers central to acute parenteral therapy and β-blockers reserved for specific indications. Despite regional nuances, the guidelines converge on conservative acute management in ischemic stroke, proactive early lowering in ICH, and intensive long-term BP control as the global benchmark for secondary cerebrovascular prevention.",
+      "meshTerms": [
+        "Humans",
+        "Antihypertensive Agents",
+        "Blood Pressure",
+        "Hypertension",
+        "Practice Guidelines as Topic",
+        "Stroke",
+        "United States"
+      ],
+      "keywords": [
+        "Acute stroke",
+        "History of stroke",
+        "Intracerebral hemorrhage",
+        "Ischemic stroke"
+      ],
+      "doi": "10.1038/s41440-025-02517-0",
+      "pmcid": "PMC12960239",
+      "region": "us",
+      "by": "org-acronym",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": "aha"
+      },
+      "priority": 12,
+      "breakdown": {
+        "authority": 4,
+        "topic": 4,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "aha",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence",
+        "normative-evidence"
+      ],
+      "lastSeenAt": "2026-08-17T04:40:05.137Z",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "뇌졸중 급성기 혈압 목표 비교, 응급·신경 실무",
+        "at": "2026-08-17T04:43:32.344Z"
+      },
+      "lineageKey": "aha|blood-pressure-management-stroke-comparative-review-acc-aanp-acpm-ags-ama-aspc-nma-pcna-sgim-esc-esh-jsh",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "41514030",
+          "title": "Blood pressure management in stroke: comparative review of the 2025 AHA/ACC/AANP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM, 2024 ESC, 2023 ESH, and 2025 JSH guidelines.",
+          "journal": "Hypertension research : official journal of the Japanese Society of Hypertension",
+          "pubDate": "2026 Mar",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41514030/",
+          "doi": "10.1038/s41440-025-02517-0"
+        },
+        "org": "JSH (comparative review; compares AHA/ACC, ESC, ESH, JSH)",
+        "version": "2026",
+        "title_ko": "뇌졸중에서의 혈압 관리: 2025 AHA/ACC(외 다수 학회 공동), 2024 ESC, 2023 ESH, 2025 JSH 가이드라인 비교 리뷰",
+        "scope_ko": "급성·만성 허혈뇌졸중과 뇌내출혈(ICH) 환자에서의 혈압 목표·치료 전략을 2025 AHA, 2024 ESC, 2023 ESH, 2025 JSH 네 가이드라인에 걸쳐 비교한 narrative review이다. 특정 단일 가이드라인이 아니라, 재관류치료 전후·급성기·만성기(이차 예방)에 걸친 네 지역 가이드라인의 수치 기준과 약제 선택 차이를 정리한다.",
+        "summary": [
+          "Acute ischemic stroke WITHOUT reperfusion: all four guidelines (2025 AHA, 2024 ESC, 2023 ESH, 2025 JSH) withhold antihypertensives unless SBP ≥220 mmHg or DBP ≥120 (110) mmHg; if treated, lower only ~15% within the first 24 h to protect the ischemic penumbra (supported by ENCHANTED and CATIS showing no functional benefit from early intensive lowering).",
+          "Acute ischemic stroke WITH IV thrombolysis/thrombectomy: converge on pre-treatment BP <185/110 mmHg and maintenance <180/105 mmHg for the first 24 h; JSH 2025 specifies micro-drip IV calcium channel blockers (nicardipine, diltiazem) as first-line agents.",
+          "Chronic/secondary ischemic stroke prevention: AHA, ESH, and JSH target <130/80 mmHg, whereas ESC prioritizes an SBP range of 120–129 mmHg; ESH adds that SBP <120 mmHg should be avoided, and JSH cautions against excessive lowering in bilateral carotid stenosis >70% or major-artery occlusion.",
+          "Acute ICH: all guidelines favor rapid but carefully titrated SBP reduction toward ~140 mmHg while avoiding overshoot and large variability. AHA 2025: lower SBP to 130–<140 mmHg for at least 7 days when baseline SBP is 150–220 mmHg; ESC: consider lowering within 6 h to SBP 140–160 mmHg; ESH: reduce to <140/90 within 6 h in early presenters; JSH: lower to <140 mmHg but keep SBP >110 mmHg.",
+          "Acute ICH with very high baseline SBP >220 mmHg: AHA advises not lowering below 130 mmHg and suggests modest reduction into the 160–180 mmHg range; ESC advises against an SBP drop >70 mmHg within the first hour; JSH advises against SBP drops >90 mmHg to prevent renal dysfunction.",
+          "Long-term after ICH: AHA office goal <130/80 mmHg; ESC and ESH SBP 120–129 mmHg; JSH <130/80 mmHg, with <120/80 mmHg considered for high-recurrence-risk ICH (cerebral microbleeds, antithrombotic use, advanced age) (PROGRESS supports BP lowering for recurrent-stroke reduction).",
+          "Pharmacology for secondary prevention: thiazide-type diuretics, ACE inhibitors, and ARBs are foundational (AHA); CCBs are central to acute parenteral therapy; β-blockers are less effective for stroke prevention (ESH) and reserved for specific indications; sublingual nifedipine capsules must NOT be used (JSH) due to risk of abrupt BP fall."
+        ],
+        "summary_ko": [
+          "재관류치료를 하지 않는 급성 허혈뇌졸중: 네 가이드라인(2025 AHA, 2024 ESC, 2023 ESH, 2025 JSH) 모두 SBP ≥220 mmHg 또는 DBP ≥120(110) mmHg가 아니면 강압제를 보류한다. 치료가 필요하면 허혈 반음영(penumbra) 관류를 보호하기 위해 첫 24시간에 약 15%만 낮춘다(ENCHANTED·CATIS에서 조기 집중 강압의 기능적 이득이 없었음).",
+          "IV 혈전용해/혈전제거술을 받는 급성 허혈뇌졸중: 치료 전 BP <185/110 mmHg, 첫 24시간 동안 <180/105 mmHg 유지로 수렴한다. JSH 2025는 1차 약제로 CCB(nicardipine, diltiazem) 미세점적 정주를 특정한다.",
+          "만성/이차 허혈뇌졸중 예방: AHA·ESH·JSH는 <130/80 mmHg를 목표로 하고 ESC는 SBP 120–129 mmHg 범위를 우선한다. ESH는 SBP <120 mmHg는 피하라고, JSH는 양측 경동맥협착 >70% 또는 주요 동맥 폐색 시 과도한 강압을 피하라고 덧붙인다.",
+          "급성 ICH: 모든 가이드라인이 과강압·큰 변동을 피하면서 SBP를 ~140 mmHg로 신속하되 조심스럽게 낮추도록 권고한다. AHA 2025: 기저 SBP 150–220 mmHg이면 최소 7일간 SBP 130–<140 mmHg로; ESC: 발병 6시간 내 SBP 140–160 mmHg 고려; ESH: 조기 내원자는 6시간 내 <140/90으로; JSH: <140 mmHg로 낮추되 SBP >110 mmHg 유지.",
+          "기저 SBP >220 mmHg인 급성 ICH: AHA는 130 mmHg 아래로는 낮추지 말고 160–180 mmHg 범위로의 완만한 감소를 제안; ESC는 치료 첫 1시간 내 SBP 70 mmHg 초과 하강을 권고하지 않음; JSH는 신기능 저하 방지를 위해 SBP 90 mmHg 초과 하강을 피하라고 함.",
+          "ICH 후 장기 관리: AHA 진료실 목표 <130/80 mmHg; ESC·ESH SBP 120–129 mmHg; JSH <130/80 mmHg이며 재발 고위험 ICH(미세출혈, 항혈전제 사용, 고령)에서는 <120/80 mmHg 고려(PROGRESS가 재발 뇌졸중 감소를 뒷받침).",
+          "이차 예방 약물: thiazide계 이뇨제·ACE 억제제·ARB가 기본(AHA); CCB는 급성 비경구 치료의 중심; β-차단제는 뇌졸중 예방 효과가 떨어져(ESH) 특정 적응증에만; 설하 nifedipine 캡슐은 급격한 혈압 저하 위험으로 사용 금지(JSH)."
+        ],
+        "keyChanges": [
+          {
+            "topic": "급성 ICH 목표 혈압 — AHA의 구체적 수치·기간 명시",
+            "detail": "AHA 2025 now specifies, for acute ICH with baseline SBP 150–220 mmHg, lowering SBP to 130–<140 mmHg and sustaining it for at least 7 days after onset (vs the older less time-specific 'toward 140 mmHg'). It adds that control should be smooth, nonlabile, and sustained — avoiding peaks and large SBP variability (moderate, nonrandomized evidence). Reason: INTERACT2 showed a trend to better function with intensive lowering, while ATACH2 showed no benefit and more renal adverse events from overly aggressive lowering.",
+            "detail_ko": "AHA 2025는 기저 SBP 150–220 mmHg인 급성 ICH에서 SBP를 130–<140 mmHg로 낮추고 발병 후 최소 7일간 유지하도록 구체화했다(이전의 덜 명시적인 '140 mmHg 지향' 대비). 또한 급강하·큰 SBP 변동을 피하고 매끄럽고 비변동적이며 지속적인 조절을 권고한다(중등도, 비무작위 근거). 이유: INTERACT2는 집중 강압으로 기능 호전 경향을, ATACH2는 이득 없음과 과도한 강압 시 신장 부작용 증가를 보였다."
+          },
+          {
+            "topic": "기저 SBP >220 mmHg인 급성 ICH — 하한·하강폭 제한",
+            "detail": "For acute ICH with SBP >220 mmHg the guidelines now add explicit safety limits that differ by region: AHA says do NOT lower below 130 mmHg and suggests modest reduction to ~160–180 mmHg; ESC says an SBP fall >70 mmHg within the first hour of treatment is not recommended; JSH says keep SBP >110 mmHg and avoid SBP drops >90 mmHg to prevent renal dysfunction; ESH allows careful lowering to <180 mmHg for late (>6 h) presenters. Reason: avoid harm from abrupt large declines in very high baseline pressures.",
+            "detail_ko": "기저 SBP >220 mmHg인 급성 ICH에서는 지역별로 다른 명시적 안전 한계가 추가됐다: AHA는 130 mmHg 아래로 낮추지 말고 ~160–180 mmHg로 완만히; ESC는 치료 첫 1시간 내 SBP 70 mmHg 초과 하강 권고 안 함; JSH는 SBP >110 mmHg 유지, 90 mmHg 초과 하강 회피(신기능 보호); ESH는 6시간 이후 늦은 내원자는 <180 mmHg로 조심스럽게. 이유: 매우 높은 기저압에서 급격한 대폭 하강의 해를 피하기 위함."
+          },
+          {
+            "topic": "만성 허혈뇌졸중 목표 — ESC의 SBP 120–129 우선",
+            "detail": "For chronic/secondary ischemic stroke prevention ESC 2024 prioritizes an SBP target of 120–129 mmHg, diverging from the <130/80 mmHg target endorsed by AHA, ESH, and JSH. ESH additionally states SBP <120 mmHg should be avoided. JSH adds a new caution to avoid excessive lowering in bilateral carotid stenosis >70% or major-artery occlusion. Reason: balance recurrent-stroke reduction (SPS3 reduced ICH with <130 mmHg in lacunar stroke; RESPECT reduced ICH with SBP <120) against hypoperfusion risk.",
+            "detail_ko": "만성/이차 허혈뇌졸중 예방에서 ESC 2024는 SBP 120–129 mmHg를 우선해, AHA·ESH·JSH의 <130/80 mmHg 목표와 갈린다. ESH는 SBP <120 mmHg는 피하라고 추가했다. JSH는 양측 경동맥협착 >70%나 주요 동맥 폐색에서 과도한 강압을 피하라는 새 주의를 넣었다. 이유: 재발 감소(SPS3는 열공경색에서 <130 mmHg로 ICH 감소, RESPECT는 SBP <120으로 ICH 감소)와 저관류 위험의 균형."
+          },
+          {
+            "topic": "ICH 후 장기 목표 — JSH의 고위험군 <120/80 신설",
+            "detail": "Long-term after ICH, JSH 2025 recommends <130/80 mmHg (based on its own systematic review/meta-analysis) and newly suggests considering <120/80 mmHg for patients at high risk of recurrent ICH (cerebral microbleeds, antithrombotic use, advanced age). ESC/ESH target SBP 120–129 mmHg in those with BP ≥130/80; AHA office goal <130/80. Reason: PROGRESS confirmed ~9 mmHg mean SBP reduction cuts recurrent ischemic and hemorrhagic stroke.",
+            "detail_ko": "ICH 후 장기에서 JSH 2025는 (자체 체계적 고찰·메타분석 근거로) <130/80 mmHg를 권고하고, 재발 고위험 ICH(미세출혈·항혈전제 사용·고령)에서는 <120/80 mmHg 고려를 새로 제안한다. ESC/ESH는 BP ≥130/80인 경우 SBP 120–129 mmHg, AHA 진료실 목표는 <130/80. 이유: PROGRESS가 평균 SBP 약 9 mmHg 감소로 허혈·출혈 재발을 줄임을 확인."
+          },
+          {
+            "topic": "재관류 급성기 약제 — JSH의 CCB 미세점적 1차 명시·설하 nifedipine 금지",
+            "detail": "JSH 2025 explicitly names micro-drip IV calcium channel blockers (nicardipine, diltiazem) — plus nitroglycerin/nitroprusside — as recommended acute parenteral agents around reperfusion, and explicitly warns against sublingual nifedipine capsules because of abrupt BP falls; IV therapy should be switched to oral as soon as feasible. AHA gives no specific acute-phase agent but anchors secondary prevention on thiazide-type diuretics, ACE inhibitors, or ARBs. Reason: controllable titration and avoiding dangerous overshoot.",
+            "detail_ko": "JSH 2025는 재관류 급성기 비경구 약제로 CCB 미세점적 정주(nicardipine, diltiazem)와 nitroglycerin/nitroprusside를 명시 권고하고, 급격한 혈압 저하 때문에 설하 nifedipine 캡슐을 명시적으로 금지하며, 가능한 한 빨리 경구로 전환하라고 한다. AHA는 급성기 특정 약제를 제시하지 않지만 이차 예방은 thiazide계 이뇨제·ACE 억제제·ARB를 축으로 한다. 이유: 조절 가능한 적정과 위험한 과강압 회피."
+          }
+        ],
+        "changesUnavailable": false,
+        "augmentedSections": [
+          {
+            "heading_ko": "2024 ESC 가이드라인의 새 혈압 분류·목표(2차 요약)",
+            "body_ko": "이 비교 리뷰 바깥의 2차 자료(ESC 2024 업데이트 리뷰)에 따르면, 2024 ESC는 '비상승 BP'(SBP <120 & DBP <70)와 새 범주 '상승 BP(Elevated BP)'(진료실 SBP 120–139 또는 DBP 70–89)를 도입하고, 고혈압은 진료실 SBP ≥140 또는 DBP ≥90으로 정의한다. '상승 BP' 구간에서는 약물치료가 보편적으로 권고되지 않으며 고위험군에서만 표적 개입을 고려한다. 전반적 목표는 내약 가능하면 대부분에서 <130/80 mmHg(SBP 실무 목표 120–129)로, 당뇨·CKD·확립된 심혈관질환 등 고위험군에서 더 엄격한 조절로 이동했다. 단일정 복합제 1차 사용, 나트륨 <2 g/일, 동반질환 시 SGLT2 억제제 강조도 포함된다. (이 가이드라인 원문이 아니라 ESC 2024에 대한 별도 요약 자료의 내용임)",
+            "sourceLabel": "Key Updates to the 2024 ESC Hypertension Guidelines (PMC11857694)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11857694/"
+          },
+          {
+            "heading_ko": "미국-유럽 가이드라인 접근 철학 차이(2차 논평)",
+            "body_ko": "별도의 trans-Atlantic 논평(2차 자료)은, AHA/ACC가 1기 고혈압을 ≥130/80으로 정의하고 연령·위험도와 무관하게 균일하게 <130/80(가능하면 SBP <120 지향)을 목표로 하는 반면, ESC·ESH는 고혈압 기준을 ≥140/90으로 두고 연령·위험 층화에 따라 치료 시작·목표를 개별화한다고 정리한다. ESC는 <85세에서 120–129/70–79, ESH는 18–64세 120–129, ≥80세 140–150 등 연령별 목표를 둔다. 미국 지침이 더 공격적인 것은 조기 개입·심혈관 위험 감소 지향과 의료 환경 요인을 반영한다고 평한다. (이 비교 리뷰 원문이 아니라 AHA/ACC 2025에 대한 별도 논평의 내용임)",
+            "sourceLabel": "A trans-Atlantic perspective on the 2025 AHA/ACC Guidelines (PMC12356496)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/"
+          }
+        ],
+        "fullTextSource": "PMC",
+        "practiceImpact": "At the bedside, keep acute ischemic stroke management conservative: do not treat BP unless SBP ≥220 or DBP ≥120 (110) mmHg, and then drop only ~15% over 24 h — but before and during IV lysis/thrombectomy drive BP <185/110 pre-treatment and hold <180/105 for 24 h, using titratable IV agents (nicardipine/clevidipine; diltiazem or nitrates per JSH). For acute ICH, reverse the posture to proactive, smooth lowering toward SBP ~140 (AHA 130–<140 for ≥7 days when baseline 150–220), but respect the ceiling-of-benefit in very high pressures — avoid SBP drops >70 mmHg in the first hour (ESC) or below 130 mmHg when baseline >220 (AHA), and watch for renal injury from over-aggressive titration. Long-term, counsel and titrate toward <130/80 for nearly all stroke/ICH survivors (ESC prefers 120–129 SBP), using thiazide/ACEi/ARB backbone, and consider <120/80 in high-recurrence ICH per JSH. Never use sublingual nifedipine.",
+        "practiceImpact_ko": "병상에서 급성 허혈뇌졸중은 보수적으로: SBP ≥220 또는 DBP ≥120(110) mmHg가 아니면 강압하지 말고, 치료 시에도 24시간에 약 15%만 낮춘다. 단 IV 혈전용해/혈전제거술 전에는 <185/110으로 낮추고 24시간 동안 <180/105를 유지하되 적정 가능한 정주 약제(nicardipine/clevidipine; JSH 기준 diltiazem·nitrate)를 쓴다. 급성 ICH는 반대로 능동적·완만한 강압으로 SBP ~140 지향(AHA: 기저 150–220이면 ≥7일간 130–<140), 그러나 매우 높은 기저압에서는 이득 한계를 존중해 첫 1시간 내 SBP 70 mmHg 초과 하강(ESC)이나 기저 >220에서 130 mmHg 미만(AHA)을 피하고 과도한 적정에 따른 신손상을 경계한다. 장기적으로는 거의 모든 뇌졸중/ICH 생존자에서 <130/80(ESC는 SBP 120–129 선호)을 목표로 thiazide/ACEi/ARB를 축으로 적정하고, JSH 기준 재발 고위험 ICH는 <120/80을 고려한다. 설하 nifedipine은 절대 사용하지 않는다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 41514030",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41514030/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1038/s41440-025-02517-0",
+            "url": "https://doi.org/10.1038/s41440-025-02517-0"
+          },
+          {
+            "label": "웹 — Blood pressure management in stroke: comparative review (Hypertension Research / Nature, source article landing)",
+            "url": "https://www.nature.com/articles/s41440-025-02517-0"
+          },
+          {
+            "label": "웹 — Key Updates to the 2024 ESC Hypertension Guidelines (PMC11857694)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11857694/"
+          },
+          {
+            "label": "웹 — A trans-Atlantic perspective on the 2025 AHA/ACC Guidelines (PMC12356496)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356496/"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-08"
     }
   ],
   "rejected": [
@@ -72646,7 +72911,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -72708,7 +72973,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -72866,7 +73131,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73020,7 +73285,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73047,7 +73312,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "BACKGROUND: Non-invasive ventilation (NIV) is recommended for exacerbations of chronic obstructive pulmonary disease (ECOPD) complicated by respiratory acidosis, yet real-world adherence remains uncertain. We evaluated adherence to ERS/ATS recommendations, patterns of non-adherence, and their association with short-term outcomes.\nMETHODS: In this prospective multicenter cohort study, consecutive patients with ECOPD-related acute hypoxemic-hypercapnic respiratory failure were enrolled across nine Italian hospitals and classified as guideline-adherent, NIV underuse, or NIV overuse according to ERS/ATS pH-based recommendations. The primary objective was to assess adherence to recommendations; the association between adherence patterns and the composite outcome of in-hospital death or endotracheal intubation was a secondary objective.\nRESULTS: Among 456 patients, 315 (69%) were guideline-adherent, 60 (13%) had NIV underuse, and 81 (18%) had NIV overuse. Underuse occurred predominantly in patients with mild respiratory acidosis receiving alternative respiratory support, mainly high-flow nasal cannula (HFNC), whereas overuse occurred primarily in hypercapnic patients without respiratory acidosis. The composite clinical outcome occurred in 48 patients (11%) and did not differ across adherence groups. After adjustment, neither NIV underuse (odds ratio [OR] 0.85, 95% confidence interval [CI] 0.33-2.20) nor overuse (OR 0.54, 95% CI 0.20-1.46) was associated with the composite clinical outcome, whereas higher Simplified Acute Physiology Score (SAPS) II was independently associated with it (OR 1.05, 95% CI 1.02-1.08).\nCONCLUSIONS: Deviations from ERS/ATS recommendations followed distinct clinical patterns and were not independently associated with the composite clinical outcome. Overall illness severity was consistently associated with adverse outcomes, highlighting the complexity of implementing NIV recommendations in routine clinical practice.",
       "meshTerms": [],
       "keywords": [
@@ -73081,7 +73346,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -73113,7 +73378,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "Applying the Choosing Wisely® methodology, a task force mandated by the Ventilation and Oxygen-therapy group (GAVO2) of the French Pulmonary Society (SPLF) was commissioned to draw up a series of expert recommendations on practical aspects of long-term non-invasive ventilation (NIV). These guidelines are annually updated. Several themes were taken up, notably including NIV configuration, efficacy and tolerance. For each topic, the experts reviewed recent data in the literature. Based on these data and on their own clinical experience, the experts developed a comprehensive analysis of recent insights, and went on to write out practical tips, which have been grouped together in a series of three articles, of which the first is dedicated to the monitoring of non-invasive ventilation.",
       "meshTerms": [],
       "keywords": [
@@ -73147,7 +73412,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -73180,7 +73445,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-07T02:47:29.280Z",
+      "discoveredAt": "2026-12-08T07:14:53.560Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -73252,9 +73517,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261207_114549:guideline:2026-12-07",
+    "runId": "trend_review_20261208_161340:guideline:2026-12-08",
     "outcome": "published",
-    "publishedId": "pmid:40887950",
+    "publishedId": "pmid:41514030",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -73273,21 +73538,21 @@
             "term": "((consensus[Title] OR \"consensus statement\"[Title] OR \"scientific statement\"[Title] OR \"position statement\"[Title] OR \"focused update\"[Title] OR \"clinical recommendations\"[Title] OR \"practice recommendations\"[Title] OR \"expert recommendations\"[Title] OR statement[Title] OR recommendations[Title]) OR (consensus[Publication Type] OR statement[Publication Type] OR recommendations[Publication Type])) AND (\"emergency medicine\"[MeSH] OR \"critical care\"[MeSH] OR \"sepsis\"[MeSH] OR \"respiratory distress syndrome\"[MeSH] OR \"resuscitation\"[MeSH] OR \"heart arrest\"[MeSH] OR \"shock\"[MeSH] OR \"respiration, artificial\"[MeSH])",
             "attempted": true,
             "succeeded": true,
-            "totalFound": 7,
-            "idsFetched": 7,
+            "totalFound": 8,
+            "idsFetched": 8,
             "truncated": false,
             "error": null
           }
         ],
-        "mergedTotal": 143,
+        "mergedTotal": 144,
         "overlapCount": 2,
         "ptOnlyCount": 2,
-        "expandedOnlyCount": 5,
+        "expandedOnlyCount": 6,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan-Mar 01",
         "window": {
-          "minDate": "2026/11/07",
-          "maxDate": "2026/12/07"
+          "minDate": "2026/11/08",
+          "maxDate": "2026/12/08"
         },
         "retmax": 60,
         "topics": [
@@ -73331,8 +73596,8 @@
             "id": "pubmed-topic:neuro",
             "label": "신경 응급",
             "succeeded": true,
-            "totalFound": 14,
-            "idsFetched": 14,
+            "totalFound": 13,
+            "idsFetched": 13,
             "truncated": false,
             "error": null
           },
@@ -73349,8 +73614,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 10,
-            "idsFetched": 10,
+            "totalFound": 11,
+            "idsFetched": 11,
             "truncated": false,
             "error": null
           },
@@ -73367,8 +73632,8 @@
             "id": "pubmed-topic:critical_care_practice",
             "label": "중환자 진료 실무",
             "succeeded": true,
-            "totalFound": 10,
-            "idsFetched": 10,
+            "totalFound": 11,
+            "idsFetched": 11,
             "truncated": false,
             "error": null
           },
@@ -73401,9 +73666,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 143,
-          "enriched": 143,
-          "withAbstract": 115,
+          "requested": 144,
+          "enriched": 144,
+          "withAbstract": 116,
           "error": null
         }
       },
@@ -73456,7 +73721,7 @@
       ],
       "collectionError": null,
       "fit": {
-        "scored": 1,
+        "scored": 2,
         "batches": 1,
         "failed": 0,
         "error": null
@@ -73466,6 +73731,13 @@
           "stage": "region",
           "pmid": "42578581",
           "title": "Guidelines for Neonatal Cardiopulmonary Resuscitation (2025 Update). Executive summary.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43147917",
+          "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73599,13 +73871,6 @@
           "stage": "region",
           "pmid": "43038200",
           "title": "Guideline-directed discharge medication patterns and post-discharge outcomes in older patients with acute coronary syndrome and multivessel coronary disease: A real-world observational study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43032792",
-          "title": "Guideline-directed medical therapy use, persistence, and cardiovascular outcomes following ST-segment elevation myocardial infarction: a pooled analysis of three randomised trials with external registry validation.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73863,13 +74128,6 @@
         },
         {
           "stage": "region",
-          "pmid": "42961074",
-          "title": "Implementation of a Guideline for Short-Course Amikacin to Treat Multidrug-Resistant Urinary Tract Infections in Children.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "42806673",
           "title": "Abdominal pain as an additional component of Tokyo Guidelines 2018 diagnostic criteria for acute cholangitis: Impact on diagnostic performance.",
           "region": null,
@@ -73907,13 +74165,6 @@
           "stage": "region",
           "pmid": "43123527",
           "title": "Secondary Stroke Prevention in China: From Guideline Targets to Sustained Control.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43095188",
-          "title": "Safety and Efficacy of Intravenous Thrombolysis after DOAC Use in Acute Ischemic Stroke: A Systematic Review and Meta-Analysis in Light of Current Guidelines.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -73983,7 +74234,7 @@
         {
           "stage": "region",
           "pmid": "43109973",
-          "title": "Impact of the 2021 Resuscitation Council UK Anaphylaxis Guideline on hospital admissions for anaphylaxis in England.",
+          "title": "Impact of the 2021 Resuscitation Council UK anaphylaxis guideline on hospital admissions for anaphylaxis in England.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74019,6 +74270,13 @@
           "stage": "region",
           "pmid": "42501931",
           "title": "Implementation Determinants and Strategy Selection for Guideline-Recommended Cognitive Rehabilitation in the VHA Polytrauma/TBI System of Care.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43144584",
+          "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74111,18 +74369,18 @@
       ],
       "decisions": {
         "queued": 194,
-        "needsReview": 479,
+        "needsReview": 480,
         "rejected": 140,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:40887950",
+        "candidateId": "pmid:41514030",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-07T02:52:40.867Z",
+  "updatedAt": "2026-12-08T07:18:04.764Z",
   "configVersion": "guideline-v2"
 }

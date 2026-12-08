@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "41731600",
-      "title": "Critical illness-related corticosteroid insufficiency after acute brain hemorrhage surgery: a prospective cohort study with a randomized trial of hydrocortisone : HYdrocortisone theraPy in nEurocRitical illness; HYPER study.",
-      "journal": "Critical care (London, England)",
-      "score": 7.9,
-      "topic": "neuro",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.888,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-30"
-    },
-    {
       "pmid": "42995612",
       "title": "Fluid-intolerance signals as bedside safety limits during early septic shock resuscitation: a multicenter randomized trial.",
       "journal": "Critical care (London, England)",
@@ -990,6 +975,22 @@
       },
       "addedAt": "2026-11-30",
       "publishedAt": "2026-12-07"
+    },
+    {
+      "pmid": "41731600",
+      "title": "Critical illness-related corticosteroid insufficiency after acute brain hemorrhage surgery: a prospective cohort study with a randomized trial of hydrocortisone : HYdrocortisone theraPy in nEurocRitical illness; HYPER study.",
+      "journal": "Critical care (London, England)",
+      "score": 7.9,
+      "topic": "neuro",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.888,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30",
+      "publishedAt": "2026-12-08"
     }
   ],
   "rejected": [
@@ -1005,9 +1006,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "outcome": "published",
-    "publishedId": "43050661"
+    "publishedId": "41731600"
   },
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-08"
 }
