@@ -1788,23 +1788,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "42019020",
-      "title": "Spinal Epidural Abscess.",
-      "journal": "N Engl J Med",
-      "score": 5.6,
-      "topic": "infection",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "척수 경막외 농양 — 응급 감염·신경 종설, 핵심 복습감",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "35960275",
       "title": "Plasma exchange in the intensive care unit: a narrative review.",
       "journal": "Intensive Care Med",
@@ -17287,6 +17270,92 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "42019020",
+      "title": "Spinal Epidural Abscess.",
+      "journal": "N Engl J Med",
+      "score": 5.6,
+      "topic": "infection",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "척수 경막외 농양 — 응급 감염·신경 종설, 핵심 복습감",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-09",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "42019020",
+          "title": "Spinal Epidural Abscess.",
+          "journal": "The New England journal of medicine",
+          "pubDate": "2026-4-22",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42019020/",
+          "doi": "10.1056/NEJMra2412728"
+        },
+        "title_ko": "척추 경막외 농양 (Spinal Epidural Abscess)",
+        "scope_ko": "척추 경막외 공간에 발생하는 감염인 척추 경막외 농양을 다루는 NEJM 종설로, 임상 양상, 진단(조영증강 MRI와 미생물학적 진단), 원인균, 그리고 수술 및 항균 치료를 포함한 치료 접근을 개괄한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "정의와 임상 양상",
+            "body_ko": "척추 경막외 농양은 경막외 공간(epidural space)에 생긴 감염이다. 환자는 전형적으로 국소적인 등 통증 또는 목 통증(혹은 둘 다)을 호소하며, 여기에 발열이나 신경학적 증상이 동반된다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "진단 — 영상검사",
+            "body_ko": "조영증강(contrast enhancement) 자기공명영상(MRI)이 선택되는 진단 검사이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "미생물학적 진단",
+            "body_ko": "정확한 미생물학적 진단이 중요하며, 이는 혈액배양(blood cultures)으로, 또는 영상유도 바늘흡인(image-guided needle aspiration)이나 생검을 통해 얻은 조직·체액 배양으로, 혹은 수술 시점에 확보한 검체로 이루어질 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "원인균",
+            "body_ko": "Staphylococcus aureus가 가장 흔한 원인균으로, 전체 감염의 50% 이상을 차지한다. (※ 제공된 초록에서는 균명 자리가 비어 있었으나, MeSH 용어 및 본 종설의 주제상 해당 균은 Staphylococcus aureus이다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "다학제 평가와 치료",
+            "body_ko": "척추 경막외 농양이 있는 모든 환자는 지체 없이 척추외과 의사(spine surgeon)와 감염내과 전문의(infectious-disease specialist)의 평가를 받아야 한다. 척추 경막외 농양 환자의 상당수는 수술을 받지만, 신중하게 선택된 환자에서는 항균 요법만으로도 치유가 가능할 수 있다.",
+            "origin": "article"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "78a0db868c2c3705a26e41642d61f4460629e0c9195eaefd88a1296a75a2d097",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-09T06:08:28.663Z",
+          "resultFingerprint": "71c6bf1958a95ff5a43f91433b9005e3b699a5df3230eca1080df46cc874d3f8",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 0,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "응급·중환자 침상에서 핵심은 '고전적 3징'을 기다리지 말고, 국소 등·목 통증에 발열이나 신경학적 증상이 더해지면 조영증강 MRI를 신속히 시행하는 것이다. 혈액배양과(가능하면) 영상유도 흡인·생검으로 미생물학적 진단을 확보하되, 신경학적으로 안정한 환자라면 균 확인 전 항균제를 서두르지 않는 선택도 가능하다. 모든 환자에서 지체 없이 척추외과와 감염내과를 동시에 참여시키고, 수술이 다수에서 필요하나 신중히 선택된 환자에서는 항균 요법 단독 치유도 가능함을 염두에 둔다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 42019020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42019020/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1056/NEJMra2412728",
+            "url": "https://doi.org/10.1056/NEJMra2412728"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -17344,9 +17413,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "outcome": "published",
-    "publishedId": "36808215"
+    "publishedId": "42019020"
   },
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }

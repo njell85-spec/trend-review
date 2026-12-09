@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42995612",
-      "title": "Fluid-intolerance signals as bedside safety limits during early septic shock resuscitation: a multicenter randomized trial.",
-      "journal": "Critical care (London, England)",
-      "score": 7.8,
-      "topic": "sepsis_shock",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.82,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-30"
-    },
-    {
       "pmid": "42970133",
       "title": "Individualized treatment effects of high flow nasal oxygen in immunocompromised patients.",
       "journal": "Intensive care medicine",
@@ -1111,6 +1096,22 @@
       },
       "addedAt": "2026-11-30",
       "publishedAt": "2026-12-08"
+    },
+    {
+      "pmid": "42995612",
+      "title": "Fluid-intolerance signals as bedside safety limits during early septic shock resuscitation: a multicenter randomized trial.",
+      "journal": "Critical care (London, England)",
+      "score": 7.8,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.82,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30",
+      "publishedAt": "2026-12-09"
     }
   ],
   "rejected": [
@@ -1126,9 +1127,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "outcome": "published",
-    "publishedId": "41731600"
+    "publishedId": "42995612"
   },
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }
