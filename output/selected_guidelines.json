@@ -38391,86 +38391,6 @@
       }
     },
     {
-      "id": "pmid:42165141",
-      "pmid": "42165141",
-      "title": "Cardiac Intensive Care Unit Appropriate Patient Selection and Triage: A Scientific Statement From the American Heart Association.",
-      "pubDate": "2026 Jun 9",
-      "journal": "Circulation",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "discoveredBy": [
-        "pubmed-title"
-      ],
-      "discoveredAt": "2026-08-17T04:40:34.154Z",
-      "abstract": "Cardiac intensive care units are specialized, high-acuity, and resource-intensive environments for the care of critically ill patients with cardiovascular disease. Over the past 60 years, medical and interventional therapeutic advances have improved survival and reduced the risk of life-threatening arrythmias in many common cardiovascular conditions. Nonetheless, some hospitals have maintained historical cardiac intensive care admission practices, resulting in admissions of low-acuity patients who could otherwise be cared for in a telemetry-equipped hospital ward environment. These triage practices may be partially attributable to a lack of guidance from international societies on contemporary cardiac intensive care admission standards. In this scientific statement, we propose cardiac intensive care triage practice standards for common cardiovascular conditions, summarize available prediction scores, and outline priorities for future health services research in this field.",
-      "meshTerms": [
-        "Humans",
-        "Triage",
-        "American Heart Association",
-        "United States",
-        "Patient Selection",
-        "Cardiovascular Diseases",
-        "Coronary Care Units",
-        "Intensive Care Units",
-        "Critical Care"
-      ],
-      "keywords": [
-        "AHA Scientific Statements",
-        "cardiovascular diseases",
-        "critical care",
-        "intensive care units",
-        "triage"
-      ],
-      "doi": "10.1161/CIR.0000000000001438",
-      "pmcid": "",
-      "region": "us",
-      "by": "org-name",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": true,
-        "approvedOrgPath": false,
-        "normativeContent": true,
-        "explicitRecommendation": true,
-        "officialDocument": false,
-        "organizationId": "aha"
-      },
-      "priority": 12,
-      "breakdown": {
-        "authority": 4,
-        "topic": 4,
-        "recency": 2,
-        "scope": 0,
-        "confidence": 2
-      },
-      "organizationId": "aha",
-      "tier": 1,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "guideline",
-      "documentType": "scientific-statement",
-      "reasons": [
-        "format-evidence",
-        "publisher-evidence",
-        "normative-evidence"
-      ],
-      "lastSeenAt": "2026-08-17T04:40:48.357Z",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "심장중환자실 환자선별·중증도분류 성명—중환자 실무 직결",
-        "at": "2026-08-17T04:43:32.344Z"
-      },
-      "lineageKey": "aha|cardiac-intensive-care-unit-appropriate-patient-selection-triage-from",
-      "supersedes": [],
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
-    },
-    {
       "id": "pmid:42312386",
       "pmid": "42312386",
       "title": "Strategies for Optimizing Heart Failure Care in the Older Adult: A Scientific Statement From the American Heart Association.",
@@ -41481,7 +41401,7 @@
         "format-evidence",
         "normative-evidence"
       ],
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -41754,7 +41674,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -41908,7 +41828,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -43942,7 +43862,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -44304,7 +44224,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -45090,7 +45010,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -46689,7 +46609,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "aha|multidisciplinary-approach-antiplatelet-management-coronary-syndromes-from",
       "supersedes": [],
       "lineageReview": false,
@@ -46753,7 +46673,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "esc|early-ambulatory-re-evaluation-follow-up-patients-admitted-acute-cardiac-care-unit-practical-aspects-ambulatory-follow-up-acute-care-patients-acute-coronary-syndromes-heart-failure-ventricular-arrhythmias-atrial-arrhythmias-conductance-disorders-myocarditis-pericarditis-other-acute-cardiac-settings-clinical-association-acute-cardiovascular-care",
       "supersedes": [],
       "lineageReview": false,
@@ -46965,7 +46885,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -47045,7 +46965,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47108,7 +47028,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47167,7 +47087,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|diastolic-function-classification-acute-myocardial-infarction-comparison-ase-eacvi-ase",
       "supersedes": [],
       "lineageReview": false,
@@ -47230,7 +47150,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|ers-clinical-practice-patients-with-idiopathic-pulmonary-fibrosis-lung-cancer",
       "supersedes": [],
       "lineageReview": false,
@@ -47310,7 +47230,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -47376,7 +47296,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47451,7 +47371,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "esc|contemporary-management-heart-failure-across-ejection-fraction-spectrum-including-improved-ejection-fraction-narrative-review-aligned-with",
       "supersedes": [],
       "lineageReview": false,
@@ -47617,7 +47537,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -47697,7 +47617,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -47841,7 +47761,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47922,7 +47842,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47998,7 +47918,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -48076,7 +47996,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48147,7 +48067,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -48236,7 +48156,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -48314,7 +48234,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -48377,7 +48297,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -48450,7 +48370,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -48518,7 +48438,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -48579,7 +48499,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -48642,7 +48562,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -48712,7 +48632,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -48789,7 +48709,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48865,7 +48785,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-09T06:00:44.136Z",
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -67712,6 +67632,150 @@
         ]
       },
       "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "pmid:42165141",
+      "pmid": "42165141",
+      "title": "Cardiac Intensive Care Unit Appropriate Patient Selection and Triage: A Scientific Statement From the American Heart Association.",
+      "pubDate": "2026 Jun 9",
+      "journal": "Circulation",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "discoveredBy": [
+        "pubmed-title"
+      ],
+      "discoveredAt": "2026-08-17T04:40:34.154Z",
+      "abstract": "Cardiac intensive care units are specialized, high-acuity, and resource-intensive environments for the care of critically ill patients with cardiovascular disease. Over the past 60 years, medical and interventional therapeutic advances have improved survival and reduced the risk of life-threatening arrythmias in many common cardiovascular conditions. Nonetheless, some hospitals have maintained historical cardiac intensive care admission practices, resulting in admissions of low-acuity patients who could otherwise be cared for in a telemetry-equipped hospital ward environment. These triage practices may be partially attributable to a lack of guidance from international societies on contemporary cardiac intensive care admission standards. In this scientific statement, we propose cardiac intensive care triage practice standards for common cardiovascular conditions, summarize available prediction scores, and outline priorities for future health services research in this field.",
+      "meshTerms": [
+        "Humans",
+        "Triage",
+        "American Heart Association",
+        "United States",
+        "Patient Selection",
+        "Cardiovascular Diseases",
+        "Coronary Care Units",
+        "Intensive Care Units",
+        "Critical Care"
+      ],
+      "keywords": [
+        "AHA Scientific Statements",
+        "cardiovascular diseases",
+        "critical care",
+        "intensive care units",
+        "triage"
+      ],
+      "doi": "10.1161/CIR.0000000000001438",
+      "pmcid": "",
+      "region": "us",
+      "by": "org-name",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": "aha"
+      },
+      "priority": 12,
+      "breakdown": {
+        "authority": 4,
+        "topic": 4,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "aha",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "scientific-statement",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence",
+        "normative-evidence"
+      ],
+      "lastSeenAt": "2026-08-17T04:40:48.357Z",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "심장중환자실 환자선별·중증도분류 성명—중환자 실무 직결",
+        "at": "2026-08-17T04:43:32.344Z"
+      },
+      "lineageKey": "aha|cardiac-intensive-care-unit-appropriate-patient-selection-triage-from",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "42165141",
+          "title": "Cardiac Intensive Care Unit Appropriate Patient Selection and Triage: A Scientific Statement From the American Heart Association.",
+          "journal": "Circulation",
+          "pubDate": "2026 Jun 9",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42165141/",
+          "doi": "10.1161/CIR.0000000000001438"
+        },
+        "org": "AHA",
+        "version": "2026",
+        "title_ko": "심장집중치료실(CICU) 적절한 환자 선정 및 중증도 분류: 미국심장협회(AHA) 과학적 성명서",
+        "scope_ko": "심혈관 질환으로 중증 상태인 성인 환자의 CICU(심장집중치료실) 입실 적절성과 중증도 분류(triage)를 다룬다. 흔한 심혈관 질환 18개 상황별로 CICU·준중환자실(stepdown)·일반병동(telemetry ward) 중 어디가 적절한지의 기준을 제시하고, 질환별 위험예측 점수와 향후 연구 우선순위를 정리한 과학적 성명서이다(개별 1차 연구가 아닌 전문가 합의 성명).",
+        "summary": [
+          "Apply a pragmatic 4-step triage framework to every candidate for CICU admission: (1) need for critical care–restricted therapies/monitoring, (2) goals of care and therapeutic beneficence, (3) risk of early clinical deterioration using diagnosis-specific risk-stratification tools, and (4) institutional level-of-care staffing and capabilities.",
+          "Admit to the CICU patients who require critical care–restricted, life-sustaining cardiac or respiratory support — e.g., vasoactive/inotropic infusions, advanced ventilatory support, continuous renal replacement therapy, or temporary mechanical circulatory support.",
+          "Triage low-acuity patients who do not need critical care–restricted therapies to a telemetry-equipped hospital ward or stepdown/intermediate care unit rather than defaulting to the CICU.",
+          "Use the statement's disease-specific framework covering 18 cardiovascular diseases/clinical situations to stratify patients to CICU vs stepdown vs ward based on symptoms, required therapies, goals of care, and risk of deterioration.",
+          "Use the provided cardiovascular disease-specific risk scores (covering 15 diseases/clinical situations) to help determine care needs and prognosis, but treat them as a supplement to — not a replacement for — multidisciplinary clinical judgment.",
+          "Evaluate patients with complex adult congenital heart disease and high-risk pregnancy-related cardiovascular disease via multidisciplinary teams, with transfer to specialized or Level 1 centers when there is risk of rapid deterioration or anticipated need for advanced critical care.",
+          "Use regionalized systems of care and AHA Level 1–3 CICU designations to guide transfers: centralize high-acuity cases at Level 1 centers and repatriate patients to Level 2/3 centers during convalescence."
+        ],
+        "summary_ko": [
+          "CICU 입실 후보 모두에게 실용적 4단계 분류 틀을 적용한다: (1) 중환자 전용(critical care–restricted) 치료·모니터링 필요 여부, (2) 치료 목표(goals of care)와 치료적 유익성, (3) 질환별 위험예측 도구로 평가한 조기 악화 위험, (4) 기관의 치료수준별 인력·역량.",
+          "중환자 전용 생명유지 심장·호흡 지지(예: 혈압상승제/강심제 주입, 고급 환기 보조, 지속적 신대체요법(CRRT), 일시적 기계순환보조(MCS))가 필요한 환자를 CICU에 입실시킨다.",
+          "중환자 전용 치료가 필요 없는 저중증(low-acuity) 환자는 관행적으로 CICU로 보내지 말고 telemetry 가능한 일반병동 또는 stepdown/중간치료실로 분류한다.",
+          "본 성명서의 18개 심혈관 질환·임상 상황별 틀을 사용해 증상·필요 치료·치료 목표·악화 위험을 근거로 CICU vs stepdown vs 병동으로 계층화한다.",
+          "제공된 질환별 위험점수(15개 질환·상황)를 치료 필요도·예후 판단에 활용하되, 다학제 임상 판단을 대체하지 말고 보완 수단으로만 사용한다.",
+          "복합 성인 선천성 심질환(complex ACHD) 및 고위험 임신 관련 심혈관 질환 환자는 다학제 팀이 평가하고, 급격한 악화 위험이나 고급 중환자 치료가 예상되면 전문/Level 1 센터로 전원한다.",
+          "지역화된 치료 체계와 AHA Level 1–3 CICU 등급을 전원 결정에 사용한다: 고중증 사례는 Level 1 센터로 집중시키고 회복기에는 Level 2/3 센터로 재전원(repatriation)한다."
+        ],
+        "keyChanges": [
+          {
+            "topic": "역사적 CICU 입원 관행 대비 변화",
+            "detail": "Previous/historical practice: many hospitals continued legacy coronary/cardiac ICU admission habits, routinely admitting low-acuity cardiovascular patients to the CICU. New standard: because 60 years of medical and interventional advances have improved survival and reduced life-threatening arrhythmia risk in common cardiovascular conditions, low-acuity patients who do not need critical care–restricted therapy should instead be managed on a telemetry-equipped ward or stepdown unit. Reason: historical over-triage was partly driven by the absence of contemporary international admission standards, and it wastes high-acuity, resource-intensive CICU capacity. (No formal class/level of evidence is assigned; this is a scientific statement, not a graded guideline.)",
+            "detail_ko": "이전/역사적 관행: 상당수 병원이 과거 관상동맥·심장집중치료실 입원 습관을 유지하며 저중증 심혈관 환자를 관행적으로 CICU에 입실시켰다. 새 기준: 지난 60년간 약물·중재 치료 발전으로 흔한 심혈관 질환의 생존율이 개선되고 치명적 부정맥 위험이 감소했으므로, 중환자 전용 치료가 필요 없는 저중증 환자는 CICU 대신 telemetry 병동이나 stepdown 병동에서 관리해야 한다. 이유: 과거의 과잉 분류는 현대적 국제 입원 기준의 부재가 일부 원인이었고, 자원집약적인 고중증 CICU 병상을 낭비한다. (등급/근거수준은 부여되지 않음 — 등급화된 가이드라인이 아니라 과학적 성명서이다.)"
+          }
+        ],
+        "changesUnavailable": false,
+        "augmentedSections": [],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "At the bedside, EM and CCM clinicians should stop defaulting stable, low-acuity cardiovascular patients (e.g., uncomplicated NSTEMI or compensated heart failure not needing critical care–restricted therapy) to the CICU and instead route them to telemetry wards or stepdown units, reserving CICU beds for patients needing vasoactive infusions, advanced ventilation, CRRT, or temporary mechanical circulatory support. Triage decisions should run through the 4-step framework and be supported — not dictated — by disease-specific risk scores, with explicit attention to goals of care. For complex ACHD and high-risk pregnancy-related cardiac disease, involve multidisciplinary teams early and transfer to Level 1 centers when rapid deterioration or advanced support is anticipated, using regionalized Level 1–3 networks to centralize high-acuity care and repatriate recovering patients.",
+        "practiceImpact_ko": "병상에서 EM·CCM 의료진은 안정적인 저중증 심혈관 환자(예: 중환자 전용 치료가 필요 없는 비합병성 NSTEMI나 보상된 심부전)를 관행적으로 CICU에 보내지 말고 telemetry 병동이나 stepdown 병동으로 보내며, CICU 병상은 혈압상승제 주입·고급 환기·CRRT·일시적 기계순환보조가 필요한 환자에게 남겨두어야 한다. 분류 결정은 4단계 틀을 거치되 질환별 위험점수가 판단을 '지시'하는 게 아니라 '보완'하도록 하고, 치료 목표(goals of care)를 명시적으로 고려한다. 복합 ACHD와 고위험 임신 관련 심질환은 조기에 다학제 팀을 참여시키고 급격한 악화나 고급 지지가 예상되면 Level 1 센터로 전원하며, 지역화된 Level 1–3 네트워크로 고중증을 집중시키고 회복 환자는 재전원한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 42165141",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42165141/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1161/CIR.0000000000001438",
+            "url": "https://doi.org/10.1161/CIR.0000000000001438"
+          },
+          {
+            "label": "웹 — AHA Professional Heart Daily — Top Things to Know (surfaced via WebSearch; direct fetch blocked 403)",
+            "url": "https://professional.heart.org/en/science-news/cardiac-intensive-care-unit-appropriate-patient-selection-and-triage/top-things-to-know"
+          },
+          {
+            "label": "웹 — Circulation / AHA Journals — full statement DOI (surfaced via WebSearch; direct fetch blocked 403)",
+            "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001438"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-10"
     }
   ],
   "rejected": [
@@ -73013,7 +73077,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73075,7 +73139,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -73233,7 +73297,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73387,7 +73451,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73414,7 +73478,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "BACKGROUND: Non-invasive ventilation (NIV) is recommended for exacerbations of chronic obstructive pulmonary disease (ECOPD) complicated by respiratory acidosis, yet real-world adherence remains uncertain. We evaluated adherence to ERS/ATS recommendations, patterns of non-adherence, and their association with short-term outcomes.\nMETHODS: In this prospective multicenter cohort study, consecutive patients with ECOPD-related acute hypoxemic-hypercapnic respiratory failure were enrolled across nine Italian hospitals and classified as guideline-adherent, NIV underuse, or NIV overuse according to ERS/ATS pH-based recommendations. The primary objective was to assess adherence to recommendations; the association between adherence patterns and the composite outcome of in-hospital death or endotracheal intubation was a secondary objective.\nRESULTS: Among 456 patients, 315 (69%) were guideline-adherent, 60 (13%) had NIV underuse, and 81 (18%) had NIV overuse. Underuse occurred predominantly in patients with mild respiratory acidosis receiving alternative respiratory support, mainly high-flow nasal cannula (HFNC), whereas overuse occurred primarily in hypercapnic patients without respiratory acidosis. The composite clinical outcome occurred in 48 patients (11%) and did not differ across adherence groups. After adjustment, neither NIV underuse (odds ratio [OR] 0.85, 95% confidence interval [CI] 0.33-2.20) nor overuse (OR 0.54, 95% CI 0.20-1.46) was associated with the composite clinical outcome, whereas higher Simplified Acute Physiology Score (SAPS) II was independently associated with it (OR 1.05, 95% CI 1.02-1.08).\nCONCLUSIONS: Deviations from ERS/ATS recommendations followed distinct clinical patterns and were not independently associated with the composite clinical outcome. Overall illness severity was consistently associated with adverse outcomes, highlighting the complexity of implementing NIV recommendations in routine clinical practice.",
       "meshTerms": [],
       "keywords": [
@@ -73448,7 +73512,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -73480,7 +73544,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "Applying the Choosing Wisely® methodology, a task force mandated by the Ventilation and Oxygen-therapy group (GAVO2) of the French Pulmonary Society (SPLF) was commissioned to draw up a series of expert recommendations on practical aspects of long-term non-invasive ventilation (NIV). These guidelines are annually updated. Several themes were taken up, notably including NIV configuration, efficacy and tolerance. For each topic, the experts reviewed recent data in the literature. Based on these data and on their own clinical experience, the experts developed a comprehensive analysis of recent insights, and went on to write out practical tips, which have been grouped together in a series of three articles, of which the first is dedicated to the monitoring of non-invasive ventilation.",
       "meshTerms": [],
       "keywords": [
@@ -73514,7 +73578,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -73547,7 +73611,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-09T06:00:33.274Z",
+      "discoveredAt": "2026-12-10T09:54:27.163Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -73619,9 +73683,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261209_145915:guideline:2026-12-09",
+    "runId": "trend_review_20261210_185202:guideline:2026-12-10",
     "outcome": "published",
-    "publishedId": "pmid:41807238",
+    "publishedId": "pmid:42165141",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -73646,15 +73710,15 @@
             "error": null
           }
         ],
-        "mergedTotal": 145,
+        "mergedTotal": 146,
         "overlapCount": 2,
         "ptOnlyCount": 2,
         "expandedOnlyCount": 6,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan-Mar 01",
         "window": {
-          "minDate": "2026/11/09",
-          "maxDate": "2026/12/09"
+          "minDate": "2026/11/10",
+          "maxDate": "2026/12/10"
         },
         "retmax": 60,
         "topics": [
@@ -73662,7 +73726,7 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 64,
+            "totalFound": 62,
             "idsFetched": 60,
             "truncated": true,
             "error": null
@@ -73689,8 +73753,8 @@
             "id": "pubmed-topic:infection",
             "label": "감염 (비패혈증 국소)",
             "succeeded": true,
-            "totalFound": 16,
-            "idsFetched": 16,
+            "totalFound": 18,
+            "idsFetched": 18,
             "truncated": false,
             "error": null
           },
@@ -73698,8 +73762,8 @@
             "id": "pubmed-topic:neuro",
             "label": "신경 응급",
             "succeeded": true,
-            "totalFound": 13,
-            "idsFetched": 13,
+            "totalFound": 12,
+            "idsFetched": 12,
             "truncated": false,
             "error": null
           },
@@ -73716,8 +73780,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 11,
-            "idsFetched": 11,
+            "totalFound": 10,
+            "idsFetched": 10,
             "truncated": false,
             "error": null
           },
@@ -73734,8 +73798,8 @@
             "id": "pubmed-topic:critical_care_practice",
             "label": "중환자 진료 실무",
             "succeeded": true,
-            "totalFound": 11,
-            "idsFetched": 11,
+            "totalFound": 12,
+            "idsFetched": 12,
             "truncated": false,
             "error": null
           },
@@ -73758,7 +73822,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 135,
+        "topicOnlyCount": 136,
         "ptPmids": [
           "43044046",
           "42786382",
@@ -73768,8 +73832,8 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 145,
-          "enriched": 145,
+          "requested": 146,
+          "enriched": 146,
           "withAbstract": 117,
           "error": null
         }
@@ -73941,13 +74005,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43049712",
-          "title": "Clinical Safety Evaluation of a Large Language Model for Heart Failure Treatment Recommendations.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "43044709",
           "title": "When to refer - guidelines for approaching transfers to centers of excellence in cardiogenic shock.",
           "region": null,
@@ -73978,20 +74035,6 @@
           "stage": "region",
           "pmid": "43015148",
           "title": "2026 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43004157",
-          "title": "Impact of Guideline-Directed Medication Titration Velocity in Patients With Heart Failure With Reduced Ejection Fraction.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43003599",
-          "title": "Prevalence and Consequences of Guideline-Directed Indications for Aortic Valve Replacement in the EARLY TAVR Trial.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74034,6 +74077,13 @@
           "stage": "region",
           "pmid": "42711516",
           "title": "Translating Guidelines into Practice: Implementation of NT-proBNP Testing for Early Heart Failure Detection in Diabetes, a Narrative Review.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42690763",
+          "title": "Weekly Journal Scan: Simplifying guideline-directed medical therapy with a once-daily polypill improves treatment implementation and short-term outcomes in heart failure with reduced ejection fraction.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74097,6 +74147,20 @@
           "stage": "region",
           "pmid": "42409207",
           "title": "Impact of Preoperative and Postoperative Modern Guideline-Directed Medical Therapy on Survival After Coronary Artery Bypass Grafting.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42386066",
+          "title": "Uncomplicated Type B Aortic Dissection: Are US-Based Societal Guidelines Delaying Science?",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42263742",
+          "title": "Postpartum Pharmacologic Thromboprophylaxis Guideline Adherence and Post-Delivery Complications: A Single-Center, Retrospective Cohort Study.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74216,6 +74280,20 @@
           "stage": "region",
           "pmid": "42536117",
           "title": "Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43160526",
+          "title": "Evolution in the management of acute cholecystitis and concomitant choledocholithiasis in Spain (2013-2023): impact of the Tokyo Guidelines 2018.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43159768",
+          "title": "Vaginal Estrogen for Urinary Tract Infection Prevention: A Narrative Review of Evidence, Guidelines, and Regulatory Gaps.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74361,13 +74439,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43003793",
-          "title": "Noninvasive assessments for identifying peripheral artery disease described within guidelines, consensus, and best practice statements: A rapid systematic review.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "42859779",
           "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition).",
           "region": null,
@@ -74431,15 +74502,15 @@
         },
         {
           "stage": "region",
-          "pmid": "42598832",
-          "title": "An international perspective on guidelines for anaesthesia and sedation for patients who are breastfeeding.",
+          "pmid": "42766836",
+          "title": "The 2025 revision of JPOS/JASCC clinical guidelines for delirium in adult patients with cancer: a summary of recommendations.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
         {
           "stage": "region",
-          "pmid": "42263742",
-          "title": "Postpartum Pharmacologic Thromboprophylaxis Guideline Adherence and Post-Delivery Complications: A Single-Center, Retrospective Cohort Study.",
+          "pmid": "42598832",
+          "title": "An international perspective on guidelines for anaesthesia and sedation for patients who are breastfeeding.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74482,19 +74553,19 @@
         }
       ],
       "decisions": {
-        "queued": 193,
+        "queued": 192,
         "needsReview": 480,
         "rejected": 140,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:41807238",
+        "candidateId": "pmid:42165141",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-09T06:03:27.264Z",
+  "updatedAt": "2026-12-10T09:57:17.046Z",
   "configVersion": "guideline-v2"
 }
