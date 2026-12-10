@@ -6656,6 +6656,81 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-10",
+      "pmid": "42970133",
+      "title": "Individualized treatment effects of high flow nasal oxygen in immunocompromised patients.",
+      "title_ko": "면역저하 환자에서 고유량 비강 산소요법(HFNO)의 개별화된 치료효과",
+      "journal": "Intensive care medicine",
+      "doi": "10.1007/s00134-026-08635-8",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "급성 저산소성 호흡부전이 있는 면역저하 환자에서, 전체 평균적으로는 이득이 없더라도 기저 특성에 따라 고유량 비강 산소요법(HFNO)이 통상 산소요법에 비해 28일째 침습적 기계환기(IMV) 발생을 의미 있게 줄이는 하위군을 식별할 수 있는가?",
+      "pico": {
+        "population": "[France] Immunocompromised patients with acute hypoxemic respiratory failure (ARF); causal forest derived in the HIGH trial (776 patients randomized to HFNO or conventional oxygen), with 72 patients with a do-not-intubate order excluded, leaving 704 participants analyzed; transportability assessed in an independent observational cohort of 818 patients.",
+        "intervention": "High flow nasal oxygen (HFNO) as a first-line therapy for acute hypoxemic respiratory failure.",
+        "comparison": "Conventional oxygen therapy.",
+        "outcome": "Day-28 invasive mechanical ventilation (IMV) incidence: HFNO's average effect was not significant, but substantial heterogeneity in treatment responses was identified, with predicted benefit ranging from 20.2% absolute IMV risk reduction [IQR 15.5%–23.9%] with HFNO to 7.4% risk reduction [IQR 2.9%–11.2%] favoring conventional oxygen; in the highest predicted-benefit tercile, HFNO was associated with a significantly lower incidence of IMV (no exact subgroup effect size, CI, or p-value reported in the abstract)."
+      },
+      "pico_ko": {
+        "population": "[프랑스] 급성 저산소성 호흡부전(ARF)이 있는 면역저하 환자; HIGH trial(HFNO 또는 통상 산소요법으로 무작위 배정된 776명)에서 causal forest를 도출하였고, do-not-intubate(DNI) 지시가 있는 72명을 제외하여 704명을 분석; 모델의 이식성(transportability)은 독립적인 관찰 코호트 818명에서 평가.",
+        "intervention": "급성 저산소성 호흡부전에 대한 일차 치료로서의 고유량 비강 산소요법(HFNO).",
+        "comparison": "통상 산소요법(conventional oxygen).",
+        "outcome": "28일째 침습적 기계환기(IMV) 발생: HFNO의 평균 효과는 유의하지 않았으나 치료 반응에 상당한 이질성이 확인되었고, 예측된 이득은 HFNO로 20.2% 절대 IMV 위험 감소 [IQR 15.5%–23.9%]부터 통상 산소요법이 유리한 7.4% 위험 감소 [IQR 2.9%–11.2%]까지 분포; 예측 이득이 가장 큰 tercile에서는 HFNO가 유의하게 낮은 IMV 발생과 연관(초록에는 해당 하위군의 정확한 효과크기·CI·p-value는 보고되지 않음)."
+      },
+      "keyFindings": [
+        "Among 704 analyzed participants (HIGH trial, 776 randomized, 72 DNI excluded), HFNO's average effect on day-28 IMV was not significant, but substantial heterogeneity in treatment response was identified.",
+        "Predicted HFNO benefit ranged from a 20.2% absolute IMV risk reduction [IQR 15.5%–23.9%] with HFNO to a 7.4% risk reduction [IQR 2.9%–11.2%] favoring conventional oxygen; in the highest predicted-benefit tercile, HFNO was associated with significantly lower IMV incidence.",
+        "The highest-benefit subgroup was older, more frequently solid organ transplant recipients, less neutropenic, more hypoxemic/tachycardic, with lower non-respiratory SOFA; in an independent observational cohort (818 patients) benefit-ranking was preserved but absolute estimates were less calibrated."
+      ],
+      "keyFindings_ko": [
+        "분석 대상 704명(HIGH trial 776명 무작위 배정, DNI 72명 제외)에서 HFNO의 28일 IMV에 대한 평균 효과는 유의하지 않았으나, 치료 반응에 상당한 이질성이 확인되었다.",
+        "예측된 HFNO 이득은 HFNO로 20.2% 절대 IMV 위험 감소 [IQR 15.5%–23.9%]부터 통상 산소요법이 유리한 7.4% 위험 감소 [IQR 2.9%–11.2%]까지 분포했고, 예측 이득이 가장 큰 tercile에서는 HFNO가 유의하게 낮은 IMV 발생과 연관되었다.",
+        "최고 이득 하위군은 더 고령, 고형장기이식 수여자 비율 높음, 호중구감소 덜함, 저산소혈증·빈맥 심함, 비호흡기 SOFA 낮음의 특성을 보였고, 독립 관찰 코호트(818명)에서 이득 순위는 유지되었으나 절대 추정치의 보정은 떨어졌다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42970133",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42970133/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1007/s00134-026-08635-8",
+          "url": "https://doi.org/10.1007/s00134-026-08635-8"
+        },
+        {
+          "label": "웹 — Springer / Intensive Care Medicine — official article page (DOI 10.1007/s00134-026-08635-8)",
+          "url": "https://link.springer.com/article/10.1007/s00134-026-08635-8"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42970133)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42970133/"
+        },
+        {
+          "label": "웹 — Publisher-linked press summary (bioengineer.org)",
+          "url": "https://bioengineer.org/causal-forest-model-identifies-immunocompromised-patients-benefiting-from-high-flow-oxygen/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "Springer / Intensive Care Medicine — official article page (DOI 10.1007/s00134-026-08635-8)",
+          "url": "https://link.springer.com/article/10.1007/s00134-026-08635-8",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "PubMed record (PMID 42970133)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42970133/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Publisher-linked press summary (bioengineer.org)",
+          "url": "https://bioengineer.org/causal-forest-model-identifies-immunocompromised-patients-benefiting-from-high-flow-oxygen/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6759,7 +6834,8 @@
         "42674240",
         "43050661",
         "41731600",
-        "42995612"
+        "42995612",
+        "42970133"
       ]
     },
     "fulltextLen": {
@@ -6767,7 +6843,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 88004
+      "2026-12": 118028
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
