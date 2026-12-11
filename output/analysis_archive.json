@@ -6731,6 +6731,57 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-11",
+      "pmid": "42545097",
+      "title": "H3.1 Nucleosomes to Predict Renal Replacement Therapy and Mortality in Sepsis-A Secondary Analysis of the SISPCT Randomized Control Trial.",
+      "title_ko": "패혈증에서 신대체요법(RRT)과 사망을 예측하기 위한 H3.1 뉴클레오솜 — SISPCT 무작위대조시험의 이차 분석",
+      "journal": "Critical care medicine",
+      "doi": "10.1097/CCM.0000000000007270",
+      "badge": "본문(PMC)",
+      "clinicalQuestion_ko": "성인 패혈증 및 패혈성 쇼크 환자에서 입원 시 측정한 혈장 H3.1 뉴클레오솜 수치가 신대체요법(RRT) 필요성과 28일 사망 모두를 예측하는 바이오마커로 쓰일 수 있는가?",
+      "pico": {
+        "population": "[Germany] A secondary analysis of prospectively collected samples from the multicenter SISPCT trial; patients from 33 ICUs in Germany recruited between November 6, 2009, and June 6, 2013, with a 90-day follow-up period. A total of 971 patients with complete plasma H3.1 admission data (443 [45.6%] with sepsis, 520 [53.6%] with septic shock; median age 68 years, 65% male) and 927 patients with complete data on RRT requirements.",
+        "intervention": "Plasma H3.1 nucleosome levels measured at admission in frozen citrate plasma using the Nu.Q NETs immunoassay (CE-IVDD, Belgian Volition SRL), evaluated as a predictive biomarker (per one log10 increase; RRT forest-plot analyses used an admission cutoff of >2500 ng/mL).",
+        "comparison": "Patients who developed AKI requiring RRT vs. patients who did not develop AKI; septic shock vs. sepsis groups; lower vs. higher admission H3.1 nucleosome levels.",
+        "outcome": "28-day mortality (primary): in a multivariable Cox model, a one-unit increase in log10 H3.1 was associated with a 48% increase in 28-day mortality (adjusted HR, 1.48; 95% CI, 1.07–2.04; p = 0.02). In the model adjusting for log10 thrombocytes, leukocytes, maximum lactate, procalcitonin, and CRP, H3.1 was the strongest predictor (adjusted HR, 1.80; 95% CI, 1.35–2.41; p = 0.019), with high platelet counts protective (adjusted HR, 0.33; 95% CI, 0.22–0.48; p < 0.001)."
+      },
+      "pico_ko": {
+        "population": "[독일] 다기관 SISPCT 시험에서 전향적으로 수집된 검체의 이차 분석; 2009년 11월 6일부터 2013년 6월 6일까지 독일 33개 ICU에서 모집된 환자, 90일 추적 포함. 입원 시 혈장 H3.1 데이터가 완전한 환자 971명(패혈증 443명[45.6%], 패혈성 쇼크 520명[53.6%]; 중앙 연령 68세, 65% 남성)과 RRT 자료가 완전한 환자 927명.",
+        "intervention": "입원 시 동결 citrate 혈장에서 Nu.Q NETs 면역측정법(CE-IVDD, Belgian Volition SRL)으로 측정한 혈장 H3.1 뉴클레오솜 수치를 예측 바이오마커로 평가(log10 한 단위 증가 기준; RRT forest plot 분석은 입원 시 cutoff >2500 ng/mL 사용).",
+        "comparison": "AKI로 RRT가 필요했던 환자 vs. AKI가 없던 환자; 패혈성 쇼크군 vs. 패혈증군; 낮은 vs. 높은 입원 H3.1 수치.",
+        "outcome": "28일 사망(일차): 다변량 Cox 모형에서 log10 H3.1 한 단위 증가 시 28일 사망이 48% 증가(adjusted HR, 1.48; 95% CI, 1.07–2.04; p = 0.02). log10 혈소판·백혈구·최대 lactate·procalcitonin·CRP를 보정한 모형에서 H3.1이 가장 강력한 예측인자(adjusted HR, 1.80; 95% CI, 1.35–2.41; p = 0.019)였고, 높은 혈소판 수는 보호적(adjusted HR, 0.33; 95% CI, 0.22–0.48; p < 0.001)."
+      },
+      "keyFindings": [
+        "Admission H3.1 nucleosome levels were markedly higher in septic shock than in sepsis (median, 921.84 vs. 432.71 ng/mL; p < 0.001), with the highest levels in the AKI stage 3/RRT group.",
+        "Higher log10 H3.1 independently predicted 28-day mortality (adjusted HR, 1.80; 95% CI, 1.35–2.41; p = 0.019) and was the strongest predictor among tested biomarkers; the association was strongest early (day 7 HR, 2.28; 95% CI, 1.30–4.01) and attenuated by day 90 (HR, 1.54; 95% CI, 1.24–1.93).",
+        "Each log10 increase in admission H3.1 raised the risk of RRT within 28 days by 80% (adjusted HR, 1.8; 95% CI, 1.34–2.40; p < 0.001) after adjusting for maximum lactate, procalcitonin, and CRP."
+      ],
+      "keyFindings_ko": [
+        "입원 시 H3.1 뉴클레오솜 수치는 패혈성 쇼크에서 패혈증보다 뚜렷이 높았고(중앙값 921.84 vs. 432.71 ng/mL; p < 0.001), AKI stage 3/RRT 군에서 가장 높았음.",
+        "높은 log10 H3.1은 28일 사망을 독립적으로 예측했고(adjusted HR, 1.80; 95% CI, 1.35–2.41; p = 0.019) 검사된 바이오마커 중 가장 강력했으며, 연관성은 초기에 가장 강하고(day 7 HR, 2.28; 95% CI, 1.30–4.01) day 90에는 약해짐(HR, 1.54; 95% CI, 1.24–1.93).",
+        "입원 H3.1의 log10 한 단위 증가마다 최대 lactate·procalcitonin·CRP 보정 후 28일 내 RRT 위험이 80% 증가함(adjusted HR, 1.8; 95% CI, 1.34–2.40; p < 0.001)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42545097",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42545097/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1097/CCM.0000000000007270",
+          "url": "https://doi.org/10.1097/CCM.0000000000007270"
+        },
+        {
+          "label": "ClinicalTrials.gov — NCT00832039 (구조화 레지스트리)",
+          "url": "https://clinicaltrials.gov/study/NCT00832039"
+        }
+      ],
+      "fullText": "### MATERIALS AND METHODS\n\n### Aims\nThis analysis has four aims:\n\n### Study Design and Study Population\nWe conducted a secondary analysis of circulating H3.1 nucleosomes in plasma samples collected from patients with sepsis and septic shock who participated in the multicenter, randomized, bifactorial, prospective SISPCT trial ( identifier, ) (). The study design and population have been described previously in detail, and full eligibility criteria are provided in the ; and  () (). The trial was conducted from November 6, 2009, to June 6, 2013, and included a 90-day follow-up period. This secondary analysis from the SISPCT trial was accepted by the ethical committee of Friedrich-Schiller University Jena, Germany, on April 4, 2023 (registration number: 2023–2937–Material).\n\n### Blood Sample and Data Collection\nBlood samples were collected on days 0–10 and on day 14 after randomization if the patient was still in the ICU. Citrate plasma samples were bio-banked in the Integrated Biobank Jena and stored at −80°C. All relevant data on demographics, comorbidities such as the Charlson Comorbidity Index, laboratory findings, diagnostic tests, and organ support in critically ill ICU patients (mechanical ventilation, administration of vasopressors, and RRT) and time of admission or transfer were extracted, reviewed, and recorded from the hospital database. Overall survival outcome was assessed for up to 90 days. In case of an earlier hospital discharge, patients received a follow-up call from study personnel as agreed on enrollment.\n\n### Nucleosome Measurements\nAccording to the manufacturer’s instructions, H3.1 nucleosome concentrations were measured in frozen citrate plasma samples using Nu.Q NETs immunoassay (CE-IVDD, Belgian Volition SRL, Isnes, Belgium). The instructions are predetermined before the study and are summarized in  ().\n\n### Definition of Sepsis, Outcomes, and Acute Kidney Injury\nBecause the study was performed between 2009 and 2013, the primary sepsis definition was based on the Sepsis-2 criteria with severe sepsis, defined as a proven or suspected infection in combination with at least 2 Systemic Inflammatory Response Syndrome criteria and septic shock, defined as persistent hypotension (mean arterial pressure below 60 mm Hg, a systolic blood pressure below 90 mm Hg, or a decrease in systolic blood pressure of at least 40 mm Hg) despite adequate fluid resuscitation.\nFor this secondary analysis, sepsis was defined as an acute infection-related change in the Sequential Organ Failure Assessment (SOFA) score greater than or equal to 2 points and septic shock as persistent hypotension requiring vasopressors to maintain a mean arterial pressure greater than or equal to 65 mm Hg plus hyperlactatemia greater than 2 mmol despite adequate fluid administration in accordance with the Sepsis-3 criteria ().\nWe reported 28-day mortality and the need for RRT within 28 days as a time-dependent outcome. AKI stages were defined according to the KDIGO guidelines () based on an increase in serum creatinine and a decrease in urine output. A priori, patients with end-stage renal disease who were already established on RRT before admission were excluded from the analysis regarding AKI. We did not discriminate between continuous and intermittent modes of RRT, and participating hospitals delivered RRT using either continuous venovenous hemodialysis or intermittent RRT. We considered RRT an objective endpoint for severe AKI. RRT was initiated based on absolute indications: severe electrolyte disturbances, persistent metabolic acidosis, fluid (diuretics resistant) overload, or severe uremia and subsequent complications based on individual clinician and unit practice.\n\n### Statistical Analysis\nDistributions of each variable were reviewed as per the SISPCT trial statistical analysis plan (). Admission H3.1 nucleosome levels were compared in sepsis and septic shock groups, in AKI (mild, moderate, and severe), no AKI groups, and across baseline characteristics. Continuous numerical variables were summarized using median values, and categorical variables as counts and percentages of total. The Mann-Whitney  test was used to determine whether there was a difference between the distribution of values for patients who had septic shock vs. sepsis.\nScatter plots and correlation analyses were undertaken to explore the relationship between admission H3.1 nucleosome levels and other continuous numeric variables. A multivariable Cox proportional hazards regression model was employed against multiple time-to-mortality and time-to-first RRT outcomes within 28 days, and hazard ratio (HR) and 95% CIs were reported adjusting for biologically determined confounders such as maximum lactate levels, C-reactive protein (CRP), and procalcitonin levels. For time-to-event analyses, patients were right censored at hospital discharge or last known follow-up if they were lost to follow-up before the analyzed time point. Subsequently, receiver operating characteristic (ROC) curve analysis was undertaken with area under the curve (AUROC), and its 95% CIs were calculated. Optimal cutoff points were determined by leveraging maximally selected rank statistics using  function from the  R package and  R (R Core Team, R Foundation for Statistical Computing, Vienna, Austria) [; ].\nPlease see  () for detailed methodology. All statistical analyses were performed using R 4.1.0 (R Core Team). The Consolidated Standards of Reporting Trials (CONSORT) best practice for trials guidelines for reporting was followed ().\n\n### RESULTS\n\n### Study Population\nPlasma samples were available for analysis from 971 patients from the SISPCT trial. The baseline characteristics and clinical features are summarized in . In our cohort of 971 critically ill patients, 443 patients (45.6%) presented with sepsis, 520 patients (53.6%) with septic shock, and eight patients’ sepsis and septic shock status were unable to be classified due to missing data on lactate levels. The median age of patients was 68 years, and the majority (65%) were male. The sex distribution, median body mass index, Charlson-Deyo comorbidity index, and SOFA scores were comparable between the groups (Table ).\nAdmission H3.1 nucleosome levels were higher in patients with septic shock compared with patients with sepsis (median values, 921.84 vs. 432.71 ng/mL;  < 0.001) (Table ).  summarizes the comparison of admission H3.1 nucleosome levels between the sepsis and septic shock populations according to a patient’s comorbidities.  summarizes H3.1 nucleosome levels across complications of sepsis, interventions, and mortality. The highest levels of nucleosomes were detected in the septic shock population across various diagnoses, sources of infection, and hospital admission statuses. Pneumonia, at 29.4%, was the most common respiratory diagnosis, with significantly higher H3.1 nucleosome levels among those affected in the septic shock group vs. sepsis group (1056 vs. 407.7 ng/mL;  < 0.001). With regard to AKI, the highest admission H3.1 levels were determined in AKI 3 RRT groups compared with patients without AKI.\n[Table: TABLE 1. — Baseline Demographics and Clinical Characteristics]\n[Table: TABLE 2. — Admission H3.1 Levels Across Comorbidities]\n[Table: TABLE 3. — Admission H3.1 Levels Across Organ Support and Mortality]\n\n### Correlation of H3.1 Levels With White Cell Count (WCC) and Organ Severity Scores\nAdmission H3.1 nucleosome levels showed a weak, statistically significant positive correlation with white cell counts (WCCs; Pearson correlation coefficient  = 0.13 [0.06–0.19];  < 0.05), indicating likely independence between NET levels and WCCs. Further correlation analysis demonstrated a weak positive association between admission H3.1 nucleosomes and organ severity scores such as Acute Physiology and Chronic Health Evaluation II, SOFA, and Simplified Acute Physiology Score II, and similarly with procalcitonin, CRP, and admission lactate ( and Table S1, ).\n\n### 28-Day Mortality\nOverall, 73 patients (16.5%) out of 443 died in the sepsis group and 107 patients (20.6%) out of 520 died in the septic shock group within 28 days. For 90-day mortality, 115 deaths (26%) out of 443 were observed in the sepsis group and 175 patients (33.7%) out of 520 in the septic shock group.\nIn a multivariable Cox model, log-10 transformed admission H3.1 levels were significantly associated with 28-day mortality outcome (HR, 1.86; 95% CI, 1.41–2.47;  = 0.019; ). The 28-day mortality analysis adjusting for log10 thrombocytes, leukocytes, maximum lactate levels, procalcitonin, and CRP levels revealed H3.1 levels as the strongest predictor (adjusted HR, 1.80; 95% CI, 1.35–2.41;  = 0.019) with high platelet counts protective (adjusted HR, 0.33; 95% CI; 0.22–0.48;  < 0.001; ).\nAnalysis of the ROC curves for five biomarkers: admission H3.1 levels, WCC, maximum lactate, CRP, and procalcitonin, revealed varying predictive capabilities for survival outcomes across different time points (–, ). The biomarkers demonstrate modest discriminatory power, with areas under the curve (AUC) ranging from 45% to 62%. Maximum lactate showed comparable performance, with its highest AUC of 61.02% (95% CI, 51.18–70.86%) observed at day 7, followed by sustained performance through subsequent time points.\n[Figure: Figure 1. — Association between log-transformed H3.1 nucleosome levels at admission and mortality risk over time in sepsis patients. Forest plot demonstrating the hazard ratios (HRs) with 95% CIs for mortality at days 7, 14, 28, and 90 in relation to admission H3.1 nucleosome levels (log10-transformed) in sepsis and septic shock patients. The analysis shows the strongest association between H3.1 levels and early mortality (day 7: HR, 2.28; 95% CI, 1.30–4.01; day 14: HR, 2.30; 95% CI, 1.59–3.32), with a gradual attenuation over time (day 28: HR, 1.86; 95% CI, 1.41–2.47; day 90: HR, 1.54; 95% CI, 1.24–1.93). All associations remained statistically significant ( < 0.05) thr",
+      "fullTextSource": "PMC",
+      "dossier": null,
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6835,7 +6886,8 @@
         "43050661",
         "41731600",
         "42995612",
-        "42970133"
+        "42970133",
+        "42545097"
       ]
     },
     "fulltextLen": {
@@ -6843,7 +6895,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 118028
+      "2026-12": 136787
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
