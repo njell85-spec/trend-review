@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42545097",
-      "title": "H3.1 Nucleosomes to Predict Renal Replacement Therapy and Mortality in Sepsis-A Secondary Analysis of the SISPCT Randomized Control Trial.",
-      "journal": "Critical care medicine",
-      "score": 7.5,
-      "topic": "sepsis_shock",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.52,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-30"
-    },
-    {
       "pmid": "41528453",
       "title": "Spontaneous breathing trials as predictors of extubation outcomes in neurocritical care: insights from the ENIO study.",
       "journal": "Intensive care medicine",
@@ -1113,6 +1098,22 @@
       },
       "addedAt": "2026-11-30",
       "publishedAt": "2026-12-10"
+    },
+    {
+      "pmid": "42545097",
+      "title": "H3.1 Nucleosomes to Predict Renal Replacement Therapy and Mortality in Sepsis-A Secondary Analysis of the SISPCT Randomized Control Trial.",
+      "journal": "Critical care medicine",
+      "score": 7.5,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.52,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30",
+      "publishedAt": "2026-12-11"
     }
   ],
   "rejected": [
@@ -1128,9 +1129,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "outcome": "published",
-    "publishedId": "42970133"
+    "publishedId": "42545097"
   },
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }

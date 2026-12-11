@@ -2026,23 +2026,6 @@
       "status": "queued"
     },
     {
-      "pmid": "37585629",
-      "title": "Community-Acquired Pneumonia.",
-      "journal": "N Engl J Med",
-      "score": 4.4,
-      "topic": "infection",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "지역사회획득폐렴 — 응급·감염 핵심 종설",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "37703556",
       "title": "Asthma in Adults.",
       "journal": "N Engl J Med",
@@ -17449,6 +17432,101 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "37585629",
+      "title": "Community-Acquired Pneumonia.",
+      "journal": "N Engl J Med",
+      "score": 4.4,
+      "topic": "infection",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "지역사회획득폐렴 — 응급·감염 핵심 종설",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-11",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "37585629",
+          "title": "Community-Acquired Pneumonia.",
+          "journal": "The New England journal of medicine",
+          "pubDate": "2023-8-16",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/37585629/",
+          "doi": "10.1056/NEJMcp2303286"
+        },
+        "title_ko": "지역사회획득폐렴(Community-Acquired Pneumonia)",
+        "scope_ko": "성인 지역사회획득폐렴(CAP)의 진단, 중증도 평가와 치료 장소 결정, 미생물학적 검사, 경험적 항생제 선택, 치료 기간, 보조적 스테로이드, 예방까지를 다루는 NEJM Clinical Practice 종설이다. 응급실·중환자 진료에서 CAP 환자를 처음 만났을 때의 접근을 정리한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "이 논문의 핵심 임상 포인트 (Key Clinical Points)",
+            "body_ko": "NEJM 전문 본문(유료)에는 접근하지 못했고, 아래는 이 논문이 제시한 '핵심 임상 포인트'로 확인된 내용입니다.\n\n지역사회획득폐렴의 진단은 합당한 증상·징후와 함께 영상 검사에서 새로운 폐 침윤(new infiltrate)이 확인될 때 내린다.\n\n경증 CAP로 외래에서 치료하는 대부분의 환자는 세균에 대한 진단 검사 없이 경험적으로 치료할 수 있다. 다만 SARS-CoV-2와 인플루엔자에 대한 검사는 고려해야 한다.\n\n입원 환자에서는 적절한 병원체 표적 치료(pathogen-directed therapy)를 결정하기 위해 포괄적인 미생물학적 검사가 권장된다.\n\n항균제 선택은 중증도, 동반 질환, 그리고 항균제 내성균의 가능성에 따라 달라진다.\n\n(참고: CAP에서 원인 병원체는 절반 이하의 증례에서만 동정된다는 것이 널리 알려진 사실이나, 본 절은 논문 전문을 확보하지 못해 위 확정 포인트에 한정합니다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 치료 기간",
+            "body_ko": "2019 ATS/IDSA 지침은 모든 요법에서 최소 5일 치료를 권고하며, 그 후 활력징후·경구섭취 능력·의식 상태로 회복을 확인하도록 했다.\n\n보다 최근의 2025 ATS 임상진료지침은 치료 기간을 더 짧게 제시한다. 임상적 안정에 도달한 외래 환자에서는 '5일 이상'보다 '5일 미만(최소 3일)'을 제안한다(조건부 권고, 낮은 근거수준; 위원 16명 중 15명(94%) 찬성). 임상적 안정에 도달한 비중증 입원 환자에서도 동일하게 5일 미만(최소 3일)을 제안한다(조건부 권고, 낮은 근거수준; 16명 중 11명(69%)). 반면 임상적 안정에 도달한 중증 입원 환자에서는 '5일 미만'보다 '5일 이상'을 제안한다(강한 권고, 낮은 근거수준; 16명 중 15명(94%)).\n— 보강 출처: 2025 ATS CAP 임상진료지침 (AJRCCM) (https://academic.oup.com/ajrccm/article/212/1/24/8435770)",
+            "origin": "augmented",
+            "sourceLabel": "2025 ATS CAP 임상진료지침 (AJRCCM)",
+            "sourceUrl": "https://academic.oup.com/ajrccm/article/212/1/24/8435770"
+          },
+          {
+            "heading_ko": "[웹 보강] 보조적 코르티코스테로이드",
+            "body_ko": "2025 ATS 지침의 전신 스테로이드 권고는 다음과 같다.\n\n비중증 입원 환자: 전신 코르티코스테로이드를 투여하지 '말 것'을 권고한다(강한 권고, 낮은 근거수준; 위원 16명 전원(100%) 찬성).\n\n중증 입원 환자: 전신 코르티코스테로이드 투여를 제안한다(조건부 권고, 낮은 근거수준; 16명 중 15명(94%)). 단, 이 권고는 인플루엔자 폐렴에 의한 중증 CAP 환자는 제외한다.\n\n(참고로 2019 ATS/IDSA 지침은 CAP나 중증 인플루엔자 폐렴에서 스테로이드를 일상적으로 처방하지 말라고 했으며, 이후 근거 축적으로 중증 CAP에 대한 입장이 2025년 지침에서 바뀐 것이다.)\n— 보강 출처: 2025 ATS CAP 임상진료지침 (AJRCCM) (https://academic.oup.com/ajrccm/article/212/1/24/8435770)",
+            "origin": "augmented",
+            "sourceLabel": "2025 ATS CAP 임상진료지침 (AJRCCM)",
+            "sourceUrl": "https://academic.oup.com/ajrccm/article/212/1/24/8435770"
+          },
+          {
+            "heading_ko": "[웹 보강] 진단에서의 폐 초음파와 인플루엔자 항바이러스제",
+            "body_ko": "2025 ATS 지침은 적절한 임상 숙련도가 갖춰진 환경에서 폐 초음파(lung ultrasound)를 흉부 X선의 허용 가능한 진단 대안으로 사용할 수 있다고 제안한다(조건부 권고, 낮은 근거수준; 위원 15명 중 13명(87%) 찬성).\n\n인플루엔자 항바이러스제: 2019 ATS/IDSA 지침은 인플루엔자 양성인 CAP 성인에게는 발병 기간이나 진료 장소와 무관하게 항바이러스제를 투여하도록 하며, 증상 발생 48시간 이내에 시작할 때 이득이 가장 크다고 했다.\n— 보강 출처: 2025 ATS CAP 임상진료지침 (AJRCCM) / AAFP 요약 — 2019 ATS/IDSA 지침 (https://academic.oup.com/ajrccm/article/212/1/24/8435770)",
+            "origin": "augmented",
+            "sourceLabel": "2025 ATS CAP 임상진료지침 (AJRCCM) / AAFP 요약 — 2019 ATS/IDSA 지침",
+            "sourceUrl": "https://academic.oup.com/ajrccm/article/212/1/24/8435770"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "8dbba3b3f4f6c4c1cd315d0a1d8291dd8e3913a40254e5492b1489b893b05a82",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-11T11:11:23.346Z",
+          "resultFingerprint": "fb647c9e02718fd70fe585589a97e06a1aa43d0ab0f4de77b306bb71e1ab20cf",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "침상에서는 경증 외래 CAP는 세균 검사 없이 경험적으로(건강한 성인이면 amoxicillin 또는 doxycycline, 내성률 낮으면 macrolide) 치료하되 유행기에는 인플루엔자·SARS-CoV-2 검사를 고려하고, 입원 환자는 포괄적 미생물 검사로 병원체 표적 치료를 겨냥한다. 중증도는 PSI/IDSA-ATS 중증 기준으로 판단해 치료 장소와 MRSA·Pseudomonas 커버 여부를 결정한다. 치료 기간은 임상적 안정 도달 시 비중증에서 짧게(최소 3일) 단축할 수 있고, 스테로이드는 비중증에는 쓰지 않되 인플루엔자가 아닌 중증 CAP에서는 고려한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 37585629",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37585629/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1056/NEJMcp2303286",
+            "url": "https://doi.org/10.1056/NEJMcp2303286"
+          },
+          {
+            "label": "웹 — NEJM Continuing Education — 논문 서지 확인 (File & Ramirez, N Engl J Med 2023;389:632-641)",
+            "url": "https://ce.massmed.nejm.org/nejm-weekly-cme/content/community-acquired-pneumonia"
+          },
+          {
+            "label": "웹 — 2025 ATS 지역사회획득폐렴 임상진료지침 (AJRCCM, 기간·스테로이드·폐초음파)",
+            "url": "https://academic.oup.com/ajrccm/article/212/1/24/8435770"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -17506,9 +17584,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "outcome": "published",
-    "publishedId": "40902163"
+    "publishedId": "37585629"
   },
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }
