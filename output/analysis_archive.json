@@ -6782,6 +6782,57 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-12",
+      "pmid": "41528453",
+      "title": "Spontaneous breathing trials as predictors of extubation outcomes in neurocritical care: insights from the ENIO study.",
+      "title_ko": "신경계 중환자 치료에서 발관(extubation) 결과의 예측인자로서의 자발호흡시도(SBT): ENIO 연구로부터의 통찰",
+      "journal": "Intensive care medicine",
+      "doi": "10.1007/s00134-025-08258-5",
+      "badge": "초록 + 레지스트리",
+      "clinicalQuestion_ko": "기계환기 중인 급성 뇌손상(acute brain injury, ABI) 환자에서 자발호흡시도(SBT) 방식(T-piece, PSV, CPAP) 또는 그 지속시간이 발관 실패(extubation failure)와 연관되는가?",
+      "pico": {
+        "population": "[International] Post-hoc analysis of the ENIO study (NCT03400904) mechanically ventilated acute brain injury (ABI) patients with available SBT data undergoing an extubation attempt; of 1,512 patients enrolled in ENIO, 839 met the inclusion criteria, of whom 270 (32.2%) were female and 396 (47.2%) had traumatic brain injury as the cause of admission (registry eligibility: age ≥18 years, GCS ≤12 before intubation, abnormal brain CT, invasive mechanical ventilation ≥24 hours).",
+        "intervention": "SBT performed with pressure support ventilation (PSV) in 430 (51.3%) or continuous positive airway pressure (CPAP) in 80 (9.5%); SBT median duration 60 min in PSV and 120 min in CPAP.",
+        "comparison": "SBT performed with T-piece in 329 (39.2%); SBT median duration 60 min in T-piece.",
+        "outcome": "Primary outcome was extubation failure within 5 days, which occurred in 177 (21.1%) cases; in multivariable logistic regression there was no significant association between SBT modality or duration and extubation outcome, and after inverse probability of treatment weighting (IPTW) vigorous cough remained the only significant predictor of extubation success."
+      },
+      "pico_ko": {
+        "population": "[다국가] ENIO 연구(NCT03400904)의 post-hoc 분석으로, SBT 데이터가 있고 발관 시도를 받은 기계환기 중 급성 뇌손상(ABI) 환자. ENIO에 등록된 1,512명 중 839명이 포함기준을 충족했고, 이 중 270명(32.2%)이 여성, 396명(47.2%)이 외상성 뇌손상(TBI)을 입원 원인으로 가짐(레지스트리 적격기준: 연령 ≥18세, 삽관 전 GCS ≤12, 뇌 CT 이상, 침습적 기계환기 ≥24시간).",
+        "intervention": "pressure support ventilation(PSV) 430명(51.3%) 또는 continuous positive airway pressure(CPAP) 80명(9.5%)으로 시행한 SBT; SBT 중앙값 지속시간은 PSV 60분, CPAP 120분.",
+        "comparison": "T-piece로 시행한 SBT 329명(39.2%); SBT 중앙값 지속시간 60분.",
+        "outcome": "1차 결과는 5일 이내 발관 실패(extubation failure)로 177명(21.1%)에서 발생. multivariable logistic regression에서 SBT 방식이나 지속시간은 발관 결과와 유의한 연관이 없었고, inverse probability of treatment weighting(IPTW) 후에는 vigorous cough(강한 기침)만이 발관 성공의 유일한 유의한 예측인자로 남았다."
+      },
+      "keyFindings": [
+        "Among 839 ABI patients, SBTs were performed with PSV in 430 (51.3%), T-piece in 329 (39.2%), and CPAP in 80 (9.5%); median SBT duration was 60 min for PSV and T-piece and 120 min for CPAP.",
+        "Extubation failure within 5 days occurred in 177 (21.1%) cases, and neither SBT modality nor duration was significantly associated with extubation outcome on multivariable analysis, with similar results in ABI subgroup analyses.",
+        "After inverse probability of treatment weighting, vigorous cough remained the only significant predictor of extubation success."
+      ],
+      "keyFindings_ko": [
+        "839명의 ABI 환자에서 SBT는 PSV 430명(51.3%), T-piece 329명(39.2%), CPAP 80명(9.5%)으로 시행되었고, SBT 중앙값 지속시간은 PSV·T-piece 60분, CPAP 120분이었다.",
+        "5일 이내 발관 실패가 177명(21.1%)에서 발생했으며, multivariable 분석에서 SBT 방식도 지속시간도 발관 결과와 유의한 연관이 없었고 ABI 아형 분석에서도 결과가 유사했다.",
+        "inverse probability of treatment weighting 후 vigorous cough(강한 기침)만이 발관 성공의 유일한 유의 예측인자로 남았다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 41528453",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41528453/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1007/s00134-025-08258-5",
+          "url": "https://doi.org/10.1007/s00134-025-08258-5"
+        },
+        {
+          "label": "ClinicalTrials.gov — NCT03400904 (구조화 레지스트리)",
+          "url": "https://clinicaltrials.gov/study/NCT03400904"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract+registry",
+      "dossier": null,
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6887,7 +6938,8 @@
         "41731600",
         "42995612",
         "42970133",
-        "42545097"
+        "42545097",
+        "41528453"
       ]
     },
     "fulltextLen": {
