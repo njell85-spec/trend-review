@@ -41325,7 +41325,7 @@
         "format-evidence",
         "normative-evidence"
       ],
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -41598,7 +41598,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -41752,7 +41752,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -41821,81 +41821,6 @@
         "keep": true,
         "reason": "중증 천식 관리 지침 — 응급/중환자 호흡 실무에 직접 닿음",
         "at": "2026-08-20T21:55:12.731Z"
-      },
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
-    },
-    {
-      "id": "pmid:41419448",
-      "pmid": "41419448",
-      "title": "Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI.",
-      "pubDate": "2026 Aug 24",
-      "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
-      "publicationTypes": [
-        "Journal Article",
-        "Practice Guideline",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "discoveredBy": [
-        "pubmed-pt",
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-08-25T21:54:56.360Z",
-      "abstract": "BACKGROUND: These recommendations provide guidance on the optimal duration of antibiotics in patients with complicated urinary tract infection (cUTI), especially in presence of associated Gram-negative bacteremia.\nMETHODS: The panel's recommendations are based upon evidence derived from systematic literature reviews which focused on comparative benefits and harms of shorter (5-7 days) vs prolonged (10-14 days) duration of antibiotics, including publications since 2000. These recommendations adhere to a standardized methodology for rating the certainty of evidence and strength of recommendation according to the GRADE (Grading of Recommendations Assessment, Development, and Evaluation) approach.\nRESULTS: The guidelines panel suggests that patients with cUTI who are improving on effective therapy can be treated with shorter duration of antimicrobials (either 5-7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone) rather than longer courses of antibiotics, regardless of the presence of associated Gram-negative bacteremia. An effective antimicrobial agent achieves therapeutic levels in the urine and relevant tissue and is active against the causative pathogen. However, men with febrile UTI in whom acute bacterial prostatitis is suspected may benefit from a longer treatment duration (10-14 days), and a short courses of oral beta lactams may require higher doses for efficacy.\nCONCLUSIONS: Shorter durations of antibiotics for cUTI provide similar efficacy as longer courses, except in men with febrile UTI in whom acute bacterial prostatitis is suspected. This recommendation places a high value on antibiotic stewardship considerations as well as reducing the burden of antimicrobial administration from a healthcare perspective and reducing the burden of taking antibiotics from a patient perspective.",
-      "meshTerms": [
-        "Humans",
-        "Urinary Tract Infections",
-        "Anti-Bacterial Agents",
-        "Bacteremia",
-        "Male",
-        "Fluoroquinolones"
-      ],
-      "keywords": [],
-      "doi": "10.1093/cid/ciaf462",
-      "pmcid": "",
-      "region": "us",
-      "by": "org-name",
-      "signals": {
-        "guidelinePublicationType": true,
-        "pubmedPt": true,
-        "expandedTitle": false,
-        "approvedOrganization": true,
-        "approvedOrgPath": false,
-        "normativeContent": true,
-        "explicitRecommendation": true,
-        "officialDocument": true,
-        "organizationId": "idsa"
-      },
-      "priority": 12,
-      "breakdown": {
-        "authority": 4,
-        "topic": 4,
-        "recency": 2,
-        "scope": 0,
-        "confidence": 2
-      },
-      "organizationId": "idsa",
-      "tier": 1,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "guideline",
-      "documentType": "guideline",
-      "reasons": [
-        "format-evidence",
-        "publisher-evidence",
-        "normative-evidence",
-        "official-evidence"
-      ],
-      "attempts": 0,
-      "lastSeenAt": "2026-09-22T23:46:53.578Z",
-      "lineageKey": "idsa|clinical-practice-by-management-treatment-complicated-urinary-tract-infections-duration-antibiotics-complicated-uti",
-      "supersedes": [],
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "복잡성 요로감염 항생제 기간·균혈증, 응급 실무",
-        "at": "2026-08-25T21:55:10.264Z"
       },
       "lineageReview": false,
       "lineageReason": "no-matching-lineage"
@@ -43786,7 +43711,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -44148,7 +44073,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -44934,7 +44859,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -46809,7 +46734,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -46889,7 +46814,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -46952,7 +46877,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -47011,7 +46936,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|diastolic-function-classification-acute-myocardial-infarction-comparison-ase-eacvi-ase",
       "supersedes": [],
       "lineageReview": false,
@@ -47074,7 +46999,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|ers-clinical-practice-patients-with-idiopathic-pulmonary-fibrosis-lung-cancer",
       "supersedes": [],
       "lineageReview": false,
@@ -47154,7 +47079,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -47220,7 +47145,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47295,7 +47220,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "esc|contemporary-management-heart-failure-across-ejection-fraction-spectrum-including-improved-ejection-fraction-narrative-review-aligned-with",
       "supersedes": [],
       "lineageReview": false,
@@ -47461,7 +47386,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -47541,7 +47466,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -47685,7 +47610,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47766,7 +47691,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47842,7 +47767,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47920,7 +47845,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47991,7 +47916,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -48080,7 +48005,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -48158,7 +48083,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -48221,7 +48146,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -48294,7 +48219,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -48362,7 +48287,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -48423,7 +48348,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -48486,7 +48411,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -48556,7 +48481,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -48633,7 +48558,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48709,7 +48634,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-11T11:02:44.986Z",
+      "lastSeenAt": "2026-12-12T11:20:37.813Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -67865,6 +67790,157 @@
         ]
       },
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "pmid:41419448",
+      "pmid": "41419448",
+      "title": "Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI.",
+      "pubDate": "2026 Aug 24",
+      "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+      "publicationTypes": [
+        "Journal Article",
+        "Practice Guideline",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "discoveredBy": [
+        "pubmed-pt",
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-08-25T21:54:56.360Z",
+      "abstract": "BACKGROUND: These recommendations provide guidance on the optimal duration of antibiotics in patients with complicated urinary tract infection (cUTI), especially in presence of associated Gram-negative bacteremia.\nMETHODS: The panel's recommendations are based upon evidence derived from systematic literature reviews which focused on comparative benefits and harms of shorter (5-7 days) vs prolonged (10-14 days) duration of antibiotics, including publications since 2000. These recommendations adhere to a standardized methodology for rating the certainty of evidence and strength of recommendation according to the GRADE (Grading of Recommendations Assessment, Development, and Evaluation) approach.\nRESULTS: The guidelines panel suggests that patients with cUTI who are improving on effective therapy can be treated with shorter duration of antimicrobials (either 5-7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone) rather than longer courses of antibiotics, regardless of the presence of associated Gram-negative bacteremia. An effective antimicrobial agent achieves therapeutic levels in the urine and relevant tissue and is active against the causative pathogen. However, men with febrile UTI in whom acute bacterial prostatitis is suspected may benefit from a longer treatment duration (10-14 days), and a short courses of oral beta lactams may require higher doses for efficacy.\nCONCLUSIONS: Shorter durations of antibiotics for cUTI provide similar efficacy as longer courses, except in men with febrile UTI in whom acute bacterial prostatitis is suspected. This recommendation places a high value on antibiotic stewardship considerations as well as reducing the burden of antimicrobial administration from a healthcare perspective and reducing the burden of taking antibiotics from a patient perspective.",
+      "meshTerms": [
+        "Humans",
+        "Urinary Tract Infections",
+        "Anti-Bacterial Agents",
+        "Bacteremia",
+        "Male",
+        "Fluoroquinolones"
+      ],
+      "keywords": [],
+      "doi": "10.1093/cid/ciaf462",
+      "pmcid": "",
+      "region": "us",
+      "by": "org-name",
+      "signals": {
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
+        "expandedTitle": false,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": true,
+        "organizationId": "idsa"
+      },
+      "priority": 12,
+      "breakdown": {
+        "authority": 4,
+        "topic": 4,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "idsa",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence",
+        "normative-evidence",
+        "official-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-09-22T23:46:53.578Z",
+      "lineageKey": "idsa|clinical-practice-by-management-treatment-complicated-urinary-tract-infections-duration-antibiotics-complicated-uti",
+      "supersedes": [],
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "복잡성 요로감염 항생제 기간·균혈증, 응급 실무",
+        "at": "2026-08-25T21:55:10.264Z"
+      },
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "41419448",
+          "title": "Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI.",
+          "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+          "pubDate": "2026 Aug 24",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41419448/",
+          "doi": "10.1093/cid/ciaf462"
+        },
+        "org": "IDSA",
+        "version": "2025",
+        "title_ko": "IDSA 2025 복잡성 요로감염(cUTI) 관리 및 치료 지침 — 복잡성 요로감염의 항생제 투여 기간",
+        "scope_ko": "방광을 넘어선 감염(신우신염, 발열성·균혈증 동반 요로감염, 카테터 관련 요로감염 등)으로 정의되는 복잡성 요로감염(cUTI) 성인 남녀 환자에서 효과적 치료에 반응 중인 경우의 '항생제 투여 기간'에 초점을 맞춘 IDSA 지침이다. 그람음성균 균혈증을 동반한 cUTI 환자의 투여 기간도 함께 다룬다.",
+        "summary": [
+          "In patients with cUTI who are clinically improving on effective therapy, use a SHORTER total course — either 5–7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone — rather than a prolonged 10–14 day course. Fluoroquinolone recommendation: conditional, moderate-certainty evidence; non-fluoroquinolone: conditional, very-low-certainty evidence. An 'effective' agent is one that reaches therapeutic levels in urine and relevant tissue and is active against the causative pathogen.",
+          "In cUTI with associated Gram-negative bacteremia (urinary source) who are improving, treat for 7 days rather than 14 days (conditional recommendation, low-certainty evidence); supported in part by the BALANCE trial showing non-inferiority of 7 vs 14 days for 90-day mortality including the urinary-source subgroup.",
+          "The short-course recommendation applies REGARDLESS of the presence of associated Gram-negative bacteremia — bacteremia alone does not mandate a prolonged course.",
+          "Exception — men with febrile UTI in whom acute bacterial prostatitis is suspected may benefit from a LONGER duration (10–14 days); evidence for optimal duration in this subgroup is lacking.",
+          "When a short course of an ORAL beta-lactam is used, higher doses may be required for efficacy (oral beta-lactams achieve comparatively lower tissue/urine levels); TMP-SMX is preferred among non-fluoroquinolone oral options, with oral beta-lactams reserved for when fluoroquinolones and TMP-SMX cannot be used.",
+          "Count duration from the FIRST DAY OF EFFECTIVE antibiotic therapy — i.e., from the first active, in-vitro-susceptible agent — not from the first empiric dose that may not have adequately covered the organism.",
+          "The recommendations place high value on antibiotic stewardship and on reducing the burden of antibiotic administration from both healthcare-system and patient perspectives."
+        ],
+        "summary_ko": [
+          "효과적 치료에 임상적으로 호전 중인 cUTI 환자는 10–14일의 장기 투여 대신 '짧은' 총 치료기간 — fluoroquinolone 5–7일 또는 non-fluoroquinolone 7일 — 을 사용한다. Fluoroquinolone 권고는 조건부(conditional)·중등도 확실성(moderate), non-fluoroquinolone은 조건부·매우 낮은 확실성(very low). '효과적' 약제란 소변 및 관련 조직에서 치료 농도에 도달하고 원인균에 활성이 있는 약제를 뜻한다.",
+          "요로를 기원으로 하는 그람음성균 균혈증을 동반한 cUTI에서 호전 중이면 14일 대신 7일 치료를 권고한다(조건부·낮은 확실성). 90일 사망률에서 7일이 14일 대비 비열등함을 보인 BALANCE 시험(요로 기원 하위군 포함)이 근거의 일부다.",
+          "이 단기요법 권고는 그람음성균 균혈증 동반 여부와 '무관하게' 적용된다 — 균혈증이 있다는 사실만으로 장기요법을 요하지는 않는다.",
+          "예외 — 급성 세균성 전립선염이 의심되는 발열성 요로감염 남성은 더 긴 치료기간(10–14일)이 이로울 수 있다. 이 하위군의 최적 기간에 대한 근거는 부족하다.",
+          "경구 beta-lactam으로 단기 치료할 때는 효과를 위해 더 높은 용량이 필요할 수 있다(경구 beta-lactam은 조직·소변 농도가 상대적으로 낮다). 비-fluoroquinolone 경구 옵션 중 TMP-SMX가 선호되며, 경구 beta-lactam은 fluoroquinolone과 TMP-SMX를 쓸 수 없을 때로 유보한다.",
+          "치료기간은 '효과적' 항생제(감수성 있는 활성 약제)를 처음 투여한 날부터 세며, 원인균을 충분히 커버하지 못했을 수 있는 경험적 첫 투여일부터 세지 않는다.",
+          "이 권고들은 항생제 스튜어드십, 그리고 의료체계와 환자 양측의 항생제 투여 부담 감소에 높은 가치를 둔다."
+        ],
+        "keyChanges": [
+          {
+            "topic": "cUTI 표준 치료기간 (fluoroquinolone)",
+            "detail": "Previous default total course was 10–14 days. New: for cUTI (including pyelonephritis) improving on effective therapy, use 5–7 days of a fluoroquinolone (conditional recommendation, moderate-certainty evidence). Reason: systematic review of trials since 2000 showed shorter courses provide similar efficacy with stewardship and patient-burden benefits.",
+            "detail_ko": "이전 기본값은 총 10–14일이었다. 변경: 효과적 치료에 호전 중인 cUTI(신우신염 포함)는 fluoroquinolone 5–7일로 치료한다(조건부 권고, 중등도 확실성). 이유: 2000년 이후 임상시험의 체계적 고찰에서 단기요법이 유사한 효능을 보였고 스튜어드십·환자 부담 측면의 이점이 있다."
+          },
+          {
+            "topic": "cUTI 표준 치료기간 (non-fluoroquinolone)",
+            "detail": "Previous default 10–14 days. New: 7 days of a non-fluoroquinolone agent for improving cUTI (conditional recommendation, very-low-certainty evidence). TMP-SMX preferred; oral beta-lactams reserved for when FQ/TMP-SMX unusable and may need higher doses.",
+            "detail_ko": "이전 기본값 10–14일. 변경: 호전 중인 cUTI에 non-fluoroquinolone 7일(조건부 권고, 매우 낮은 확실성). TMP-SMX를 선호하고, 경구 beta-lactam은 FQ/TMP-SMX를 쓸 수 없을 때로 유보하며 더 높은 용량이 필요할 수 있다."
+          },
+          {
+            "topic": "그람음성균 균혈증 동반 cUTI",
+            "detail": "Previously Gram-negative bacteremia from a urinary source was commonly treated 14 days. New: 7 days rather than 14 days for patients improving on effective therapy (conditional recommendation, low-certainty evidence), citing BALANCE (7 vs 14 days non-inferior for 90-day mortality). Bacteremia alone no longer mandates a prolonged course.",
+            "detail_ko": "이전에는 요로 기원 그람음성균 균혈증을 흔히 14일 치료했다. 변경: 효과적 치료에 호전 중이면 14일 대신 7일(조건부 권고, 낮은 확실성). BALANCE 시험(90일 사망률에서 7일이 14일에 비열등)을 근거로 든다. 균혈증만으로 장기요법을 요하지 않는다."
+          },
+          {
+            "topic": "남성 급성 세균성 전립선염 의심 예외",
+            "detail": "The short-course rule does NOT apply to men with febrile UTI and suspected acute bacterial prostatitis, who may benefit from 10–14 days. This is the single retained long-duration scenario; optimal duration evidence here is lacking.",
+            "detail_ko": "단기요법 규칙은 급성 세균성 전립선염이 의심되는 발열성 요로감염 남성에는 적용되지 않으며, 이들은 10–14일이 이로울 수 있다. 장기요법이 유지되는 유일한 상황이며, 이 집단의 최적 기간 근거는 부족하다."
+          },
+          {
+            "topic": "치료기간 기산 시점",
+            "detail": "Clarified that duration is counted from the first day of EFFECTIVE (in-vitro active) therapy, not from the first empiric dose — so an inadequate empiric regimen does not shorten the effective course.",
+            "detail_ko": "치료기간은 경험적 첫 투여일이 아니라 '효과적'(시험관내 활성) 치료를 시작한 첫날부터 센다는 점을 명확히 했다 — 부적절했던 경험적 요법 때문에 유효 치료기간이 단축되지 않도록 한다."
+          }
+        ],
+        "changesUnavailable": false,
+        "augmentedSections": [],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "At the bedside, stop reflexively prescribing 10–14 days for cUTI: for a patient improving on an agent active against the isolate, plan 5–7 days (fluoroquinolone) or 7 days (non-fluoroquinolone), and 7 days even when there is Gram-negative bacteremia of urinary source. Begin the clock at the first EFFECTIVE (susceptible) dose, and use early IV-to-oral conversion once the patient is improving, tolerating oral intake, and has an active oral option. Keep 10–14 days only for men with suspected acute bacterial prostatitis, and individualize (possibly longer) for excluded higher-risk groups — indwelling catheters, severe/undrained sepsis, significant immunocompromise, abscess, obstruction, CKD, or recent urologic surgery; if using an oral beta-lactam, dose it high.",
+        "practiceImpact_ko": "병상에서 cUTI에 반사적으로 10–14일을 처방하는 관행을 중단한다: 분리균에 활성인 약제로 호전 중인 환자는 5–7일(fluoroquinolone) 또는 7일(non-fluoroquinolone)로 계획하고, 요로 기원 그람음성균 균혈증이 있어도 7일로 한다. 기간은 '효과적'(감수성) 첫 투여일부터 세며, 호전·경구 섭취 가능·활성 경구 옵션이 있으면 조기에 IV→경구 전환을 한다. 10–14일은 급성 세균성 전립선염 의심 남성에만 유지하고, 시험에서 제외된 고위험군(유치 카테터, 중증/배농 안 된 패혈증, 중증 면역저하, 농양, 폐색, CKD, 최근 비뇨기 수술)은 개별화(필요시 더 길게)한다. 경구 beta-lactam을 쓸 경우 고용량으로 투여한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 41419448",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41419448/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1093/cid/ciaf462",
+            "url": "https://doi.org/10.1093/cid/ciaf462"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-12"
     }
   ],
   "rejected": [
@@ -73166,7 +73242,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73228,7 +73304,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -73386,7 +73462,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73540,7 +73616,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73567,7 +73643,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "BACKGROUND: Non-invasive ventilation (NIV) is recommended for exacerbations of chronic obstructive pulmonary disease (ECOPD) complicated by respiratory acidosis, yet real-world adherence remains uncertain. We evaluated adherence to ERS/ATS recommendations, patterns of non-adherence, and their association with short-term outcomes.\nMETHODS: In this prospective multicenter cohort study, consecutive patients with ECOPD-related acute hypoxemic-hypercapnic respiratory failure were enrolled across nine Italian hospitals and classified as guideline-adherent, NIV underuse, or NIV overuse according to ERS/ATS pH-based recommendations. The primary objective was to assess adherence to recommendations; the association between adherence patterns and the composite outcome of in-hospital death or endotracheal intubation was a secondary objective.\nRESULTS: Among 456 patients, 315 (69%) were guideline-adherent, 60 (13%) had NIV underuse, and 81 (18%) had NIV overuse. Underuse occurred predominantly in patients with mild respiratory acidosis receiving alternative respiratory support, mainly high-flow nasal cannula (HFNC), whereas overuse occurred primarily in hypercapnic patients without respiratory acidosis. The composite clinical outcome occurred in 48 patients (11%) and did not differ across adherence groups. After adjustment, neither NIV underuse (odds ratio [OR] 0.85, 95% confidence interval [CI] 0.33-2.20) nor overuse (OR 0.54, 95% CI 0.20-1.46) was associated with the composite clinical outcome, whereas higher Simplified Acute Physiology Score (SAPS) II was independently associated with it (OR 1.05, 95% CI 1.02-1.08).\nCONCLUSIONS: Deviations from ERS/ATS recommendations followed distinct clinical patterns and were not independently associated with the composite clinical outcome. Overall illness severity was consistently associated with adverse outcomes, highlighting the complexity of implementing NIV recommendations in routine clinical practice.",
       "meshTerms": [],
       "keywords": [
@@ -73601,7 +73677,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -73633,7 +73709,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "Applying the Choosing Wisely® methodology, a task force mandated by the Ventilation and Oxygen-therapy group (GAVO2) of the French Pulmonary Society (SPLF) was commissioned to draw up a series of expert recommendations on practical aspects of long-term non-invasive ventilation (NIV). These guidelines are annually updated. Several themes were taken up, notably including NIV configuration, efficacy and tolerance. For each topic, the experts reviewed recent data in the literature. Based on these data and on their own clinical experience, the experts developed a comprehensive analysis of recent insights, and went on to write out practical tips, which have been grouped together in a series of three articles, of which the first is dedicated to the monitoring of non-invasive ventilation.",
       "meshTerms": [],
       "keywords": [
@@ -73667,7 +73743,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -73700,7 +73776,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-11T11:02:34.783Z",
+      "discoveredAt": "2026-12-12T11:20:29.605Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -73772,9 +73848,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261211_200031:guideline:2026-12-11",
+    "runId": "trend_review_20261212_201925:guideline:2026-12-12",
     "outcome": "published",
-    "publishedId": "pmid:42290315",
+    "publishedId": "pmid:41419448",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -73799,15 +73875,15 @@
             "error": null
           }
         ],
-        "mergedTotal": 146,
+        "mergedTotal": 151,
         "overlapCount": 2,
         "ptOnlyCount": 2,
         "expandedOnlyCount": 6,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan-Mar 01",
         "window": {
-          "minDate": "2026/11/11",
-          "maxDate": "2026/12/11"
+          "minDate": "2026/11/12",
+          "maxDate": "2026/12/12"
         },
         "retmax": 60,
         "topics": [
@@ -73815,7 +73891,7 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 62,
+            "totalFound": 66,
             "idsFetched": 60,
             "truncated": true,
             "error": null
@@ -73824,8 +73900,8 @@
             "id": "pubmed-topic:sepsis_shock",
             "label": "패혈증·쇼크·혈역학",
             "succeeded": true,
-            "totalFound": 7,
-            "idsFetched": 7,
+            "totalFound": 8,
+            "idsFetched": 8,
             "truncated": false,
             "error": null
           },
@@ -73842,8 +73918,8 @@
             "id": "pubmed-topic:infection",
             "label": "감염 (비패혈증 국소)",
             "succeeded": true,
-            "totalFound": 18,
-            "idsFetched": 18,
+            "totalFound": 21,
+            "idsFetched": 21,
             "truncated": false,
             "error": null
           },
@@ -73860,8 +73936,8 @@
             "id": "pubmed-topic:endo_metabolic",
             "label": "응급 내분비·대사",
             "succeeded": true,
-            "totalFound": 2,
-            "idsFetched": 2,
+            "totalFound": 3,
+            "idsFetched": 3,
             "truncated": false,
             "error": null
           },
@@ -73911,7 +73987,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 136,
+        "topicOnlyCount": 141,
         "ptPmids": [
           "43044046",
           "42786382",
@@ -73921,9 +73997,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 146,
-          "enriched": 146,
-          "withAbstract": 117,
+          "requested": 151,
+          "enriched": 151,
+          "withAbstract": 121,
           "error": null
         }
       },
@@ -74019,6 +74095,34 @@
           "stage": "region",
           "pmid": "42590856",
           "title": "International multidisciplinary consensus statement on sepsis code guidelines: A Delphi approach.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43173244",
+          "title": "Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43172533",
+          "title": "Use of Guideline-Directed Medical Therapy Among Patients With Heart Failure in Peru: A Nationwide Study, 2019-2025.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43171593",
+          "title": "Brazilian Guideline for Heart Failure - 2026.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43171592",
+          "title": "Brazilian Guideline for Valvular Heart Disease - 2026.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74241,29 +74345,8 @@
         },
         {
           "stage": "region",
-          "pmid": "42474895",
-          "title": "Autonomic effects of simulated periodic breathing in patients with chronic heart failure on contemporary guideline-directed therapy.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42409207",
-          "title": "Impact of Preoperative and Postoperative Modern Guideline-Directed Medical Therapy on Survival After Coronary Artery Bypass Grafting.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42386066",
-          "title": "Uncomplicated Type B Aortic Dissection: Are US-Based Societal Guidelines Delaying Science?",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42263742",
-          "title": "Postpartum Pharmacologic Thromboprophylaxis Guideline Adherence and Post-Delivery Complications: A Single-Center, Retrospective Cohort Study.",
+          "pmid": "43171626",
+          "title": "AMIB Guidelines on circulatory shock: evaluation, monitoring, and hemodynamic assessment.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74285,6 +74368,13 @@
           "stage": "region",
           "pmid": "42767105",
           "title": "The 2026 Surviving Sepsis Campaign Guidelines: The dissenting opinion.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43144859",
+          "title": "[Key updates to the Chinese national guideline on diagnosis and management of cough (2026 edition)].",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74339,13 +74429,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43061065",
-          "title": "Compliance with Clinical Practice Guidelines in Patients Hospitalized for Acute Exacerbation of COPD in Spain: ADEG-EPOC Multicenter Study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "43036120",
           "title": "Indoor Air Quality Management for Patients with COPD and IPF: Practical Recommendations Based on Current Standards and Evidence.",
           "region": null,
@@ -74381,6 +74464,13 @@
         },
         {
           "stage": "region",
+          "pmid": "43174394",
+          "title": "Admission Hyponatremia and Acute Cholangitis Severity According to the Tokyo Guidelines 2018 in Patients with Common Bile Duct Stones: A 5-Year Retrospective Study.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "43160526",
           "title": "Evolution in the management of acute cholecystitis and concomitant choledocholithiasis in Spain (2013-2023): impact of the Tokyo Guidelines 2018.",
           "region": null,
@@ -74390,6 +74480,20 @@
           "stage": "region",
           "pmid": "43159768",
           "title": "Vaginal Estrogen for Urinary Tract Infection Prevention: A Narrative Review of Evidence, Guidelines, and Regulatory Gaps.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43144860",
+          "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43144858",
+          "title": "[Key updates to the management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -74619,6 +74723,13 @@
         },
         {
           "stage": "region",
+          "pmid": "42263742",
+          "title": "Postpartum Pharmacologic Thromboprophylaxis Guideline Adherence and Post-Delivery Complications: A Single-Center, Retrospective Cohort Study.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "41857455",
           "title": "Policy recommendations for overdose response hotlines and applications as a harm reduction tool: A commentary.",
           "region": null,
@@ -74656,19 +74767,19 @@
         }
       ],
       "decisions": {
-        "queued": 191,
+        "queued": 190,
         "needsReview": 480,
         "rejected": 140,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:42290315",
+        "candidateId": "pmid:41419448",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-11T11:05:17.313Z",
+  "updatedAt": "2026-12-12T11:24:20.387Z",
   "configVersion": "guideline-v2"
 }

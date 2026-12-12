@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "41528453",
-      "title": "Spontaneous breathing trials as predictors of extubation outcomes in neurocritical care: insights from the ENIO study.",
-      "journal": "Intensive care medicine",
-      "score": 7.5,
-      "topic": "resp_airway",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.9792,
-        "cooldownPenalty": -0.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-30"
-    },
-    {
       "pmid": "42955320",
       "title": "Ventilator-associated pneumonia after traumatic brain injury: a timing-sensitive ecological framework of neuroimmune-pulmonary vulnerability.",
       "journal": "Intensive care medicine",
@@ -1114,6 +1099,22 @@
       },
       "addedAt": "2026-11-30",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "pmid": "41528453",
+      "title": "Spontaneous breathing trials as predictors of extubation outcomes in neurocritical care: insights from the ENIO study.",
+      "journal": "Intensive care medicine",
+      "score": 7.5,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.9792,
+        "cooldownPenalty": -0.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30",
+      "publishedAt": "2026-12-12"
     }
   ],
   "rejected": [
@@ -1129,9 +1130,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "outcome": "published",
-    "publishedId": "42545097"
+    "publishedId": "41528453"
   },
-  "updatedAt": "2026-12-11"
+  "updatedAt": "2026-12-12"
 }
