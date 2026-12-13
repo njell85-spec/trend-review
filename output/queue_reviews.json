@@ -2094,23 +2094,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "35263520",
-      "title": "Extracorporeal Kidney-Replacement Therapy for Acute Kidney Injury.",
-      "journal": "N Engl J Med",
-      "score": 4,
-      "topic": "cardiac_resus",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "AKI 신대체요법 NEJM, 중환자 핵심 종설",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "35294814",
       "title": "Cryptogenic Organizing Pneumonia.",
       "journal": "N Engl J Med",
@@ -17622,6 +17605,120 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "35263520",
+      "title": "Extracorporeal Kidney-Replacement Therapy for Acute Kidney Injury.",
+      "journal": "N Engl J Med",
+      "score": 4,
+      "topic": "cardiac_resus",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "AKI 신대체요법 NEJM, 중환자 핵심 종설",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-13",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "35263520",
+          "title": "Extracorporeal Kidney-Replacement Therapy for Acute Kidney Injury.",
+          "journal": "The New England journal of medicine",
+          "pubDate": "2022-3-10",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35263520/",
+          "doi": "10.1056/NEJMra2104090"
+        },
+        "title_ko": "급성 콩팥손상(AKI)에 대한 체외 신대체요법(extracorporeal kidney-replacement therapy)",
+        "scope_ko": "이 종설(NEJM 2022, Gaudry·Palevsky·Dreyfuss)은 중환자에서 급성 콩팥손상에 대한 체외 신대체요법(간헐적 혈액투석과 지속적 신대체요법 등)의 적응증, 개시 시점, 용량, 항응고, 수분조절, 예후를 다루는 것으로 확인됩니다. 다만 본문·초록 모두 유료장벽(NEJM·PubMed·Europe PMC·Semantic Scholar가 모두 403/쿠키 차단)으로 확보하지 못했고, 이 NEJM 리뷰는 PubMed에 초록이 등록돼 있지 않습니다. 따라서 아래 절들은 이 논문 본문을 옮긴 것이 아니라, 동일 주제의 권위 있는 공개 2차 출처(CJASN의 Critical Care Nephrology 시리즈 리뷰, 실제로 열어 읽은 페이지)에서 보강한 내용이며 모두 'augmented'로 표시했습니다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "[웹 보강] 모달리티 선택 — CKRT·PIKRT·간헐적 HD·복막투석",
+            "body_ko": "선택지는 지속적 신대체요법(CKRT), 연장형 간헐 신대체요법(PIKRT, 1회 6~18시간), 간헐적 혈액투석(IHD), 복막투석(PD)이다. CKRT와 간헐적 HD는 사망률과 신기능 회복을 포함해 대체로 동등한 결과를 보이며, 특정 CKRT 방식이 결과를 바꾼다는 설득력 있는 근거는 없다.\n\nCKRT의 장점으로는 일부 시험에서 저혈압이 적다는 점, 우수한 용적 조절, 더 높은 주당 총 청소율, 그리고 단백·인·칼륨 제한 없이 영양을 공급할 수 있다는 점이 제시된다. 단점으로는 순간 청소율이 느리고, 항응고 요구가 크며, 저인산혈증 위험이 높고, 카테터가 필요하며, ICU 간호 지원과 비용이 더 든다는 점이 있다.\n\nCKRT는 두개내압 상승 위험이 있는 환자, ECMO 치료 중인 환자, 중증 혈나트륨 이상(dysnatremia) 환자에서 선호된다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          },
+          {
+            "heading_ko": "[웹 보강] 신대체요법의 적응증",
+            "body_ko": "고전적 적응증은 고칼륨혈증, 중증 대사성 산증, 이뇨제 저항성 용적 과부하, 중증 요독증, 투석 가능한 독성물질에 의한 중독, 지속적 핍뇨 또는 무뇨이다.\n\nCKRT에 특이적인 적응증으로는 혈청 나트륨 <120 또는 >165 mEq/L의 완서(gradual) 교정, 두개내압 상승 또는 그 고위험, ECMO가 필요한 심폐부전, 간헐적 HD를 견디지 못하는 진행성 심부전 또는 간질환, 횡문근융해증 또는 종양용해증후군(tumor lysis)이 제시된다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          },
+          {
+            "heading_ko": "[웹 보강] 투석 용량(강도)과 처방",
+            "body_ko": "ATN 및 RENAL 시험은 고용량(35~40 mL/kg/h)과 저용량(20~25 mL/kg/h)을 비교했으나 사망률과 신기능 회복 모두에서 차이가 없었다. KDIGO는 전달(delivered) 용량으로 평균 20~25 mL/kg/h를 권고하되, 다운타임(최대 20%에 이를 수 있음)을 감안해 25~30 mL/kg/h로 처방할 것을 권한다.\n\n20 mL/kg/h 미만의 용량은 수액(투석액) 부족 상황이나 중증 비만 환자에서 고려될 수 있으나, 해를 입증한 전향적 자료는 부족하다. ATN·RENAL 시험은 각각 128.5 kg, 100 kg를 초과하는 환자를 제외했다. 용질 조절이 달성되면 용량을 표준 범위로 낮추어야 한다.\n\n혈류량(blood flow)은 대개 100~300 mL/min이며, CVVH에서는 최소 200~250 mL/min를, CVVHD에서는 투석액 유량의 최소 2.5배 이상을 권한다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          },
+          {
+            "heading_ko": "[웹 보강] 항응고 — 국소 구연산(citrate) vs 헤파린",
+            "body_ko": "KDIGO는 금기가 없는 환자에서 선제적 국소 구연산 항응고를 제안한다. 구연산은 필터 내(intrafilter) 이온화 칼슘을 0.4 mmol/L 미만으로 유지하도록 적정한다. 600명을 대상으로 한 RICH 시험에서 구연산은 전신 헤파린보다 필터 수명과 출혈 측면에서 우월했다.\n\n총칼슘/이온화칼슘 비는 정상이 약 2.0이며, 2.5를 초과하면 구연산 축적을 시사한다. 구연산 축적의 가장 좋은 예측 인자는 젖산(lactate) 상승이다. 진행성 간질환에서도 면밀한 모니터링 하에 신중히 사용할 수 있다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          },
+          {
+            "heading_ko": "[웹 보강] 수분 조절과 순(net) 한외여과율",
+            "body_ko": "순 한외여과(net ultrafiltration)는 체중 기준(mL/kg/h)으로 설정해야 한다. 1,400명 이상을 포함한 RENAL의 사후(post hoc) 분석에서 90일 사망률이 가장 낮았던 구간은 순 한외여과 1.01~1.75 mL/kg/h였으며, 1.01 미만과 1.75 초과는 모두 더 높은 사망률과 연관되었다. 다만 이 범위를 목표로 삼는 것이 결과를 개선한다는 점은 아직 전향적 시험으로 입증되지 않았다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          },
+          {
+            "heading_ko": "[웹 보강] 주요 합병증과 영양·모니터링",
+            "body_ko": "인(phosphate)이 없는 투석액은 흔히 48~72시간 내 저인산혈증을 유발하며, 이는 인공호흡기 사용 연장과 연관된다. 포도당이 없는 용액은 영양을 공급받지 않는 환자에서 정상혈당 케토산증(euglycemic ketoacidosis)을 일으킬 수 있다. 권고되는 영양 목표는 25~35 kcal/kg/day, 단백질 1.5~2.5 g/kg/day이다. 검사실 수치는 6~12시간마다 확인하도록 국소 프로토콜에서 제안한다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          },
+          {
+            "heading_ko": "[웹 보강] 예후와 중단·전환(미해결 영역)",
+            "body_ko": "신대체요법이 필요한 AKI는 ICU 전반에서 단기 사망률이 50%를 넘는다. CKRT의 최적 중단(discontinuation) 시점과 간헐적 HD 또는 PIKRT로의 전환은 명확한 기준이 제시되지 않은 미해결 연구 과제로 남아 있다.\n\n(주의: 본 절은 NEJM 리뷰 본문이 아니라 동일 주제의 CJASN 리뷰에서 보강한 내용이다.)\n— 보강 출처: CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212)",
+            "origin": "augmented",
+            "sourceLabel": "CJASN — Critical Care Nephrology & AKI Series review on CKRT (DOI 10.2215/CJN.04350422), PMC10103212",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "822553403c7e0f3d1787c011941dbc2498e1a58f9343ec683f1aa89fd89f4151",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-13T09:24:06.581Z",
+          "resultFingerprint": "1388f980e02526b03682b8690efe7363770b5e84e7b45b28861a12532189b6b9",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 1,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "이 NEJM 종설의 본문을 확보하지 못해 저자들의 실제 결론·권고는 그대로 옮길 수 없었음을 먼저 밝힙니다. 다만 같은 주제의 권위 있는 2차 출처가 시사하는 침상 요지는, CKRT와 간헐적 HD의 사망률·신기능 회복이 대체로 동등하므로 모달리티는 혈역학·두개내압·ECMO·혈나트륨 상황에 맞춰 고르고, 용량은 전달 기준 20~25 mL/kg/h(다운타임 감안 25~30 처방)를 목표로 하며, 금기가 없으면 국소 구연산 항응고를 우선 고려하고, 순 한외여과는 대략 1.01~1.75 mL/kg/h 범위에서 관리하는 것입니다. 실제 적용 전 원문(NEJM, DOI 10.1056/NEJMra2104090)을 직접 확인하시길 권합니다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 35263520",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35263520/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1056/NEJMra2104090",
+            "url": "https://doi.org/10.1056/NEJMra2104090"
+          },
+          {
+            "label": "웹 — CJASN — Critical Care Nephrology & AKI Series review on CKRT for AKI (DOI 10.2215/CJN.04350422)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103212"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -17679,9 +17776,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "outcome": "published",
-    "publishedId": "37703556"
+    "publishedId": "35263520"
   },
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-13"
 }
