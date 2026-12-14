@@ -6880,6 +6880,81 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-14",
+      "pmid": "42492622",
+      "title": "Racial and ethnic differences in bystander cardiopulmonary resuscitation for opioid-associated out-of-hospital cardiac arrests.",
+      "title_ko": "오피오이드 연관 병원 밖 심정지(OA-OHCA)에서 목격자 심폐소생술(bCPR)의 인종·민족 간 차이",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111216",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "성인 오피오이드 연관 병원 밖 심정지(OA-OHCA) 환자에서, 교란변수 보정 후 목격자 심폐소생술(bCPR) 시행률이 인종·민족(그리고 성별·연령)에 따라 차이가 있는가?",
+      "pico": {
+        "population": "[USA] Adult OA-OHCA patients from the U.S. National EMS Information System (NEMSIS) 2017–2025; 19,612 EMS-assessed opioid overdoses involving people who also experienced opioid-associated out-of-hospital cardiac arrest before EMS arrival.",
+        "intervention": "Patient race/ethnicity as the exposure (Black, Hispanic, Asian, American Indian/Native Alaskan, Hawaiian/Pacific Islander), with odds ratios from multivariable logistic regression controlling for age, sex, incident year and location, and an indicator for dispatch pre-arrival instructions.",
+        "comparison": "White patients (reference group); male patients as reference for the sex comparison.",
+        "outcome": "Bystander-administered CPR (bCPR). Vs White patients, Black patients had significantly lower odds (AOR 0.70, 95% CI 0.63–0.77, p < 0.001) and Hispanic patients had lower odds (AOR 0.81, 95% CI 0.71–0.94, p < 0.004); Asian, American Indian/Native Alaskan, and Hawaiian/Pacific Islander patients did not differ significantly from White patients."
+      },
+      "pico_ko": {
+        "population": "[미국] NEMSIS(미국 National EMS Information System) 2017–2025년 자료의 성인 OA-OHCA 환자; EMS 도착 전 오피오이드 연관 병원 밖 심정지를 함께 겪은 EMS 평가 오피오이드 과용량 19,612건.",
+        "intervention": "노출 변수로서 환자의 인종·민족(Black, Hispanic, Asian, American Indian/Native Alaskan, Hawaiian/Pacific Islander), 연령·성별·발생 연도 및 장소, 그리고 dispatch 도착 전 지시 여부를 보정한 multivariable logistic regression으로 산출한 odds ratio.",
+        "comparison": "White 환자(기준군); 성별 비교에서는 male 환자가 기준.",
+        "outcome": "목격자 심폐소생술(bCPR). White 환자 대비 Black 환자는 유의하게 낮은 odds(AOR 0.70, 95% CI 0.63–0.77, p < 0.001), Hispanic 환자도 낮은 odds(AOR 0.81, 95% CI 0.71–0.94, p < 0.004); Asian, American Indian/Native Alaskan, Hawaiian/Pacific Islander 환자는 White 환자와 유의한 차이가 없었다."
+      },
+      "keyFindings": [
+        "Among 19,612 adult OA-OHCA cases in NEMSIS (2017–2025), Black patients had 30% lower adjusted odds of receiving bystander CPR than White patients (AOR 0.70, 95% CI 0.63–0.77, p < 0.001).",
+        "Hispanic patients also received bystander CPR significantly less often than White patients (AOR 0.81, 95% CI 0.71–0.94, p < 0.004), whereas Asian, American Indian/Native Alaskan, and Hawaiian/Pacific Islander patients did not differ significantly.",
+        "Female patients had significantly lower odds of bystander CPR than male patients (AOR 0.89, 95% CI 0.82–0.97, p = 0.009), and older patients were significantly less likely to receive bystander CPR than younger patients."
+      ],
+      "keyFindings_ko": [
+        "NEMSIS(2017–2025)의 성인 OA-OHCA 19,612건에서 Black 환자는 White 환자보다 bystander CPR을 받을 보정 오즈가 30% 낮았다(AOR 0.70, 95% CI 0.63–0.77, p < 0.001).",
+        "Hispanic 환자도 White 환자보다 bystander CPR을 유의하게 덜 받았으나(AOR 0.81, 95% CI 0.71–0.94, p < 0.004), Asian·American Indian/Native Alaskan·Hawaiian/Pacific Islander 환자는 유의한 차이가 없었다.",
+        "Female 환자는 male 환자보다 bystander CPR을 받을 odds가 유의하게 낮았고(AOR 0.89, 95% CI 0.82–0.97, p = 0.009), 고령 환자는 젊은 환자보다 유의하게 덜 받았다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42492622",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42492622/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111216",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111216"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42492622)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42492622/"
+        },
+        {
+          "label": "웹 — NCBI E-utilities efetch (abstract, PMID 42492622)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42492622&rettype=abstract&retmode=text"
+        },
+        {
+          "label": "웹 — Publisher DOI (Resuscitation 2026;227:111216)",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111216"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42492622)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42492622/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "NCBI E-utilities efetch (abstract, PMID 42492622)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42492622&rettype=abstract&retmode=text",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Publisher DOI (Resuscitation 2026;227:111216)",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111216",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -6987,7 +7062,8 @@
         "42970133",
         "42545097",
         "41528453",
-        "42955320"
+        "42955320",
+        "42492622"
       ]
     },
     "fulltextLen": {
@@ -6995,7 +7071,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 163416
+      "2026-12": 196610
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
