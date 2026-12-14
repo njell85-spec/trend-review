@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42492622",
-      "title": "Racial and ethnic differences in bystander cardiopulmonary resuscitation for opioid-associated out-of-hospital cardiac arrests.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 5.95,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-11-30"
-    },
-    {
       "pmid": "43001740",
       "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
       "journal": "The New England journal of medicine",
@@ -1116,6 +1101,22 @@
       },
       "addedAt": "2026-11-30",
       "publishedAt": "2026-12-13"
+    },
+    {
+      "pmid": "42492622",
+      "title": "Racial and ethnic differences in bystander cardiopulmonary resuscitation for opioid-associated out-of-hospital cardiac arrests.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.95,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-11-30",
+      "publishedAt": "2026-12-14"
     }
   ],
   "rejected": [
@@ -1131,9 +1132,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "outcome": "published",
-    "publishedId": "42955320"
+    "publishedId": "42492622"
   },
-  "updatedAt": "2026-12-13"
+  "updatedAt": "2026-12-14"
 }

@@ -2332,23 +2332,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "41556744",
-      "title": "Volatile Anesthetics: A Comprehensive Review of Pharmacology, Delivery Systems, and Safety Considerations for ICU Practitioners.",
-      "journal": "Crit Care Med",
-      "score": 3,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "ICU 대상 흡입마취제 종설 — 중환자 진료 실무 직결",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "41563785",
       "title": "Restless Legs Syndrome: A Review.",
       "journal": "JAMA",
@@ -17719,6 +17702,122 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "41556744",
+      "title": "Volatile Anesthetics: A Comprehensive Review of Pharmacology, Delivery Systems, and Safety Considerations for ICU Practitioners.",
+      "journal": "Crit Care Med",
+      "score": 3,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "ICU 대상 흡입마취제 종설 — 중환자 진료 실무 직결",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-14",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "41556744",
+          "title": "Volatile Anesthetics: A Comprehensive Review of Pharmacology, Delivery Systems, and Safety Considerations for ICU Practitioners.",
+          "journal": "Critical care medicine",
+          "pubDate": "2026-1-20",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41556744/",
+          "doi": "10.1097/CCM.0000000000007042"
+        },
+        "title_ko": "휘발성 마취제: 중환자실 임상의를 위한 약리학, 전달 시스템 및 안전성 고찰에 관한 종합 리뷰",
+        "scope_ko": "성인 중환자실(ICU)에서 진정 목적으로 쓰이는 휘발성 마취제(volatile anesthetics, VAs)의 약리학적 특성과 안전성, 그리고 이를 ICU에서 투여하기 위해 고안된 소형 기화기(miniature vaporizer) 기반 전달 시스템의 구조와 기능을 종합적으로 정리한 종설이다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "목적 — ICU 진정에서 휘발성 마취제의 재조명",
+            "body_ko": "휘발성 마취제(VAs)는 전통적인 정맥(IV) 진정제의 대안으로서 중환자 진정 전략으로 다시금 관심을 받고 있다. VAs는 빠른 작용 발현과 소실, 전신 대사가 최소라는 점, 그리고 양호한 회복 프로파일 등 여러 약리학적 이점을 제공한다. 전달 시스템의 발전으로 ICU에서 휘발성 제제를 안전하고 실용적으로 투여할 수 있게 되었다. 이에 저자들은 흡입 제제의 약리학과 안전성 측면, 그리고 ICU에서 VAs를 전달하기 위해 설계된 시스템을 기술하고자 하였다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "자료원·연구 선정·자료 추출",
+            "body_ko": "관련 문헌은 PubMed 및 MEDLINE 데이터베이스를 통해 확인하였다. 성인 ICU 환자에서 VAs의 안전성, 효능 및 사용을 다룬 원저 연구, 종설, 논평(commentary), 가이드라인을 포함하였다. 연구들은 저자들이 검토하였으며, 핵심 소견을 요약하여 약리학적 특성, 전달 시스템, 안전성 영역별로 정리하였다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "약리학 — 자료 종합",
+            "body_ko": "VAs는 할로겐화 탄화수소(halogenated hydrocarbons)이며 그 작용 기전은 아직 완전히 밝혀지지 않았다. 일차 작용 부위는 중추신경계(CNS)이지만, 임상 효과(예: 유해 자극에 대한 부동/immobility)를 모니터링하는 데에는 호기 말(end-tidal) 마취제 농도가 사용된다. 흡입 제제는 고유한 약동학적 특성과 최소한의 대사, 그리고 구별되는 회복 양상을 가진다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "안전성 프로파일",
+            "body_ko": "부작용 프로파일 또한 고유하며, 그 중 가장 두려운 합병증은 악성 고열증(malignant hyperthermia, MH)이나 이는 드물게 발생한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "전달 시스템",
+            "body_ko": "흡입 진정 전달을 위한 두 가지 시스템이 국제적으로 사용 가능하며, 그 중 하나는 현재 미국에서 평가 단계에 있다. 이 시스템들은 소형 기화기(miniature vaporizer), 전달 제어기(delivery controller), 모니터로 구성된다. 각 시스템은 1회 호흡량(tidal volume) 제한과 같은 서로 구별되는 안전성 고려사항을 가진다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결론",
+            "body_ko": "VAs는 ICU에서 진정제로 사용될 수 있다. 본 논문은 VAs의 약리학과 안전성 프로파일을 종합적으로 고찰하고, 현재 세계 시장에서 사용 가능한 소형 기화기의 구조와 기능을 기술한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 전달 시스템 상세 — Sedaconda와 MIRUS",
+            "body_ko": "아래는 본 논문 요약 기사 및 ICU 내 휘발성 마취제 진정에 관한 별도 종설(PMC)에서 보강한 내용이다.\n\n소형 기화기(마취제 반사기, anaesthetic reflector)는 인공호흡기 회로에 통합되어 VAs를 전달하고 재순환시킨다. 두 가지 시스템이 사용 가능하다: Sedaconda(Sedana Medical, 제품명 Sedaconda ACD-S)와 MIRUS(TIM GmbH). 각각 기화기, 전달 기전, 모니터링 유닛을 갖추되 구성은 서로 다르다. 활성탄 필터(activated carbon filter)는 호기된 마취제의 최대 90%를 보존할 수 있다. 장치별 고려사항으로 사강(dead space)과 최소 1회 호흡량 요구치가 있으며 이는 환자 특성에 맞춰야 한다(구체적 수치 역치는 보강 출처에 제시되지 않음).\n\n운용 차이: Sedaconda는 호기 분율(expired fraction)에 따라 수동으로 적정하며, MIRUS는 목표 농도에 맞춰 주입을 자동 조절한다. 별도 가온 가습기(heated humidifier)를 추가해서는 안 된다. 사용 제제는 isoflurane과 sevoflurane이며, desflurane은 MIRUS 시스템을 통해 사용 가능하다.\n— 보강 출처: HealthManagement.org (본 논문 요약) 및 PMC10874737 \"Sedation with volatile anaesthetics in intensive care\" (https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/)",
+            "origin": "augmented",
+            "sourceLabel": "HealthManagement.org (본 논문 요약) 및 PMC10874737 \"Sedation with volatile anaesthetics in intensive care\"",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/"
+          },
+          {
+            "heading_ko": "[웹 보강] 안전성 상세 — 악성 고열증, 혈역학, 신·간, 장치 위험",
+            "body_ko": "아래는 본 논문 요약 기사와 ICU 휘발성 진정 종설(PMC)에서 보강한 내용이다.\n\n악성 고열증(MH): VAs와 일부 신경근차단제가 유발하는 드물지만 생명을 위협하는 과대사 반응이다. 징후로 고탄산혈증, 빈맥, 근육 강직, 산증이 있으며 고열은 후기 징후다. dantrolene으로 신속히 치료하면 사망률은 5% 미만으로 낮아졌으나 이환율은 여전히 상당하다. 과거에 무사히 노출된 적이 있다 해도 감수성을 배제하지 못한다. MH 또는 휘발성 제제에 대한 알려진 과민성이 있는 환자에게는 흡입 진정을 금한다.\n\n혈역학: 저혈압은 용량 의존적이며, 혈역학적 불안정성과 호흡 억제는 IV 진정제와 유사한 정도로 용량 의존적이다. 신장: sevoflurane과 관련하여 다뇨를 동반한 신성 요붕증(nephrogenic diabetes insipidus)이 보고되었는데, 통상 장기간 고용량 사용(호기 분율 >1.5%가 수일간 지속) 후에 발생한다. 간: 드문 간 손상이 보고된다. 간 대사 비율은 sevoflurane 약 2–5%, isoflurane 0.2%, desflurane 0.02%로, 시험 환자들에서 활성 대사산물(불소 이온)이나 유의한 간·신 검사치 변화는 관찰되지 않았다. 장기간 ICU 사용은 대체로 안전해 보이나 자료는 제한적이다.\n\n장치 위험: VAs가 인공호흡기 회로의 일부 플라스틱을 분해시킬 수 있어 재질 선택이 중요하다. 'autopumping'과 같은 기술적 문제나 부정확한 가스 모니터링으로 인한 과용량 위험이 있어 교육, 장비 취급, 모니터링이 필수적이다.\n— 보강 출처: HealthManagement.org (본 논문 요약) 및 PMC10874737 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/)",
+            "origin": "augmented",
+            "sourceLabel": "HealthManagement.org (본 논문 요약) 및 PMC10874737",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/"
+          },
+          {
+            "heading_ko": "[웹 보강] 임상 결과, 특수 집단, 직업적·환경적 고려",
+            "body_ko": "아래는 본 논문 요약 기사와 ICU 휘발성 진정 종설(PMC)에서 보강한 내용이다.\n\n임상 결과: VA 기반 진정은 각성 시간 단축, 인공호흡 기간 감소, ICU 재원기간 감소와 연관될 수 있다는 근거가 있다. 시험들에서 흡입 진정은 IV midazolam 또는 propofol 대비 각성 및 발관(extubation) 시간이 약 절반 수준으로 보고되었으나, 효과 크기·연구 설계·표본 수 등 정량적 자료는 보강 출처에 제시되지 않았다. 최근 메타분석은 VAs의 빠른 세척(washout)이 IV 진정 대비 발관 준비 상태와 각성의 질을 모두 개선함을 확인하였다. 호기 분율을 모니터링할 수 있어 깊은 진정 또는 신경근차단 하에서 유용할 수 있다.\n\n특수 집단: 동물 연구는 뇌 발달 결정적 시기의 장기 노출에 따른 신경발달학적 영향에 대한 우려를 제기하며, 규제기관은 임신·영유아기 사용에 대해 경고해 왔으나 사람 연구에서는 유의한 유해 영향이 확인되지 않았다. 제한적 자료상 저용량 isoflurane/sevoflurane은 임상적으로 유의하게 기형유발성이 있지는 않다. 빠른 청소율 덕에 수유 중에는 안전한 것으로 간주된다. 두개내압 상승 위험 환자에서는 흔히 회피되나 그 영향은 예상보다 작을 수 있다.\n\n직업적·환경적: 직업적 노출은 생식·신경학적 위험을 수반할 수 있어 가이드라인은 매우 낮은 노출 한계와 적절한 포집(scavenging) 시스템 및 안전 프로토콜을 권고한다. VAs는 지구온난화지수(global warming potential)가 높은 강력한 온실가스로 환경 영향이 크다. 전용 기화기와 포집 시스템이 필요해 물류적 복잡성과 비용이 추가된다.\n— 보강 출처: HealthManagement.org (본 논문 요약) 및 PMC10874737 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/)",
+            "origin": "augmented",
+            "sourceLabel": "HealthManagement.org (본 논문 요약) 및 PMC10874737",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "e12a1295afafe6229e98812fc8c5a2749e489d8512d2ea20ae702c96d7dc28cc",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-14T09:48:23.352Z",
+          "resultFingerprint": "9e87bfb3e5a651b8618fedd403c968c93e29b69d0642a06cfb19fa37afce4dec",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 1,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "EM/CCM 침상에서 VAs는 빠른 작용 발현·소실과 최소 전신 대사, 호기 말 농도로 효과를 적정·모니터링할 수 있다는 점에서 IV 진정의 대안이 될 수 있으며, 특히 빠른 각성·발관이 목표이거나 IV 진정에 실패한 경우에 고려 대상이 된다. 다만 도입에는 소형 기화기(Sedaconda·MIRUS)의 사강·최소 1회 호흡량 등 장치별 제약, 용량 의존적 저혈압, 드문 악성 고열증(dantrolene 즉시 가용 필요), 직업적 노출 포집 체계가 전제되어야 한다. 장기 사용 및 아웃컴 자료는 여전히 제한적이므로 신중한 적응증 선택이 필요하다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 41556744",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41556744/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1097/CCM.0000000000007042",
+            "url": "https://doi.org/10.1097/CCM.0000000000007042"
+          },
+          {
+            "label": "웹 — PMC10874737 — Sedation with volatile anaesthetics in intensive care (관련 종설, 보강용)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10874737/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -17776,9 +17875,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "outcome": "published",
-    "publishedId": "35263520"
+    "publishedId": "41556744"
   },
-  "updatedAt": "2026-12-13"
+  "updatedAt": "2026-12-14"
 }
