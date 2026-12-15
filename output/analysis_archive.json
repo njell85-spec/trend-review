@@ -6955,6 +6955,57 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-16",
+      "pmid": "43001740",
+      "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
+      "title_ko": "불응성 병원 밖 심정지에서 병원 전 체외생명유지술(prehospital ECPR)",
+      "journal": "The New England journal of medicine",
+      "doi": "10.1056/NEJMoa2602919",
+      "badge": "초록 + 레지스트리",
+      "clinicalQuestion_ko": "50세 이하의 불응성 병원 밖 심정지(refractory OHCA) 환자에서, Helicopter Emergency Medical Services(HEMS)에 병원 전 ECPR(venoarterial ECMO)을 결합하는 것이 기존 치료(conventional care)에 비해 퇴원 시점까지의 생존율을 향상시키는가?",
+      "pico": {
+        "population": "[Netherlands] In a nationwide, nonrandomized study, young adults 50 years of age or younger with refractory out-of-hospital cardiac arrest (144 in the intervention group, 87 in the conventional group); registry eligibility: age 18 to 50 years, witnessed arrest (last seen well <5 min) OR signs of life (gasping, movement), initial rhythm VT/VF OR suspected pulmonary embolism, and refractory cardiac arrest lasting longer than 20 minutes and shorter than 45 minutes.",
+        "intervention": "Patients attended by Helicopter Emergency Medical Services (HEMS) that were equipped to deliver prehospital ECPR (extracorporeal cardiopulmonary resuscitation) using venoarterial extracorporeal membrane oxygenation to establish reperfusion.",
+        "comparison": "Patients attended by HEMS without ECPR capability (conventional group / conventional care).",
+        "outcome": "Primary outcome was survival until hospital discharge: 57 of 144 patients (40%) in the intervention group vs 17 of 87 patients (20%) in the conventional group (odds ratio, 2.72; 95% CI, 1.59 to 4.66; P = 0.002)."
+      },
+      "pico_ko": {
+        "population": "[네덜란드] 전국 단위, 비무작위(nonrandomized) 연구로, 불응성 병원 밖 심정지(refractory OHCA)가 있는 50세 이하 젊은 성인(중재군 144명, 대조군 87명); 레지스트리 적격 기준: 18~50세, 목격된 심정지(마지막으로 정상 상태를 본 지 <5분) 또는 생명 징후(gasping, movement), 초기 리듬이 VT/VF 또는 폐색전증(pulmonary embolism) 의심, 그리고 20분 초과 45분 미만의 불응성 심정지.",
+        "intervention": "병원 전 ECPR(extracorporeal cardiopulmonary resuscitation)을 venoarterial ECMO로 시행해 재관류(reperfusion)를 확립할 수 있도록 장비를 갖춘 Helicopter Emergency Medical Services(HEMS)의 처치를 받은 환자군.",
+        "comparison": "ECPR 역량이 없는 HEMS의 처치를 받은 환자군(대조군 / conventional care).",
+        "outcome": "일차 결과는 퇴원 시점까지의 생존으로, 중재군 144명 중 57명(40%) 대 대조군 87명 중 17명(20%)이었다(odds ratio, 2.72; 95% CI, 1.59~4.66; P = 0.002)."
+      },
+      "keyFindings": [
+        "Survival until hospital discharge was 40% (57/144) with HEMS-based prehospital ECPR vs 20% (17/87) with conventional care (OR 2.72; 95% CI 1.59–4.66; P = 0.002).",
+        "At 6 months, favorable neurologic outcome occurred in 36% (51/141) of the intervention group vs 13% (11/85) of the conventional group (OR 4.22; 95% CI 2.82–6.32).",
+        "There were more adverse events in the intervention group (32) than in the conventional group (11)."
+      ],
+      "keyFindings_ko": [
+        "퇴원 시점까지의 생존율은 HEMS 기반 병원 전 ECPR에서 40%(57/144), 기존 치료에서 20%(17/87)였다(OR 2.72; 95% CI 1.59~4.66; P = 0.002).",
+        "6개월 시점에 양호한 신경학적 결과는 중재군 36%(51/141), 대조군 13%(11/85)에서 나타났다(OR 4.22; 95% CI 2.82~6.32).",
+        "이상반응은 중재군(32건)이 대조군(11건)보다 더 많았다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 43001740",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43001740/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1056/NEJMoa2602919",
+          "url": "https://doi.org/10.1056/NEJMoa2602919"
+        },
+        {
+          "label": "ClinicalTrials.gov — NCT04620070 (구조화 레지스트리)",
+          "url": "https://clinicaltrials.gov/study/NCT04620070"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract+registry",
+      "dossier": null,
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -7063,7 +7114,8 @@
         "42545097",
         "41528453",
         "42955320",
-        "42492622"
+        "42492622",
+        "43001740"
       ]
     },
     "fulltextLen": {
