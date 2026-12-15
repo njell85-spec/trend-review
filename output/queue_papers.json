@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "43001740",
-      "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
-      "journal": "The New England journal of medicine",
-      "score": 9.5,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 8,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42878628",
       "title": "Weaning Strategies for High-Flow Nasal Cannula in Critically Ill Adults: A Randomized Clinical Trial.",
       "journal": "Critical care medicine",
@@ -1117,6 +1102,22 @@
       },
       "addedAt": "2026-11-30",
       "publishedAt": "2026-12-14"
+    },
+    {
+      "pmid": "43001740",
+      "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
+      "journal": "The New England journal of medicine",
+      "score": 9.5,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-16"
     }
   ],
   "rejected": [
@@ -1132,9 +1133,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "outcome": "published",
-    "publishedId": "42492622"
+    "publishedId": "43001740"
   },
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-16"
 }
