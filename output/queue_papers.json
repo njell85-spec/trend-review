@@ -91,6 +91,126 @@
         "llmCalled": false
       },
       "addedAt": "2026-12-08"
+    },
+    {
+      "pmid": "43025026",
+      "title": "The association between normal capillary refill time and 28-day mortality in septic shock patients subjected to early hemodynamic resuscitation.",
+      "journal": "Journal of critical care",
+      "score": 7.9,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.9,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "43167898",
+      "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+      "journal": "Critical care (London, England)",
+      "score": 7.5,
+      "topic": "endo_metabolic",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.5392,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "42302399",
+      "title": "Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial.",
+      "journal": "Critical care medicine",
+      "score": 7.8,
+      "topic": "trauma",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.82,
+        "cooldownPenalty": -1,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "43084896",
+      "title": "Hyperoxaemia and outcomes following extracorporeal cardiopulmonary resuscitation in adult patients: A systematic review and meta-analysis.",
+      "journal": "Journal of critical care",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "41794117",
+      "title": "Deep learning-based ROSC prediction and ECG phenotyping in out-of-hospital cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.95,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "42790861",
+      "title": "The post-ROSC ECG: morphological spectrum of non-ST-elevation occlusion and prognostic markers after cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.9292,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "42727702",
+      "title": "Barriers to dispatcher-assisted CPR are associated with delayed bystander CPR and worse outcomes in out-of-hospital cardiac arrest: a retrospective cohort study.",
+      "journal": "Resuscitation",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.91,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
+    },
+    {
+      "pmid": "42401209",
+      "title": "Sedation early after return of spontaneous circulation and during pre-hospital transport after out-of-hospital cardiac arrest: retrospective analysis of the AfterROSC1 & 2 database.",
+      "journal": "Resuscitation",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.91,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16"
     }
   ],
   "published": [
