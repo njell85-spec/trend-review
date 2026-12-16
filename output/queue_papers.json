@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42878628",
-      "title": "Weaning Strategies for High-Flow Nasal Cannula in Critically Ill Adults: A Randomized Clinical Trial.",
-      "journal": "Critical care medicine",
-      "score": 9,
-      "topic": "resp_airway",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.9792000000000005,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42904879",
       "title": "Music Therapy During Weaning From Invasive Mechanical Ventilation in the ICU: A Randomized Controlled Trial.",
       "journal": "Critical care medicine",
@@ -1118,6 +1103,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-16"
+    },
+    {
+      "pmid": "42878628",
+      "title": "Weaning Strategies for High-Flow Nasal Cannula in Critically Ill Adults: A Randomized Clinical Trial.",
+      "journal": "Critical care medicine",
+      "score": 9,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.9792000000000005,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-16"
     }
   ],
   "rejected": [
@@ -1135,7 +1136,7 @@
   "lastRun": {
     "date": "2026-12-16",
     "outcome": "published",
-    "publishedId": "43001740"
+    "publishedId": "42878628"
   },
   "updatedAt": "2026-12-16"
 }
