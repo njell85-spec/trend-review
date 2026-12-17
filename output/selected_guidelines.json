@@ -7192,84 +7192,6 @@
       "lineageReason": "no-matching-lineage"
     },
     {
-      "id": "pmid:39674741",
-      "pmid": "39674741",
-      "title": "Analysis of The 2024 ESC/EACTS Guidelines For The Management Of Atrial Fibrillation.",
-      "pubDate": "2025 Mar",
-      "journal": "Journal of cardiothoracic and vascular anesthesia",
-      "publicationTypes": [
-        "Journal Article",
-        "Review",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "discoveredBy": [
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-08-17T04:36:16.922Z",
-      "abstract": "The 2024 European Society of Cardiology guidelines for atrial fibrillation (AF) emphasize a patient-centered approach to management, structured around the AF-CARE pathway: Comorbidity and risk factor management (C), Avoiding stroke and thromboembolism (A), Reducing symptoms through rate and rhythm control (R), and Evaluation and dynamic reassessment (E). This framework ensures that comorbidities such as hypertension, heart failure, diabetes, and obesity are effectively managed to prevent disease progression and improve outcomes. A key principle of the guidelines is shared decision making involving patients, families, caregivers, and healthcare teams to ensure individualized care that reflects patient preferences. The guidelines also stress healthcare equity, advocating for the elimination of disparities related to sex, ethnicity, disability, and socioeconomic status. For diagnosis, electrocardiographic confirmation of clinical AF is essential, followed by risk stratification using the CHA₂DS₂-VASc score to guide anticoagulation therapy. Direct oral anticoagulants are preferred for most patients because of their good safety profile. Stroke prevention is prioritized, with rhythm control as first-line treatment for suitable patients. For those with persistent symptoms despite medications, catheter ablation is recommended. Rate control strategies, including beta-blockers, digoxin, and calcium channel blockers, are used to manage heart rate and symptoms. Ongoing education for patients, families, and providers supports informed decision making and dynamic reassessment, optimizing patient outcomes and quality of life.",
-      "meshTerms": [
-        "Humans",
-        "Atrial Fibrillation",
-        "Practice Guidelines as Topic",
-        "Disease Management",
-        "Cardiology",
-        "Societies, Medical",
-        "Europe"
-      ],
-      "keywords": [
-        "ESC",
-        "arrythmias",
-        "atrial fibrillation",
-        "guidelines"
-      ],
-      "doi": "10.1053/j.jvca.2024.11.020",
-      "pmcid": "",
-      "region": "eu",
-      "by": "org-acronym",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": true,
-        "approvedOrgPath": false,
-        "normativeContent": true,
-        "explicitRecommendation": true,
-        "officialDocument": false,
-        "organizationId": "esc"
-      },
-      "priority": 10.716574041160037,
-      "breakdown": {
-        "authority": 4,
-        "topic": 4,
-        "recency": 0.7165740411600375,
-        "scope": 0,
-        "confidence": 2
-      },
-      "organizationId": "esc",
-      "tier": 1,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "guideline",
-      "documentType": "guideline",
-      "reasons": [
-        "format-evidence",
-        "publisher-evidence",
-        "normative-evidence"
-      ],
-      "lastSeenAt": "2026-08-17T04:37:14.543Z",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "2024 ESC/EACTS AF 지침 AF-CARE 분석, 실무 적용 가능",
-        "at": "2026-08-17T04:43:32.344Z"
-      },
-      "lineageKey": "esc|analysis-eacts-atrial-fibrillation",
-      "supersedes": [],
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
-    },
-    {
       "id": "pmid:39608451",
       "pmid": "39608451",
       "title": "Comments on the 2024 ESC guidelines for the management of atrial fibrillation.",
@@ -41364,7 +41286,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -41518,7 +41440,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -43477,7 +43399,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -43839,7 +43761,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -44213,7 +44135,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "lineageKey": "unknown|sudden-unexpected-death-epilepsy-italian-expert-risk-mechanisms-prevention-therapeutic-strategies",
       "supersedes": [],
       "llmFit": {
@@ -44625,7 +44547,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -46580,7 +46502,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -46643,7 +46565,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -46702,7 +46624,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "unknown|diastolic-function-classification-acute-myocardial-infarction-comparison-ase-eacvi-ase",
       "supersedes": [],
       "lineageReview": false,
@@ -46765,7 +46687,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "unknown|ers-clinical-practice-patients-with-idiopathic-pulmonary-fibrosis-lung-cancer",
       "supersedes": [],
       "lineageReview": false,
@@ -46845,7 +46767,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -46911,7 +46833,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47152,7 +47074,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -47232,7 +47154,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -47376,7 +47298,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47457,7 +47379,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47533,7 +47455,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47611,7 +47533,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47682,7 +47604,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -47771,7 +47693,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -47849,7 +47771,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -47912,7 +47834,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -47985,7 +47907,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -48053,7 +47975,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -48114,7 +48036,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -48177,7 +48099,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -48247,7 +48169,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -48324,7 +48246,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48400,7 +48322,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.501Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48460,14 +48382,14 @@
       "organizationId": null,
       "tier": null,
       "topicMatched": true,
-      "status": "queued",
+      "status": "needsReview",
       "verdict": "needsReview",
       "documentType": "guideline",
       "reasons": [
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-16T09:35:18.419Z",
+      "lastSeenAt": "2026-12-17T01:55:21.500Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -68376,6 +68298,196 @@
         ]
       },
       "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "pmid:39674741",
+      "pmid": "39674741",
+      "title": "Analysis of The 2024 ESC/EACTS Guidelines For The Management Of Atrial Fibrillation.",
+      "pubDate": "2025 Mar",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
+      "publicationTypes": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-08-17T04:36:16.922Z",
+      "abstract": "The 2024 European Society of Cardiology guidelines for atrial fibrillation (AF) emphasize a patient-centered approach to management, structured around the AF-CARE pathway: Comorbidity and risk factor management (C), Avoiding stroke and thromboembolism (A), Reducing symptoms through rate and rhythm control (R), and Evaluation and dynamic reassessment (E). This framework ensures that comorbidities such as hypertension, heart failure, diabetes, and obesity are effectively managed to prevent disease progression and improve outcomes. A key principle of the guidelines is shared decision making involving patients, families, caregivers, and healthcare teams to ensure individualized care that reflects patient preferences. The guidelines also stress healthcare equity, advocating for the elimination of disparities related to sex, ethnicity, disability, and socioeconomic status. For diagnosis, electrocardiographic confirmation of clinical AF is essential, followed by risk stratification using the CHA₂DS₂-VASc score to guide anticoagulation therapy. Direct oral anticoagulants are preferred for most patients because of their good safety profile. Stroke prevention is prioritized, with rhythm control as first-line treatment for suitable patients. For those with persistent symptoms despite medications, catheter ablation is recommended. Rate control strategies, including beta-blockers, digoxin, and calcium channel blockers, are used to manage heart rate and symptoms. Ongoing education for patients, families, and providers supports informed decision making and dynamic reassessment, optimizing patient outcomes and quality of life.",
+      "meshTerms": [
+        "Humans",
+        "Atrial Fibrillation",
+        "Practice Guidelines as Topic",
+        "Disease Management",
+        "Cardiology",
+        "Societies, Medical",
+        "Europe"
+      ],
+      "keywords": [
+        "ESC",
+        "arrythmias",
+        "atrial fibrillation",
+        "guidelines"
+      ],
+      "doi": "10.1053/j.jvca.2024.11.020",
+      "pmcid": "",
+      "region": "eu",
+      "by": "org-acronym",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": "esc"
+      },
+      "priority": 10.716574041160037,
+      "breakdown": {
+        "authority": 4,
+        "topic": 4,
+        "recency": 0.7165740411600375,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "esc",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence",
+        "normative-evidence"
+      ],
+      "lastSeenAt": "2026-08-17T04:37:14.543Z",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "2024 ESC/EACTS AF 지침 AF-CARE 분석, 실무 적용 가능",
+        "at": "2026-08-17T04:43:32.344Z"
+      },
+      "lineageKey": "esc|analysis-eacts-atrial-fibrillation",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "39674741",
+          "title": "Analysis of The 2024 ESC/EACTS Guidelines For The Management Of Atrial Fibrillation.",
+          "journal": "Journal of cardiothoracic and vascular anesthesia",
+          "pubDate": "2025 Mar",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39674741/",
+          "doi": "10.1053/j.jvca.2024.11.020"
+        },
+        "org": "ESC/EACTS",
+        "version": "2024",
+        "title_ko": "2024 ESC/EACTS 심방세동 관리 가이드라인 분석",
+        "scope_ko": "성인 심방세동(AF) 환자 전반의 진단·위험인자 관리·항응고·심박수/리듬 조절·추적 재평가를 다루는 유럽심장학회(ESC)/유럽흉부심장외과학회(EACTS) 임상진료지침이다. 동반질환 관리, 뇌졸중 예방, 증상 완화, 역동적 재평가를 묶은 환자 중심 AF-CARE 경로를 중심으로 한다.",
+        "summary": [
+          "Organize all AF care around the AF-CARE pathway: (C) Comorbidity and risk-factor management, (A) Avoiding stroke and thromboembolism, (R) Reducing symptoms via rate and rhythm control, (E) Evaluation and dynamic reassessment — applied with shared decision-making and attention to healthcare equity (sex, ethnicity, disability, socioeconomic status).",
+          "Aggressively evaluate and treat comorbidities/risk factors — hypertension, heart failure, diabetes, obesity, obstructive sleep apnea, physical inactivity, high alcohol intake — to reduce AF recurrence and progression (per ACC/Europace summaries: target ≥10% weight loss in overweight/obese, limit alcohol to ≤3 standard drinks/≤30 g per week, SGLT2 inhibitors in HF with AF regardless of EF).",
+          "Confirm clinical AF electrocardiographically, then assess thromboembolic risk individually; use a locally validated tool or the CHA2DS2-VA score. Anticoagulate when CHA2DS2-VA ≥2 (recommended) and consider it at =1; anticoagulate regardless of score in AF with hypertrophic cardiomyopathy or cardiac amyloidosis.",
+          "Prefer DOACs (apixaban, dabigatran, edoxaban, rivaroxaban) over vitamin K antagonists for most patients; VKA only with mechanical valves or moderate-to-severe mitral stenosis. Do NOT add antiplatelet therapy to anticoagulation for stroke prevention, and do not reduce DOAC dose unless drug-specific criteria are met.",
+          "Make symptom relief and quality-of-life improvement the primary goal of rhythm control; offer catheter ablation as a first-line rhythm-control option for suitable patients with paroxysmal AF, and consider initiating rhythm control within 12 months of diagnosis in selected at-risk patients to reduce CV death/hospitalization.",
+          "Use beta-blockers (any EF), digoxin (any EF), or diltiazem/verapamil (LVEF >40%) for rate control, as initial, adjunctive, or sole therapy.",
+          "Continue oral anticoagulation for at least 2 months after AF ablation regardless of estimated stroke risk, and reassess risk factors and treatment dynamically as disease and comorbidities evolve."
+        ],
+        "summary_ko": [
+          "모든 AF 진료를 AF-CARE 경로로 조직한다: (C) 동반질환·위험인자 관리, (A) 뇌졸중·혈전색전 회피, (R) 심박수/리듬 조절로 증상 완화, (E) 평가 및 역동적 재평가 — 공유 의사결정과 보건형평성(성별·인종·장애·사회경제적 지위)을 함께 고려한다.",
+          "동반질환·위험인자(고혈압, 심부전, 당뇨, 비만, 폐쇄성수면무호흡, 신체 비활동, 과음)를 적극 평가·치료해 AF 재발·진행을 줄인다(ACC/Europace 요약 기준: 과체중·비만 시 ≥10% 체중 감량, 알코올 주당 ≤3표준잔/≤30 g 제한, AF 동반 심부전에서는 EF 무관 SGLT2 억제제).",
+          "임상적 AF를 심전도로 확진한 뒤 혈전색전 위험을 개별 평가한다. 국소 검증 도구 또는 CHA2DS2-VA 점수를 사용하며, ≥2면 항응고 권고, =1이면 고려한다. 비후성 심근병증 또는 심장 아밀로이드증 동반 AF는 점수와 무관하게 항응고한다.",
+          "대부분 환자에서 VKA보다 DOAC(apixaban, dabigatran, edoxaban, rivaroxaban)를 우선한다. VKA는 기계판막 또는 중등도 이상 승모판협착에만 쓴다. 뇌졸중 예방 목적의 항혈소판제 병용은 하지 않으며, 약제별 감량 기준을 충족하지 않는 한 DOAC 용량을 줄이지 않는다.",
+          "리듬 조절의 일차 목표를 증상 완화와 삶의 질 개선으로 둔다. 적합한 발작성 AF 환자에게 카테터 절제술을 일차 리듬 조절 옵션으로 제시하고, 위험군 선별 환자에서는 CV 사망·입원을 줄이기 위해 진단 후 12개월 이내 리듬 조절 시작을 고려한다.",
+          "심박수 조절에는 베타차단제(EF 무관), digoxin(EF 무관), diltiazem/verapamil(LVEF >40%)을 초기·보조·단독 요법으로 사용한다.",
+          "AF 절제술 후에는 추정 위험과 무관하게 최소 2개월간 경구 항응고를 지속하고, 질환·동반질환 변화에 따라 위험인자와 치료를 역동적으로 재평가한다."
+        ],
+        "keyChanges": [
+          {
+            "topic": "뇌졸중 위험 점수 (CHA2DS2-VA)",
+            "detail": "The sex category was removed from the risk score: CHA2DS2-VASc is replaced by the sex-neutral CHA2DS2-VA (HF 1, hypertension 1, age ≥75 = 2, diabetes 1, prior stroke/TIA/thromboembolism = 2, vascular disease 1, age 65–74 = 1) when no locally validated score exists. Previous guidance used separate thresholds/recommendations for women vs men. Anticoagulation with a DOAC is now advised at a score ≥2 and should be considered at =1. Reason: simpler, consistent thresholds regardless of sex (female sex is a risk modifier, not an independent trigger).",
+            "detail_ko": "위험 점수에서 성별 항목을 제거: 국소 검증 점수가 없을 때 CHA2DS2-VASc를 성중립적 CHA2DS2-VA(HF 1, 고혈압 1, 나이 ≥75=2, 당뇨 1, 과거 뇌졸중/TIA/혈전색전=2, 혈관질환 1, 나이 65–74=1)로 대체한다. 이전에는 여성·남성에 서로 다른 기준/권고를 적용했다. 이제 점수 ≥2면 DOAC 항응고 권고, =1이면 고려한다. 이유: 성별과 무관하게 단순하고 일관된 기준 적용(여성은 독립 유발인자가 아닌 위험 수정인자)."
+          },
+          {
+            "topic": "카테터 절제술 (일차 리듬 조절)",
+            "detail": "Catheter ablation is now a first-line rhythm-control option for antiarrhythmic-drug-naive patients with paroxysmal AF. Previously ablation was reserved for patients intolerant or refractory to antiarrhythmic drugs. Reason: multiple RCTs show superior efficacy with similar safety vs drugs. The review cautions 'first-line' does not mean every patient and should not be extrapolated to those with very few episodes.",
+            "detail_ko": "카테터 절제술이 이제 항부정맥제 미사용(naive) 발작성 AF 환자의 일차 리듬 조절 옵션이다. 이전에는 항부정맥제 불내성·불응 환자에만 썼다. 이유: 여러 RCT에서 약물 대비 우월한 효능과 유사한 안전성. 단 '일차'가 모든 환자를 뜻하지 않으며 발작 횟수가 매우 적은 환자에 확대 적용하지 말 것을 경고한다."
+          },
+          {
+            "topic": "조기 심율동전환 시간 기준",
+            "detail": "The AF-duration threshold for safely proceeding to early cardioversion (without ≥3 weeks of effective anticoagulation or TOE exclusion of thrombus) was reduced from 48 h to 24 h of known AF duration. A 'wait-and-see' approach for spontaneous conversion may be considered in hemodynamically stable patients. Reason: patient safety; in RACE 7 ACWAS 69% converted spontaneously and wait-and-see was non-inferior at 4 weeks.",
+            "detail_ko": "유효 항응고 ≥3주 또는 TOE 혈전 배제 없이 조기 심율동전환을 진행할 수 있는 AF 지속시간 기준이 48시간에서 24시간으로 단축되었다. 혈역학적으로 안정된 환자에서는 자연 전환을 기다리는 'wait-and-see' 접근을 고려할 수 있다. 이유: 환자 안전 — RACE 7 ACWAS에서 69%가 자연 전환했고 4주 시점 비열등."
+          },
+          {
+            "topic": "관리 프레임워크 (AF-CARE)",
+            "detail": "The organizing framework was changed to the four-pillar AF-CARE pathway (Comorbidity management, Avoid stroke, Reduce symptoms by rate/rhythm control, Evaluation/dynamic reassessment), replacing the prior integrated/holistic ABC-style structure, with comorbidity and risk-factor control now placed first. Reason: a patient-centred, adaptive approach that tracks changes in AF and comorbidities over time and reduces recurrence/progression.",
+            "detail_ko": "관리 프레임워크를 4기둥 AF-CARE 경로(동반질환 관리, 뇌졸중 회피, 심박수/리듬 조절로 증상 완화, 평가·역동적 재평가)로 바꾸고, 기존의 통합적 ABC식 구조를 대체하며 동반질환·위험인자 관리를 맨 앞에 두었다. 이유: 시간에 따른 AF·동반질환 변화를 추적하는 환자 중심 적응형 접근으로 재발·진행을 줄이기 위함."
+          },
+          {
+            "topic": "항응고 중 발생한 허혈성 뇌졸중 (신설)",
+            "detail": "A new dedicated section addresses ischaemic stroke occurring despite anticoagulation: perform a thorough work-up, verify adherence/dosing, and consider non-AF stroke mechanisms. Do NOT add antiplatelet therapy, avoid routine DOAC-to-DOAC or DOAC-to-VKA switching, and avoid inappropriate DOAC dose reduction. Reason: added antiplatelets give no proven benefit with more bleeding, and inappropriate dose reduction raises stroke risk without reducing bleeding.",
+            "detail_ko": "항응고 중에도 발생한 허혈성 뇌졸중에 대한 절(節)이 신설됨: 철저한 검사, 복약순응도·용량 확인, AF 외 뇌졸중 기전 고려. 항혈소판제 추가 금지, 관행적 DOAC↔DOAC·DOAC→VKA 전환 지양, 부적절한 DOAC 감량 지양. 이유: 항혈소판제 추가는 이득 없이 출혈만 늘고, 부적절한 감량은 출혈을 줄이지 못한 채 뇌졸중 위험만 높인다."
+          },
+          {
+            "topic": "좌심방이 폐색 (수술 병행)",
+            "detail": "Surgical left atrial appendage exclusion is now recommended as an adjunct to oral anticoagulation during concomitant cardiac surgery (and 'should be considered' with endoscopic/hybrid ablation), while anticoagulation is continued. Reason: LAAOS III showed ~one-third relative reduction in ischaemic stroke/thromboembolism over 3 years with similar safety (77% still on anticoagulation).",
+            "detail_ko": "심장수술 동시 시행 시 좌심방이 외과적 폐색을 경구 항응고의 보조로 '권고'(내시경/하이브리드 절제 시 '고려')하되 항응고는 유지한다. 이유: LAAOS III에서 3년간 허혈성 뇌졸중/혈전색전이 약 1/3 상대 감소, 안전성 유사(77%가 항응고 지속)."
+          },
+          {
+            "topic": "예후 개선 목적의 조기 리듬 조절",
+            "detail": "Rhythm control is now framed as prognosis-improving in selected patients: consider initiating it within 12 months of diagnosis in patients at high stroke risk to reduce cardiovascular death/hospitalization (based on EAST-AFNET 4), and consider ablation in HFrEF presumed due to tachycardia-induced cardiomyopathy. Previously rhythm control was framed mainly for symptom control.",
+            "detail_ko": "선별 환자에서 리듬 조절을 예후 개선 수단으로 새로 규정: 뇌졸중 고위험군은 CV 사망·입원을 줄이기 위해 진단 후 12개월 이내 시작을 고려(EAST-AFNET 4 근거), 빈맥유발성 심근병증으로 추정되는 HFrEF에서는 절제술 고려. 이전에는 리듬 조절을 주로 증상 조절 수단으로 규정했다."
+          },
+          {
+            "topic": "선별검사 및 조기 발견",
+            "detail": "Opportunistic rhythm assessment is recommended for everyone aged ≥65, and prolonged ECG-based screening should be considered for those aged ≥75 or aged ≥65 with additional CHA2DS2-VA risk factors. Guidance on device-detected subclinical AF was also refined (DOAC may be considered in high-stroke/low-bleeding-risk patients, informed by ARTESiA and NOAH-AFNET 6).",
+            "detail_ko": "≥65세 모든 사람에게 기회적 리듬 평가를 권고하고, ≥75세 또는 ≥65세이면서 추가 CHA2DS2-VA 위험인자가 있는 사람에게는 연장 심전도 기반 선별검사를 고려한다. 기기 검출 무증상 AF 지침도 정교화됨(뇌졸중 고위험·출혈 저위험군에서 DOAC 고려, ARTESiA·NOAH-AFNET 6 근거)."
+          }
+        ],
+        "changesUnavailable": false,
+        "augmentedSections": [
+          {
+            "heading_ko": "Europace 'ESC/EACTS AF 지침 10대 신규 핵심' 리뷰 — 근거 시험까지 짚은 전문가 해설",
+            "body_ko": "이 가이드라인을 다룬 2차 리뷰(Europace, euae298)는 10가지 신규 핵심을 근거 시험과 함께 정리한다. ① CHA2DS2-VA의 성별 삭제 근거와 '여성은 독립 유발인자가 아닌 위험 수정인자' 논리, ② 발작성 AF 일차 절제술이 '모든 환자'를 뜻하지 않고 발작이 극히 적은 환자에 확대 적용하지 말 것, ③ 조기 심율동전환 24시간 기준은 RACE 7 ACWAS(자연 전환 69%, 4주 비열등)에 근거, ④ 좌심방이 폐색은 LAAOS III(3년 허혈성 뇌졸중/혈전색전 ~1/3 감소, 77% 항응고 지속)에 근거, ⑤ 예후 개선 리듬 조절은 EAST-AFNET 4에 근거, ⑥ 기기 검출 무증상 AF에서 apixaban은 ARTESiA에서 뇌졸중↓·대출혈↑, NOAH-AFNET 6은 무용성·안전성으로 조기 중단 — 이는 지침 원문이 아니라 저자 해설진의 맥락 설명이다.",
+            "sourceLabel": "Europace — Spotlight on the 2024 ESC/EACTS AF guidelines: 10 novel key aspects (PMC11666470)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470/"
+          },
+          {
+            "heading_ko": "ACC 'Key Points' 요약 — 미국심장학회가 재정리한 임상 실무 포인트",
+            "body_ko": "미국심장학회(ACC)의 'Ten Points to Remember' 요약은 이 ESC 지침을 임상 실무 중심으로 재정리한 2차 자료다. AF-CARE 4기둥, 동반질환 구체 목표(≥10% 체중 감량, 알코올 ≤3표준잔/≤30 g per week, 150–300분/주 중강도 또는 75–150분/주 고강도 운동, AF 동반 HF에 EF 무관 SGLT2 억제제, 당뇨에 metformin/SGLT2i 고려), CHA2DS2-VA 임계값(≥2 권고, 1 고려), 비후성 심근병증·심장 아밀로이드증은 점수 무관 항응고, HAS-BLED ≥3은 고출혈위험으로 더 잦은 재평가, 절제술 후 ≥2개월 항응고 지속 등을 정리한다. 이 페이지는 권고 등급(Class)·근거수준(LOE)과 구체적 심박수 목표 수치는 제공하지 않는다고 명시한다.",
+            "sourceLabel": "ACC — 2024 ESC Guidelines for Management of Atrial Fibrillation: Key Points",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/17/04/05/2024-ESC-guidelines-for-af-esc-2024"
+          }
+        ],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "At the bedside, re-score every AF patient with sex-neutral CHA2DS2-VA (anticoagulate at ≥2, consider at 1) and default to a DOAC unless there is a mechanical valve or moderate-to-severe mitral stenosis; do not add aspirin/antiplatelet for stroke prevention and do not under-dose DOACs. For acute AF <24 h (not the old 48 h) in a stable patient without adequate prior anticoagulation, early cardioversion is reasonable — but a monitored wait-and-see strategy for spontaneous conversion is now an accepted alternative. Treat the whole patient: drive blood pressure, weight (≥10% loss), alcohol (≤3 drinks/week), OSA, and glycemia, and use SGLT2 inhibitors in HF regardless of EF. Refer suitable paroxysmal-AF patients for early catheter ablation (now first-line) and continue anticoagulation ≥2 months post-ablation regardless of score.",
+        "practiceImpact_ko": "침상에서 모든 AF 환자를 성중립 CHA2DS2-VA로 재채점하고(≥2 항응고, 1 고려) 기계판막·중등도 이상 승모판협착이 아니면 DOAC를 기본으로 한다. 뇌졸중 예방 목적의 아스피린/항혈소판제 추가를 하지 말고 DOAC를 임의 감량하지 않는다. 충분한 사전 항응고가 없는 안정 환자의 급성 AF는 (옛 48시간이 아닌) 24시간 미만이면 조기 심율동전환이 합리적이나, 자연 전환을 모니터링하며 기다리는 wait-and-see 전략도 이제 허용되는 대안이다. 환자를 통째로 치료하라: 혈압·체중(≥10% 감량)·알코올(주당 ≤3잔)·OSA·혈당을 조절하고 EF와 무관하게 심부전에 SGLT2 억제제를 쓴다. 적합한 발작성 AF 환자는 조기 카테터 절제술(이제 일차)로 의뢰하고, 절제술 후에는 점수와 무관하게 ≥2개월 항응고를 지속한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 39674741",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39674741/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1053/j.jvca.2024.11.020",
+            "url": "https://doi.org/10.1053/j.jvca.2024.11.020"
+          },
+          {
+            "label": "웹 — ACC — 2024 ESC Guidelines for Management of Atrial Fibrillation: Key Points",
+            "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/17/04/05/2024-ESC-guidelines-for-af-esc-2024"
+          },
+          {
+            "label": "웹 — Europace — Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects (PMC11666470)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470/"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-17"
     }
   ],
   "rejected": [
@@ -73677,7 +73789,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -73739,7 +73851,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -73897,7 +74009,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -74051,7 +74163,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -74078,7 +74190,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "BACKGROUND: Non-invasive ventilation (NIV) is recommended for exacerbations of chronic obstructive pulmonary disease (ECOPD) complicated by respiratory acidosis, yet real-world adherence remains uncertain. We evaluated adherence to ERS/ATS recommendations, patterns of non-adherence, and their association with short-term outcomes.\nMETHODS: In this prospective multicenter cohort study, consecutive patients with ECOPD-related acute hypoxemic-hypercapnic respiratory failure were enrolled across nine Italian hospitals and classified as guideline-adherent, NIV underuse, or NIV overuse according to ERS/ATS pH-based recommendations. The primary objective was to assess adherence to recommendations; the association between adherence patterns and the composite outcome of in-hospital death or endotracheal intubation was a secondary objective.\nRESULTS: Among 456 patients, 315 (69%) were guideline-adherent, 60 (13%) had NIV underuse, and 81 (18%) had NIV overuse. Underuse occurred predominantly in patients with mild respiratory acidosis receiving alternative respiratory support, mainly high-flow nasal cannula (HFNC), whereas overuse occurred primarily in hypercapnic patients without respiratory acidosis. The composite clinical outcome occurred in 48 patients (11%) and did not differ across adherence groups. After adjustment, neither NIV underuse (odds ratio [OR] 0.85, 95% confidence interval [CI] 0.33-2.20) nor overuse (OR 0.54, 95% CI 0.20-1.46) was associated with the composite clinical outcome, whereas higher Simplified Acute Physiology Score (SAPS) II was independently associated with it (OR 1.05, 95% CI 1.02-1.08).\nCONCLUSIONS: Deviations from ERS/ATS recommendations followed distinct clinical patterns and were not independently associated with the composite clinical outcome. Overall illness severity was consistently associated with adverse outcomes, highlighting the complexity of implementing NIV recommendations in routine clinical practice.",
       "meshTerms": [],
       "keywords": [
@@ -74112,7 +74224,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -74144,7 +74256,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "Applying the Choosing Wisely® methodology, a task force mandated by the Ventilation and Oxygen-therapy group (GAVO2) of the French Pulmonary Society (SPLF) was commissioned to draw up a series of expert recommendations on practical aspects of long-term non-invasive ventilation (NIV). These guidelines are annually updated. Several themes were taken up, notably including NIV configuration, efficacy and tolerance. For each topic, the experts reviewed recent data in the literature. Based on these data and on their own clinical experience, the experts developed a comprehensive analysis of recent insights, and went on to write out practical tips, which have been grouped together in a series of three articles, of which the first is dedicated to the monitoring of non-invasive ventilation.",
       "meshTerms": [],
       "keywords": [
@@ -74178,7 +74290,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -74211,7 +74323,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "discoveredAt": "2026-12-17T01:55:12.356Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -74283,9 +74395,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261216_183352:guideline:2026-12-16",
+    "runId": "trend_review_20261217_105245:guideline:2026-12-17",
     "outcome": "published",
-    "publishedId": "pmid:43191224",
+    "publishedId": "pmid:39674741",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -74310,15 +74422,15 @@
             "error": null
           }
         ],
-        "mergedTotal": 154,
+        "mergedTotal": 152,
         "overlapCount": 2,
         "ptOnlyCount": 3,
         "expandedOnlyCount": 6,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan-Mar 01",
         "window": {
-          "minDate": "2026/11/16",
-          "maxDate": "2026/12/16"
+          "minDate": "2026/11/17",
+          "maxDate": "2026/12/17"
         },
         "retmax": 60,
         "topics": [
@@ -74326,7 +74438,7 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 71,
+            "totalFound": 69,
             "idsFetched": 60,
             "truncated": true,
             "error": null
@@ -74344,8 +74456,8 @@
             "id": "pubmed-topic:resp_airway",
             "label": "호흡·기도·기계환기",
             "succeeded": true,
-            "totalFound": 20,
-            "idsFetched": 20,
+            "totalFound": 19,
+            "idsFetched": 19,
             "truncated": false,
             "error": null
           },
@@ -74353,8 +74465,8 @@
             "id": "pubmed-topic:infection",
             "label": "감염 (비패혈증 국소)",
             "succeeded": true,
-            "totalFound": 20,
-            "idsFetched": 20,
+            "totalFound": 21,
+            "idsFetched": 21,
             "truncated": false,
             "error": null
           },
@@ -74380,8 +74492,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 10,
-            "idsFetched": 10,
+            "totalFound": 9,
+            "idsFetched": 9,
             "truncated": false,
             "error": null
           },
@@ -74398,8 +74510,8 @@
             "id": "pubmed-topic:critical_care_practice",
             "label": "중환자 진료 실무",
             "succeeded": true,
-            "totalFound": 13,
-            "idsFetched": 13,
+            "totalFound": 12,
+            "idsFetched": 12,
             "truncated": false,
             "error": null
           },
@@ -74422,7 +74534,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 143,
+        "topicOnlyCount": 141,
         "ptPmids": [
           "43171626",
           "43044046",
@@ -74433,9 +74545,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 154,
-          "enriched": 154,
-          "withAbstract": 124,
+          "requested": 152,
+          "enriched": 152,
+          "withAbstract": 121,
           "error": null
         }
       },
@@ -74488,10 +74600,8 @@
       ],
       "collectionError": null,
       "fit": {
-        "scored": 2,
-        "batches": 1,
-        "failed": 0,
-        "error": null
+        "skipped": "nothing-unscored",
+        "scored": 0
       },
       "scopeExclusions": [
         {
@@ -74692,13 +74802,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43038200",
-          "title": "Guideline-directed discharge medication patterns and post-discharge outcomes in older patients with acute coronary syndrome and multivessel coronary disease: A real-world observational study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "43015148",
           "title": "2026 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
           "region": null,
@@ -74797,6 +74900,20 @@
         },
         {
           "stage": "region",
+          "pmid": "42536409",
+          "title": "Transcutaneous overdrive pacing in refractory polymorphic ventricular tachycardia: bridging the gap between guidelines and prehospital practice.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42501312",
+          "title": "Differences between men and women in guideline-directed medical therapy implementation, tolerability, and outcomes in heart failure with reduced ejection fraction.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "43192120",
           "title": "What constitutes a low-resource setting in the 2026 Surviving Sepsis Campaign guidelines?",
           "region": null,
@@ -74888,13 +75005,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43036120",
-          "title": "Indoor Air Quality Management for Patients with COPD and IPF: Practical Recommendations Based on Current Standards and Evidence.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "43020642",
           "title": "New era in interstitial lung disease associated with connective tissue disease (CTD-ILD): from guidelines to emerging therapies.",
           "region": null,
@@ -74918,6 +75028,13 @@
           "stage": "region",
           "pmid": "42536117",
           "title": "Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43195255",
+          "title": "Adherence to antibiotic stewardship team recommendations and clinical outcomes in a tertiary hospital in West Africa: an observational study.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -75064,7 +75181,7 @@
         {
           "stage": "region",
           "pmid": "43077345",
-          "title": "Secondary adrenal insufficiency prevalence in patients with euvolaemic hyponatraemia - analysis of a randomized controlled, parallel-group trial (standard care versus guideline based).",
+          "title": "Secondary adrenal insufficiency prevalence in patients with euvolaemic hyponatraemia: analysis of a randomized controlled, parallel-group trial (standard care versus guideline based).",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -75135,13 +75252,6 @@
           "stage": "region",
           "pmid": "43057642",
           "title": "International Expert Consensus Statement on Contemporary Prevention and Management of Postoperative Delirium in Cardiac Surgery.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43053654",
-          "title": "Safe Administration of Minimal-to-Moderate Procedural Sedation and Analgesia: Practical Recommendations From the Taiwan Society of Anesthesiologists.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -75225,19 +75335,19 @@
         }
       ],
       "decisions": {
-        "queued": 188,
-        "needsReview": 480,
+        "queued": 186,
+        "needsReview": 481,
         "rejected": 140,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:43191224",
+        "candidateId": "pmid:39674741",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-16T09:37:50.167Z",
+  "updatedAt": "2026-12-17T01:58:17.392Z",
   "configVersion": "guideline-v2"
 }

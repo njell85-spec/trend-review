@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42904879",
-      "title": "Music Therapy During Weaning From Invasive Mechanical Ventilation in the ICU: A Randomized Controlled Trial.",
-      "journal": "Critical care medicine",
-      "score": 8.5,
-      "topic": "resp_airway",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.539200000000001,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42895015",
       "title": "ICare-FASTER (Improving Care by Faster Risk Stratification Through Use of High-Sensitivity Point-of-Care Troponin in Patients Presenting With Possible Acute Coronary Syndrome in the Emergency Department): A Stepped-Wedge Cluster-Randomized Trial.",
       "journal": "Circulation",
@@ -1239,6 +1224,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-16"
+    },
+    {
+      "pmid": "42904879",
+      "title": "Music Therapy During Weaning From Invasive Mechanical Ventilation in the ICU: A Randomized Controlled Trial.",
+      "journal": "Critical care medicine",
+      "score": 8.5,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.539200000000001,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-17"
     }
   ],
   "rejected": [
@@ -1254,9 +1255,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "outcome": "published",
-    "publishedId": "42878628"
+    "publishedId": "42904879"
   },
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
