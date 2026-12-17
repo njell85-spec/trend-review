@@ -7053,6 +7053,90 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-17",
+      "pmid": "42904879",
+      "title": "Music Therapy During Weaning From Invasive Mechanical Ventilation in the ICU: A Randomized Controlled Trial.",
+      "title_ko": "중환자실에서 침습적 기계환기 이탈(weaning) 중 음악치료: 무작위 대조 시험",
+      "journal": "Critical care medicine",
+      "doi": "10.1097/CCM.0000000000007372",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "최소 48시간 이상 기계환기를 받고 invasive mechanical ventilation(IMV) 이탈 과정에 있는 성인 중환자에서, 표준치료에 매일 개별화된 음악치료를 추가하면 weaning 기간이 단축되고 2차 결과(초조/진정, 진통제 사용, 통증, 섬망, 지각된 스트레스, IMV/ICU 재원기간, 기관절개율)가 개선되는가?",
+      "pico": {
+        "population": "[Spain] Adult critically ill patients (n = 100), aged 18–80 years, admitted to a general ICU who received invasive mechanical ventilation (IMV) for at least 48 hours and for whom a decision to start weaning had been made.",
+        "intervention": "The music therapy group (MG) received daily, individualized music therapy sessions averaging 25 minutes, based on patient needs and musical preferences, which included music relaxation, music listening, and clinical improvisation, in addition to standard care.",
+        "comparison": "Control group receiving standard care during weaning without music therapy.",
+        "outcome": "Primary outcome — weaning duration: no significant difference between groups (p = 0.97)."
+      },
+      "pico_ko": {
+        "population": "[스페인] 일반 ICU에 입원하여 최소 48시간 이상 invasive mechanical ventilation(IMV)을 받았고 weaning 시작이 결정된 18–80세 성인 중환자 100명(n = 100).",
+        "intervention": "음악치료군(MG)은 표준치료에 더하여, 환자의 필요와 음악적 선호에 기반한 매일 개별화된 음악치료 세션(평균 25분)을 받았으며, 여기에는 music relaxation, music listening, clinical improvisation이 포함되었다.",
+        "comparison": "weaning 동안 음악치료 없이 표준치료만 받은 대조군.",
+        "outcome": "1차 결과 — weaning 기간: 군간 유의한 차이 없음(p = 0.97)."
+      },
+      "keyFindings": [
+        "The primary outcome, weaning duration, did not differ between the music therapy and control groups (p = 0.97) in this 100-patient RCT.",
+        "Music therapy significantly improved RASS agitation/sedation on days 1 and 3 (p = 0.048, 0.005, 0.024), reduced the proportion requiring propofol (p = 0.028), and reduced tracheostomy rate (14%; p = 0.025).",
+        "Total IMV duration, ICU stay (p = 0.206 and 0.203), PSS-14 stress (p = 0.24), pain (VAS), and physiologic parameters (HR, RR, BP, oxygenation) showed no significant between/within-group differences."
+      ],
+      "keyFindings_ko": [
+        "100명 규모 RCT에서 1차 결과인 weaning 기간은 음악치료군과 대조군 간 차이가 없었다(p = 0.97).",
+        "음악치료는 1일째·3일째 RASS 초조/진정을 유의하게 개선했고(p = 0.048, 0.005, 0.024), propofol 필요 비율을 낮췄으며(p = 0.028), 기관절개율을 감소시켰다(14%; p = 0.025).",
+        "총 IMV 기간, ICU 재원기간(p = 0.206, 0.203), PSS-14 스트레스(p = 0.24), 통증(VAS), 생리학적 지표(HR, RR, BP, 산소화)는 군간/전후 유의한 차이가 없었다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42904879",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42904879/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1097/CCM.0000000000007372",
+          "url": "https://doi.org/10.1097/CCM.0000000000007372"
+        },
+        {
+          "label": "웹 — PubMed (NCBI eutils efetch, PMID 42904879)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42904879&rettype=abstract&retmode=text"
+        },
+        {
+          "label": "웹 — PubMed abstract page (PMID 42904879)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42904879/"
+        },
+        {
+          "label": "웹 — ClinicalTrials.gov registry NCT04602182 (API v2)",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04602182"
+        },
+        {
+          "label": "웹 — Critical Care Medicine, December 2026, Vol 54 Issue 12 (TOC)",
+          "url": "https://journals.lww.com/ccmjournal/toc/2026/12000"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed (NCBI eutils efetch, PMID 42904879)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42904879&rettype=abstract&retmode=text",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "PubMed abstract page (PMID 42904879)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42904879/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "ClinicalTrials.gov registry NCT04602182 (API v2)",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04602182",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Critical Care Medicine, December 2026, Vol 54 Issue 12 (TOC)",
+          "url": "https://journals.lww.com/ccmjournal/toc/2026/12000",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -7163,7 +7247,8 @@
         "42955320",
         "42492622",
         "43001740",
-        "42878628"
+        "42878628",
+        "42904879"
       ]
     },
     "fulltextLen": {
@@ -7171,7 +7256,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 272051
+      "2026-12": 403037
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
