@@ -3216,23 +3216,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "40608084",
-      "title": "Thrombotic thrombocytopenic purpura: early diagnosis and effective treatment in 2025.",
-      "journal": "Intensive Care Med",
-      "score": 2.6,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "TTP 조기진단·치료 2025—중환자 응급 핵심",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "40618768",
       "title": "A decade later, what have we learned from the Zika epidemic in children with intrauterine exposure?",
       "journal": "Lancet",
@@ -18053,6 +18036,134 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "40608084",
+      "title": "Thrombotic thrombocytopenic purpura: early diagnosis and effective treatment in 2025.",
+      "journal": "Intensive Care Med",
+      "score": 2.6,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "TTP 조기진단·치료 2025—중환자 응급 핵심",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-18",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "40608084",
+          "title": "Thrombotic thrombocytopenic purpura: early diagnosis and effective treatment in 2025.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2025-7-3",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40608084/",
+          "doi": "10.1007/s00134-025-07981-3"
+        },
+        "title_ko": "혈전성 혈소판감소성 자반증(TTP): 2025년 시점의 조기 진단과 효과적 치료",
+        "scope_ko": "TTP 발견 100주년을 기념하여 유럽중환자의학회(ESICM)가 기획한 교육용 종설로, 이 질환의 역사·병태생리·진단·치료를 통합 정리한다. 특히 ADAMTS13 결핍이라는 핵심 기전과 치료적 혈장교환(TPE)·caplacizumab·재조합 ADAMTS13 등 표적치료의 발전을 중환자의학 관점에서 조망한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "100주년 기념과 ESICM 교육 이니셔티브",
+            "body_ko": "2024년은 TTP가 처음 기술된 지 100주년이 되는 해로, 이 드물고 생명을 위협하는 질환에 대한 이해와 치료에서 중요한 이정표가 되는 시점이다. 이를 기념하여 유럽중환자의학회(ESICM)는 TTP의 역사·병태생리·진단·치료에 걸친 핵심 지식을 집약하고 전파하기 위한 교육 이니셔티브를 시작하였다. 본 논문은 TTP를 '거의 예외 없이 치명적이던 질환'에서 '생존율 95%를 넘는 질환'으로 바꾸어 놓은 진보들을 정리한다. 1924년 Eli Moschcowitz의 최초 기술에서 오늘날의 정교한 치료 선택지에 이르기까지의 여정은 임상가·기초과학자·산업계 협력자들의 결정적 기여를 보여준다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "병태생리 — ADAMTS13 결핍이 핵심",
+            "body_ko": "TTP의 병태생리에서 중심을 차지하는 것은 혈장 단백분해효소인 ADAMTS13의 결핍이다. 이 결핍은 두 가지 경로로 발생한다. 하나는 면역성 TTP(iTTP)에서처럼 자가항체에 의한 것이고, 다른 하나는 선천성 TTP(cTTP)에서처럼 ADAMTS13 유전자의 변이에 의한 것이다. ADAMTS13과 그 결핍의 발견은 진단과 감별진단의 돌파구를 열었고, 표적치료 개발로 이어졌다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "진단 과제와 치료적 진보",
+            "body_ko": "본 종설은 TTP를 포괄적으로 정리하면서 진단상의 난제, 치료의 발전, 그리고 향후 전망에 초점을 둔다. ADAMTS13 발견에서 비롯된 표적치료에는 치료적 혈장교환(therapeutic plasma exchange, TPE), caplacizumab(항-VWF 나노바디), 그리고 재조합 ADAMTS13이 포함된다. (초록에서 저자들은 세부 수치·용량·역치를 제시하지 않았다. 전문은 유료 접근이어서 본 번역에서 확보하지 못하였다 — 아래 '보강' 절들은 이 논문 본문이 아니라 동일 주제의 권위 있는 2차 자료에서 가져온 것이다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결론 — 성과에 대한 헌정과 향후 전망",
+            "body_ko": "이 종설은 지난 100년간 TTP에 대한 우리의 이해를 형성해 온 협력적 노력에 대한 헌정의 의미도 담고 있다. 인식을 높이고 모범 진료를 공유함으로써, 이 교육 이니셔티브는 TTP 환자의 예후를 한층 더 개선하고 이 분야의 지속적 진보를 촉진하는 것을 목표로 한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 진단 역치와 PLASMIC 점수",
+            "body_ko": "중증 ADAMTS13 결핍은 활성도 10% 미만(<10 IU/dL)으로 정의되며, iTTP 확진에는 억제성 항-ADAMTS13 자가항체 검출이 함께 요구된다. 사전확률 추정에는 PLASMIC 점수가 쓰이는데, 각 1점씩으로 ① 혈소판 <30×10⁹/L, ② 크레아티닌 <2.0 mg/dL, ③ 용혈 소견, ④ 지난 1년 내 활동성 암 없음, ⑤ 장기이식 병력 없음, ⑥ INR <1.5, ⑦ MCV <90 fL을 평가한다. ADAMTS13 <10%일 위험은 0–4점이면 낮음(0–4%), 5점이면 중간(5–24%), 6–7점이면 높음(62–82%)이다. 다만 이 점수는 특이도와 양성예측도가 낮아 TTP를 배제하는 데에는 유용해도 단독으로 확진할 수는 없다. 의심되는 모든 환자에서 ADAMTS13 활성도·억제인자 검사가 적절하며, 임상상이 부합하면 결과를 기다리지 말고 치료를 시작한다.\n— 보강 출처: Immune TTP review (PMC11232686) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/)",
+            "origin": "augmented",
+            "sourceLabel": "Immune TTP review (PMC11232686)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/"
+          },
+          {
+            "heading_ko": "[웹 보강] 급성기 치료 — 혈장교환과 스테로이드",
+            "body_ko": "치료적 혈장교환(PEX/TPE)은 추정 진단 후 6시간 이내에 시작하며 ADAMTS13 결과를 기다리지 않는다. 통상 용량은 1일 40 mL/kg이고, 중증에서는 60 mL/kg로 늘리거나 시행 빈도를 높인다. 혈소판이 ≥150×10⁹/L로 지속되고 LDH가 정상 상한의 1.5배 미만이며 새로운 허혈성 장기손상이 없을 때 PEX를 중단한다. 스테로이드는 고용량 methylprednisolone(10 mg/kg/일 3일 → 이후 2.5 mg/kg/일) 요법이 표준 용량 대비 관해율 76.6% 대 46.6%를 보였다. 치료하지 않으면 사망률이 약 90%이나, 적절히 치료하면 약 10–15%로 떨어진다.\n— 보강 출처: Immune TTP review (PMC11232686) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/)",
+            "origin": "augmented",
+            "sourceLabel": "Immune TTP review (PMC11232686)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/"
+          },
+          {
+            "heading_ko": "[웹 보강] Caplacizumab(항-VWF 나노바디)",
+            "body_ko": "Caplacizumab은 초거대 VWF 다합체와 혈소판의 상호작용을 차단하는 항-VWF 나노바디다. 용법은 진단 시 10 mg IV, 이후 각 PEX 종료 후 10 mg SC, 그 뒤 ADAMTS13 활성도가 10–20 IU/dL를 넘을 때까지 매일 SC로 투여한다. 통합 임상시험 자료에서 사망 0 대 4건, 불응성 질환 0 대 8건(위약 대비)으로 나타났고 PEX 일수가 약 33% 감소했다(5.0 대 7.5일). 다만 등록시험에서 재발은 caplacizumab군에서 더 많았고(14 대 0), 대부분 중단 후 10일 이내에 ADAMTS13 <10 IU/dL로 지속되던 환자에서 발생했다. 중단 기준의 한 제안은 ADAMTS13 >20 IU/dL가 최소 2주 연속 유지되는 경우이며, 독일 시판후 자료에서는 >10 IU/dL에서 중단했을 때 재발이 없었다. 가장 흔한 이상반응은 경도–중등도의 점막피부 출혈이다.\n— 보강 출처: Immune TTP review (PMC11232686) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/)",
+            "origin": "augmented",
+            "sourceLabel": "Immune TTP review (PMC11232686)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/"
+          },
+          {
+            "heading_ko": "[웹 보강] Rituximab과 선제적(pre-emptive) 치료",
+            "body_ko": "Rituximab 표준 용량은 375 mg/m²를 주 1회 4회이며, PEX 병용 중에는 간격을 3–4일로 단축한다. 영국 전향 연구에서 3일 이내 일차 rituximab 투여 시 재발률이 약 10%로, 역사적 대조군의 50% 초과에 비해 낮았다. PEX·스테로이드·rituximab에 caplacizumab을 더한 4제 요법에서는 악화가 3.4% 대 44%로 줄었고 ADAMTS13 >20 IU/dL 도달까지 평균 28일 대 48일이었다. ISTH 지침은 동반 자가면역질환이 있는 환자 등 선택된 경우에만 일차 rituximab을 권고한다. 선제적 사용은 관해 중 ADAMTS13이 <20 IU/dL로 떨어질 때 고려하며, 스테로이드 3주 이상 후에도 <10 IU/dL이면 반응 불충분을 시사한다. 완전관해 후 재발률은 30–50%이고, 관해 중 ADAMTS13이 지속적으로 검출되지 않으면(<10 IU/dL) 7년 누적 재발 74%와 연관되었다. ADAMTS13 추적은 처음 3개월간 매월, 첫 해에는 3개월마다, 이후 6–12개월마다가 권장된다.\n— 보강 출처: Immune TTP review (PMC11232686) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/)",
+            "origin": "augmented",
+            "sourceLabel": "Immune TTP review (PMC11232686)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/"
+          },
+          {
+            "heading_ko": "[웹 보강] 혈전증 위험과 항혈전요법의 딜레마",
+            "body_ko": "iTTP에서 혈전색전 위험은 남아 있어 VTE 발생률이 3.8–13%로 보고되며 대부분 혈소판 정상화 이후에 발생한다. 실제 진료 자료에서 caplacizumab이 VTE 위험을 뚜렷이 낮추지는 못했다. Caplacizumab에 항혈소판제나 항응고제를 병용하면 출혈 위험이 증가하므로, 강한 적응증이 없는 한 병용은 권장되지 않고 병용 시 면밀한 감시가 필요하다. 혈소판 <50×10⁹/L인 경우에는 사례별로 판단한다. 재조합 ADAMTS13(BAX930/SHP655/TAK755)은 급성 후천성 TTP를 대상으로 임상 2상(NCT03922308)에서 연구 중이다.\n— 보강 출처: Immune TTP review (PMC11232686) (https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/)",
+            "origin": "augmented",
+            "sourceLabel": "Immune TTP review (PMC11232686)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "fd0853a7251f178f076288eb8b4f6b4e9946e64a7b0efa1a256225103fd8024f",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-18T01:04:50.709Z",
+          "resultFingerprint": "5073efc5cd3ba38744a32b6a8e8ec469d57b45c9182261717b50bb7d1012b49a",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 3,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "침상에서의 핵심은 '조기 의심 → 즉시 PEX + 스테로이드'이며, ADAMTS13 결과를 기다리느라 치료를 미루지 않는 것이다. 설명되지 않는 혈소판감소와 말초도말의 분열적혈구(용혈 동반)를 보면 TTP를 추정 진단하고, PLASMIC 점수로 사전확률을 가늠하되 확진은 ADAMTS13 <10% + 자가항체로 한다. iTTP에서는 caplacizumab과 조기 rituximab이 관해를 앞당기고 악화·재발을 줄이지만, caplacizumab은 출혈 위험이 있어 항혈전제 병용은 신중해야 한다. (이상은 본 논문 초록의 범위를 넘어서는 세부로, 동일 주제의 2차 자료에 근거한 보강임을 유의한다.)",
+        "sources": [
+          {
+            "label": "PubMed — PMID 40608084",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40608084/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-025-07981-3",
+            "url": "https://doi.org/10.1007/s00134-025-07981-3"
+          },
+          {
+            "label": "웹 — Springer / Intensive Care Medicine — article landing page (paywalled, abstract only)",
+            "url": "https://link.springer.com/10.1007/s00134-025-07981-3"
+          },
+          {
+            "label": "웹 — Europe PMC REST (core) — confirms not open access, no PMC id",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00134-025-07981-3&resultType=core&format=json"
+          },
+          {
+            "label": "웹 — Immune TTP review (free full text, PMC11232686)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11232686/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18110,9 +18221,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "outcome": "published",
-    "publishedId": "42377460"
+    "publishedId": "40608084"
   },
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-18"
 }

@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42895015",
-      "title": "ICare-FASTER (Improving Care by Faster Risk Stratification Through Use of High-Sensitivity Point-of-Care Troponin in Patients Presenting With Possible Acute Coronary Syndrome in the Emergency Department): A Stepped-Wedge Cluster-Randomized Trial.",
-      "journal": "Circulation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.460000000000001,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42492623",
       "title": "Associations between pulsed oxygen saturation during out-of-hospital cardiopulmonary resuscitation, cardiopulmonary resuscitation quality and return of spontaneous circulation.",
       "journal": "Resuscitation",
@@ -1240,6 +1225,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "pmid": "42895015",
+      "title": "ICare-FASTER (Improving Care by Faster Risk Stratification Through Use of High-Sensitivity Point-of-Care Troponin in Patients Presenting With Possible Acute Coronary Syndrome in the Emergency Department): A Stepped-Wedge Cluster-Randomized Trial.",
+      "journal": "Circulation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.460000000000001,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-18"
     }
   ],
   "rejected": [
@@ -1255,9 +1256,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "outcome": "published",
-    "publishedId": "42904879"
+    "publishedId": "42895015"
   },
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-18"
 }
