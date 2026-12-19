@@ -7184,6 +7184,63 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-19",
+      "pmid": "42492623",
+      "title": "Associations between pulsed oxygen saturation during out-of-hospital cardiopulmonary resuscitation, cardiopulmonary resuscitation quality and return of spontaneous circulation.",
+      "title_ko": "병원 밖 심폐소생술 중 맥박 산소포화도(SpO2)와 심폐소생술 질, 자발순환회복(ROSC) 간의 연관성",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111215",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "병원 밖 심정지(OHCA) 소생 중 성인에서 event-average 맥박 산소포화도(SpO2)가 높을수록 지속적 자발순환회복(sustained ROSC) 및 기타 생존 결과의 가능성이 높아지는지, 그리고 cycle-average SpO2가 심폐소생술(CPR) 질과 연관되는지 평가한다.",
+      "pico": {
+        "population": "[Country NR] 98 index OHCA with mean age of 62.1 years, 32% female, 9.2% shockable rhythm, undergoing out-of-hospital cardiopulmonary resuscitation",
+        "intervention": "Event-average SpO2, defined as the average of all recorded SpO2 values during the resuscitation event (and cycle-average SpO2, the mean SpO2 within each two-minute CPR cycle); median event-average SpO2 was 55.0 (Q1, Q3: 38.8, 72.3), with an optimal ROC cut point at 71.0",
+        "comparison": "Lower event-average SpO2 (events without sustained ROSC had event-level average SpO2 of 48.0 [34.9, 65.4] versus 72.3 [57.0, 82.9] in those with sustained ROSC)",
+        "outcome": "Sustained ROSC: ROC area under the curve of SpO2 as a predictor was 0.77 (95% CI, 0.68-0.86), optimal cut point 71.0 (sensitivity 58, specificity 0.85); after adjusting for confounders, SpO2 was associated with higher probability of sustained ROSC (adjusted odds ratio 1.05 [95% CI, 1.02-1.08]; P < 0.001)"
+      },
+      "pico_ko": {
+        "population": "[국가 미기재] 평균 연령 62.1세, 여성 32%, shockable rhythm 9.2%인 병원 밖 심폐소생술을 받은 index OHCA 98건",
+        "intervention": "Event-average SpO2(소생 이벤트 동안 기록된 모든 SpO2 값의 평균) 및 cycle-average SpO2(2분 CPR 주기마다의 평균 SpO2); event-average SpO2 중앙값은 55.0 (Q1, Q3: 38.8, 72.3)이었고 ROC 최적 절단점은 71.0",
+        "comparison": "더 낮은 event-average SpO2 (sustained ROSC가 없었던 이벤트의 event-level 평균 SpO2는 48.0 [34.9, 65.4]로, ROSC가 있었던 72.3 [57.0, 82.9]보다 낮음)",
+        "outcome": "Sustained ROSC: SpO2의 예측 ROC AUC는 0.77 (95% CI, 0.68-0.86), 최적 절단점 71.0 (민감도 58, 특이도 0.85); 교란변수 보정 후 SpO2는 sustained ROSC 가능성 증가와 연관 (adjusted odds ratio 1.05 [95% CI, 1.02-1.08]; P < 0.001)"
+      },
+      "keyFindings": [
+        "Events with sustained ROSC had a higher event-average SpO2 than those without (72.3 [57.0, 82.9] vs 48.0 [34.9, 65.4]; P < 0.001); AUROC for predicting sustained ROSC was 0.77 (95% CI, 0.68-0.86) with an optimal cut point of 71.0 (sensitivity 58, specificity 0.85).",
+        "After adjustment, higher event-average SpO2 was associated with sustained ROSC (adjusted OR 1.05 [95% CI, 1.02-1.08]; P < 0.001) and with survival to hospital admission (adjusted OR 1.03 [95% CI, 1.01-1.05]; P = 0.005).",
+        "Event-average SpO2 was NOT associated with neurologically intact survival (adjusted OR 1.00 [95% CI, 0.96-1.05]; P = 0.79), and higher cycle-average SpO2 was not associated with better chest compression metrics."
+      ],
+      "keyFindings_ko": [
+        "sustained ROSC가 있었던 이벤트의 event-average SpO2가 그렇지 않은 경우보다 높았고(72.3 [57.0, 82.9] vs 48.0 [34.9, 65.4]; P < 0.001), sustained ROSC 예측 AUROC는 0.77 (95% CI, 0.68-0.86), 최적 절단점 71.0 (민감도 58, 특이도 0.85)이었다.",
+        "보정 후 높은 event-average SpO2는 sustained ROSC(adjusted OR 1.05 [95% CI, 1.02-1.08]; P < 0.001) 및 병원 입원까지의 생존(adjusted OR 1.03 [95% CI, 1.01-1.05]; P = 0.005)과 연관되었다.",
+        "event-average SpO2는 신경학적으로 온전한 생존과는 연관이 없었고(adjusted OR 1.00 [95% CI, 0.96-1.05]; P = 0.79), 높은 cycle-average SpO2도 더 나은 가슴압박 지표와 연관되지 않았다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42492623",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42492623/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111215",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111215"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42492623)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42492623/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42492623)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42492623/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -7296,7 +7353,8 @@
         "43001740",
         "42878628",
         "42904879",
-        "42895015"
+        "42895015",
+        "42492623"
       ]
     },
     "fulltextLen": {
@@ -7304,7 +7362,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 674184
+      "2026-12": 1196368
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
