@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42492623",
-      "title": "Associations between pulsed oxygen saturation during out-of-hospital cardiopulmonary resuscitation, cardiopulmonary resuscitation quality and return of spontaneous circulation.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.45,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42378681",
       "title": "Modeling the Cost-Effectiveness of Incorporating Extracorporeal Cardiopulmonary Resuscitation Strategy in Out-of-Hospital Cardiac Arrest Patients.",
       "journal": "Critical care medicine",
@@ -1241,6 +1226,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-18"
+    },
+    {
+      "pmid": "42492623",
+      "title": "Associations between pulsed oxygen saturation during out-of-hospital cardiopulmonary resuscitation, cardiopulmonary resuscitation quality and return of spontaneous circulation.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-19"
     }
   ],
   "rejected": [
@@ -1256,9 +1257,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "outcome": "published",
-    "publishedId": "42895015"
+    "publishedId": "42492623"
   },
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-19"
 }
