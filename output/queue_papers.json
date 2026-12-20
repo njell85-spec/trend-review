@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42378681",
-      "title": "Modeling the Cost-Effectiveness of Incorporating Extracorporeal Cardiopulmonary Resuscitation Strategy in Out-of-Hospital Cardiac Arrest Patients.",
-      "journal": "Critical care medicine",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.45,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42379417",
       "title": "Pre-hospital neurological risk stratification at return of spontaneous circulation (ROSC) after out-of-hospital cardiac arrest - the Pre-MIRACLE score.",
       "journal": "Resuscitation",
@@ -1242,6 +1227,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-19"
+    },
+    {
+      "pmid": "42378681",
+      "title": "Modeling the Cost-Effectiveness of Incorporating Extracorporeal Cardiopulmonary Resuscitation Strategy in Out-of-Hospital Cardiac Arrest Patients.",
+      "journal": "Critical care medicine",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-20"
     }
   ],
   "rejected": [
@@ -1257,9 +1258,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "outcome": "published",
-    "publishedId": "42492623"
+    "publishedId": "42378681"
   },
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-20"
 }

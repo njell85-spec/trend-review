@@ -3386,23 +3386,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "41117944",
-      "title": "Invasive candidiasis in intensive care medicine: shaping the future of diagnosis and therapy.",
-      "journal": "Intensive Care Med",
-      "score": 2.6,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "ICU 침습성 칸디다증 진단·치료, 중환자 감염",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "41173010",
       "title": "Peripartum cardiomyopathy.",
       "journal": "Lancet",
@@ -18282,6 +18265,125 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "41117944",
+      "title": "Invasive candidiasis in intensive care medicine: shaping the future of diagnosis and therapy.",
+      "journal": "Intensive Care Med",
+      "score": 2.6,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "ICU 침습성 칸디다증 진단·치료, 중환자 감염",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-20",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "41117944",
+          "title": "Invasive candidiasis in intensive care medicine: shaping the future of diagnosis and therapy.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2025-10-21",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41117944/",
+          "doi": "10.1007/s00134-025-08151-1"
+        },
+        "title_ko": "중환자 의학에서의 침습성 칸디다증: 진단과 치료의 미래를 설계하다",
+        "scope_ko": "중환자실(ICU)의 중증 환자에서 발생하는 침습성 칸디다증(invasive candidiasis, IC)의 진단과 치료를 다룬 다학제 서술형 종설이다. 임상 초점을 유지하기 위해 IC 이외의 진균 감염과 ICU 외 환자군은 제외하였다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "배경 (Background)",
+            "body_ko": "침습성 칸디다증(IC)은 중환자 진료에서 여전히 가장 까다로운 감염 중 하나로, 중환자실(ICU) 환자의 이환율, 장기 지지요법의 장기화, 그리고 사망률에 상당한 영향을 미친다.\n\n저자들은 IC의 임상 양상이 변화하고 있다고 서술한다. 과거 Candida spp.로 분류되던 non-albicans Candida 종(種)과 기타 효모균에 대한 인식이 커지고 있으며, 이와 함께 다제내성(multidrug resistance)의 출현과 숙주 면역 프로파일의 복잡성 증가가 맞물려 나타나고 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "목적 (Objectives)",
+            "body_ko": "이 종설은 집중치료의(intensivist), 감염내과 전문의, 임상미생물학자, 약리학자가 함께 집필한 현대적·다학제적 서술형 종설로, ICU 임상의에게 IC의 진단과 관리에 관한 실용적이고 최신의 통찰을 제공하는 것을 목표로 한다.\n\n임상적 초점을 유지하기 위해, 이 종설은 IC가 아닌 진균 감염과 ICU 이외의 환자군은 다루지 않는다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "방법 (Methods)",
+            "body_ko": "중증 환자에서의 IC에 대한 현행 진단·치료 접근법을 요약하기 위해 관련 문헌과 전문가 합의(expert consensus)를 비판적으로 검토하였다.\n\n강조점은 실용적인 임상 적용, 진단의 한계, 항진균제 스튜어드십(antifungal stewardship), 그리고 개별화된 치료 의사결정에 두었다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결과 (Results)",
+            "body_ko": "개선된 약동학적(pharmacokinetic) 특성을 갖춘 새로운 항진균제가 등장했음에도, IC에서의 치료 성공은 신속하고 정확한 진단과 상황을 고려한 개별화 치료(individualized, context-aware therapy)에 동등하게 좌우된다.\n\n혈액배양(blood culture)은 여전히 민감도가 제한적이어서 약 40% 수준에 머문다. β-D-glucan과 분자진단(molecular diagnostics)을 포함한 비배양(non-culture) 검사는 더 빠른 검출과 높은 음성예측도(negative predictive value, NPV)를 제공하지만, 양성예측도(positive predictive value, PPV)가 낮고 임상 현장에서의 채택이 일관되지 않다는 한계가 있다.\n\n검증된 숙주 유래 생체표지자(validated host-derived biomarkers)가 부재하다는 점은 위험도 층화(risk stratification), 항진균제 중단 결정, 그리고 개별화 진료를 추가로 제약한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결론 (Conclusions)",
+            "body_ko": "새로 등장하는 항진균제, 스튜어드십 전략, 그리고 다학제 진료 모델은 임상 결과를 개선하고 항진균제 내성을 줄이기 위해 필수적이다.\n\n이 종설은 IC 관리에 지속적으로 존재하는 공백을 메우기 위해 통합적이고 팀 기반(team-based)인 진단·치료 접근이 필요함을 강조하며, 궁극적으로 Candida spp.에 감염된 중증 환자에게 더 효과적이고 시의적절하며 개별화된 진료를 촉진하고자 한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] [보강 — 이 논문 본문이 아님] 진단 검사의 수치 (ICU IC 진단 종설)",
+            "body_ko": "※ 이 절은 원문(본 종설)의 본문이 유료 장벽으로 확보되지 않아, 동일 주제의 2025년 권위 있는 종설에서 보강한 참고 맥락이다. 본 종설 저자의 서술이 아니다.\n\n혈액배양은 칸디다증 사례의 40~70%에서만 양성이며, 결과까지 1~4일이 걸린다. IC 사례의 약 50%는 혈액배양 음성이고, 복강 내 칸디다증(intra-abdominal candidiasis)은 흔히 배양 음성이다.\n\n1,3-β-D-glucan(BDG): 해당 종설의 표는 역치 >80 ng/L에서 민감도 90%·특이도 80%를 제시하고, 본문은 민감도 85%·특이도 40~90%를 제시한다(수치가 표와 본문에서 다르게 기재됨). NPV는 양호하나 구체적 수치는 제시되지 않는다. BDG는 범(汎)진균 표지자로, 일부 항생제(amoxicillin–clavulanate, piperacillin–tazobactam), 혈액투석 셀룰로오스 필터, 장관 전위(gut translocation)에서 위양성이 발생한다.\n\nT2MR Candida: 전혈에서 5종의 Candida를 배양 없이 직접 검출하며, 민감도 91.1%·특이도 99.4%(1,801명 대상)로 보고된다. 결과 시간은 본문 3시간/표 1시간으로 기재가 상이하다.\n\n다중(multiplex) PCR: 50여 개 분석법에 걸쳐 통합 민감도 95%·특이도 92%. 다만 미국에서 상업적 사용이 승인된 PCR 분석법은 없다.\n\n위험도 점수 — Candida score: 중심정맥 TPN(1점), 외과계 ICU 입실(1점), 다초점 집락(multifocal colonization, 1점), 패혈증(sepsis, 2점). 한 연구의 역치 >2.5에서 민감도 81%·특이도 74%·PPV 16%·NPV 98%로 보고되었다.\n— 보강 출처: PMC 종설 — Invasive Candidiasis in the Intensive Care Unit: Where Are We Now? (2025) (https://pmc.ncbi.nlm.nih.gov/articles/PMC12028288/)",
+            "origin": "augmented",
+            "sourceLabel": "PMC 종설 — Invasive Candidiasis in the Intensive Care Unit: Where Are We Now? (2025)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028288/"
+          },
+          {
+            "heading_ko": "[웹 보강] [보강 — 이 논문 본문이 아님] 1차 항진균 치료·치료기간·단계적 축소 (ICU IC 관리 종설)",
+            "body_ko": "※ 이 절 역시 원문 본문이 아니라, 동일 주제의 2025년 종설 「Management of invasive candidiasis in the ICU: Challenges and advances」에서 보강한 참고 맥락이다.\n\n에키노칸딘(echinocandin; caspofungin, micafungin, anidulafungin)이 경험적(empiric) 1차 치료로 권고되며, 그 근거는 넓은 항진균 스펙트럼, 대부분의 Candida 종에 대한 살균(fungicidal) 활성, 그리고 양호한 안전성 프로파일이다.\n\nFluconazole은 혈역학적으로 안정적이고 이전 azole 노출이 없으며 C. albicans 가능성이 높은 환자에 한해 대체 선택지로 고려된다. Amphotericin B는 일반적으로 내성 균주나 다른 약제 불내성 시로 유보되며, 신독성과 주입 반응이 그 이유다.\n\n균종 및 감수성 프로파일이 확인되면 표적 치료로의 단계적 축소(de-escalation)가 필수적이다. C. albicans는 대개 fluconazole 감수성이므로 fluconazole로의 단계적 전환(step-down)이 효과적인 선택지이나, C. glabrata와 C. krusei는 내성으로 인해 에키노칸딘 또는 amphotericin B 지속이 필요한 경우가 많다.\n\n칸디다혈증(candidemia)의 치료기간은 혈류에서 Candida가 제거된 것이 입증된 시점으로부터 최소 14일, 그리고 증상 소실까지로 권고된다. 심부 감염 병소(심내막염, 골수염, 복강 내 농양)는 수 주가 필요할 수 있다. 원인 중심정맥 카테터 제거는 결정적이라고 기술되는데, 바이오필름(biofilm)에 대해 항진균제 단독으로는 흔히 불충분하기 때문이다.\n— 보강 출처: PMC 종설 — Management of invasive candidiasis in the ICU: Challenges and advances (2025) (https://pmc.ncbi.nlm.nih.gov/articles/PMC12598738/)",
+            "origin": "augmented",
+            "sourceLabel": "PMC 종설 — Management of invasive candidiasis in the ICU: Challenges and advances (2025)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12598738/"
+          },
+          {
+            "heading_ko": "[웹 보강] [보강 — 이 논문 본문이 아님] 신약·스튜어드십·중단 전략 (ICU IC 진단 종설)",
+            "body_ko": "※ 이 절은 원문 본문이 아니라, 동일 주제의 2025년 종설에서 보강한 참고 맥락이다.\n\n신약: Ibrexafungerp(경구 triterpenoid glucan synthase 억제제, CARES·FURI 연구), fosmanogepix(C. auris에 활성, 2상 자료), rezafungin(주 1회 투여 에키노칸딘, STRIVE·RESTORE 연구)이 소개된다.\n\n내성 양상: 종 분포가 C. albicans에서 non-albicans, 특히 C. glabrata로 이동했으며 C. glabrata의 fluconazole 내성은 20~40%다. 2009년 처음 기술된 C. auris는 25개국 이상에서 보고되었고, fluconazole에 거의 100% 내성, 폴리엔(polyene)에 20~30% 내성, 간혹 에키노칸딘에도 내성을 보인다.\n\n단계적 축소·중단: IDSA는 환자가 안정된 후 5~7일에 de-escalation을, ESCMID는 정맥 치료 10일 후 경구 전환을 제안한다. 그러나 실제 ICU에서의 de-escalation 시행률은 20~23%로 낮았다. 생체표지자 기반 중단에서 BDG는 단독 또는 병용 시 IC 배제에 양호한 NPV를 보이며 두 건의 RCT가 이를 뒷받침하나, 정확한 NPV 수치는 제시되지 않는다.\n\n경험적 예방요법 시험(EMPIRICUS, MSG-01, INTENSE)은 1차 평가변수에서 유의한 이득을 보이지 못했다.\n— 보강 출처: PMC 종설 — Invasive Candidiasis in the Intensive Care Unit: Where Are We Now? (2025) (https://pmc.ncbi.nlm.nih.gov/articles/PMC12028288/)",
+            "origin": "augmented",
+            "sourceLabel": "PMC 종설 — Invasive Candidiasis in the Intensive Care Unit: Where Are We Now? (2025)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028288/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "a0fe9a3dd9638b5257235514609f9ccd1fa1c064d52b9eed96a0a2a0f726840d",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-20T00:06:42.024Z",
+          "resultFingerprint": "0e2e6bc78a00635090d488f3ce5817c998a2d7b8ed249298dbaedee2bf9117af",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 3,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "혈액배양 민감도가 약 40%에 불과하므로 배양 음성만으로 IC를 배제해서는 안 되며, 저자들은 신속 진단과 상황별 개별화 치료가 신약 도입만큼 중요하다고 강조한다. β-D-glucan·분자진단은 높은 음성예측도로 IC 배제와 항진균제 중단 결정을 뒷받침할 수 있으나, 양성예측도가 낮아 양성 결과 하나만으로 치료를 개시·지속하는 근거로 삼기 어렵다. 검증된 숙주 생체표지자가 없는 현 시점에서, 다학제 팀 기반 진단·치료와 항진균제 스튜어드십(적시 중단·단계적 축소 포함)이 결과 개선과 내성 억제의 핵심이라는 점이 침상 진료의 함의다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 41117944",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41117944/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-025-08151-1",
+            "url": "https://doi.org/10.1007/s00134-025-08151-1"
+          },
+          {
+            "label": "웹 — Europe PMC REST — 원문 초록·메타데이터 (DOI 10.1007/s00134-025-08151-1, 비공개·전문 미제공 확인)",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00134-025-08151-1&resultType=core&format=json"
+          },
+          {
+            "label": "웹 — PMC — Invasive Candidiasis in the Intensive Care Unit: Where Are We Now? (2025)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028288/"
+          },
+          {
+            "label": "웹 — PMC — Management of invasive candidiasis in the ICU: Challenges and advances (2025)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12598738/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18339,9 +18441,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "outcome": "published",
-    "publishedId": "40826313"
+    "publishedId": "41117944"
   },
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-20"
 }
