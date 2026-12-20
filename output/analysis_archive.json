@@ -7241,6 +7241,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-20",
+      "pmid": "42378681",
+      "title": "Modeling the Cost-Effectiveness of Incorporating Extracorporeal Cardiopulmonary Resuscitation Strategy in Out-of-Hospital Cardiac Arrest Patients.",
+      "title_ko": "원외 심정지(OHCA) 환자에서 체외순환 심폐소생술(ECPR) 전략 도입의 비용-효과성 모델링",
+      "journal": "Critical care medicine",
+      "doi": "10.1097/CCM.0000000000007153",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "초기 shockable rhythm이면서 병원 전 ROSC가 없는 불응성 원외 심정지(OHCA) 환자에서, 체외순환 심폐소생술(ECPR) 전략 도입이 Singapore 의료체계 내에서 conventional CPR 단독 대비 비용-효과적인가?",
+      "pico": {
+        "population": "[Singapore] Nontraumatic adult OHCA patients from Singapore with initial shockable rhythm and no prehospital return of spontaneous circulation; a total of 1462 OHCA cases were analyzed, mean age 57 years (sd, 11 yr), and 87% were male. Current-practice transition probabilities were derived from the Singapore PAROS registry (2010-2016).",
+        "intervention": "Modeled implementation of an ECPR strategy (extracorporeal cardiopulmonary resuscitation); ECPR outcomes were based on the Osaka CRITICAL study (2012-2019). Scenario analyses tested a lower age eligibility threshold (< 65 yr) and a 10-minute transport-time extension to ECMO-capable hospitals.",
+        "comparison": "Current practice using only conventional cardiopulmonary resuscitation (conventional CPR).",
+        "outcome": "In base-case analysis, the incremental cost-effectiveness ratio (ICER) was estimated at $34,320/QALY, with a positive net monetary benefit of $8,532, evaluated against a willingness-to-pay threshold of S$45,000 per QALY."
+      },
+      "pico_ko": {
+        "population": "[싱가포르] 초기 shockable rhythm이면서 병원 전 ROSC(자발순환회복)가 없는 Singapore의 비외상성 성인 OHCA 환자; 총 1462건의 OHCA 사례가 분석되었고 평균 연령 57세(sd 11세), 87%가 남성. 현재 진료의 전이확률(transition probability)은 Singapore PAROS 레지스트리(2010-2016)에서 도출됨.",
+        "intervention": "ECPR(체외순환 심폐소생술) 전략 도입을 모델링; ECPR 결과는 Osaka CRITICAL study(2012-2019)에 기반함. 시나리오 분석에서 더 낮은 연령 적격 기준(< 65세)과 ECMO 가능 병원까지 10분 이송시간 연장을 검토함.",
+        "comparison": "conventional CPR만 사용하는 현재 진료.",
+        "outcome": "기저 분석(base-case)에서 ICER(점증 비용효과비)는 $34,320/QALY로 추정되었고, net monetary benefit(순화폐이익)은 +$8,532로 양(+)이었으며, willingness-to-pay 역치 S$45,000/QALY 기준으로 평가됨."
+      },
+      "keyFindings": [
+        "In the base-case simulation (1462 Singapore OHCA cases; mean age 57 yr [sd 11], 87% male), adding an ECPR strategy to current practice yielded an ICER of $34,320/QALY with a positive net monetary benefit of $8,532 at a willingness-to-pay threshold of S$45,000/QALY.",
+        "An age-restricted ECPR strategy (< 65 yr) produced a similar ICER ($33,469/QALY) to the base case, indicating cost-effectiveness was maintained across age-based eligibility thresholds.",
+        "Cost-effectiveness was sensitive to transport delay: incorporating a 10-minute transport extension to ECMO-capable hospitals raised the ICER to $47,158/QALY, slightly exceeding the willingness-to-pay threshold."
+      ],
+      "keyFindings_ko": [
+        "기저 시뮬레이션(Singapore OHCA 1462건; 평균 연령 57세[sd 11], 87% 남성)에서 현재 진료에 ECPR 전략을 추가하면 ICER $34,320/QALY, net monetary benefit +$8,532로 willingness-to-pay 역치 S$45,000/QALY 기준 비용효과적이었다.",
+        "연령 제한 ECPR 전략(< 65세)은 base case와 유사한 ICER($33,469/QALY)를 보여, 연령 기반 적격 기준 전반에서 비용효과성이 유지되었다.",
+        "비용효과성은 이송 지연에 민감했다: ECMO 가능 병원까지 10분 이송시간 연장을 반영하면 ICER가 $47,158/QALY로 상승해 willingness-to-pay 역치를 약간 초과했다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42378681",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42378681/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1097/CCM.0000000000007153",
+          "url": "https://doi.org/10.1097/CCM.0000000000007153"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42378681) — Critical Care Medicine 2026 Jul;54(7):1721-1732",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42378681/"
+        },
+        {
+          "label": "웹 — NCBI E-utilities efetch (abstract, PMID 42378681)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42378681&rettype=abstract&retmode=text"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42378681) — Critical Care Medicine 2026 Jul;54(7):1721-1732",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42378681/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "NCBI E-utilities efetch (abstract, PMID 42378681)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42378681&rettype=abstract&retmode=text",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -7354,7 +7420,8 @@
         "42878628",
         "42904879",
         "42895015",
-        "42492623"
+        "42492623",
+        "42378681"
       ]
     },
     "fulltextLen": {
@@ -7362,7 +7429,7 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 1196368
+      "2026-12": 2240073
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
