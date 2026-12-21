@@ -7307,6 +7307,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-21",
+      "pmid": "42379417",
+      "title": "Pre-hospital neurological risk stratification at return of spontaneous circulation (ROSC) after out-of-hospital cardiac arrest - the Pre-MIRACLE score.",
+      "title_ko": "원외 심정지 후 자발순환회복(ROSC) 시점의 병원 전(pre-hospital) 신경학적 위험 층화 — Pre-MIRACLE2 점수",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111176",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "심인성으로 추정되는 원외 심정지 후 자발순환회복(ROSC)이 지속된 환자에서, pH 항목을 제거한 MIRACLE2 점수인 Pre-MIRACLE2 점수가 병원 전 환경 또는 pH를 측정할 수 없는 상황에서 불량한 신경학적 예후 위험을 정확히 층화할 수 있는가?",
+      "pico": {
+        "population": "[International] Patients resuscitated from OHCA with sustained ROSC of suspected cardiac aetiology; from 1 May 2012 until 31 May 2023, 2149 patients were resuscitated. After excluding patients who remained non-comatose following ROSC and those with incomplete scores, 1402 patients from the retrospectively analysed EUCAR Registry (1 May 2012–31 December 2021) and 747 patients from the prospective GLOBAL-MIRACLE Registry (1 January 2022–31 May 2023) were included in the final analysis.",
+        "intervention": "The Pre-MIRACLE2 score, which excludes pH as a component from the MIRACLE2 score, applied as a means of stratifying neurological risk in a pre-hospital setting or where pH cannot be measured.",
+        "comparison": "No separate control group; the parent MIRACLE2 score (which includes a low pH <7.20 component) is the conceptual reference from which pH was removed, but the abstract reports no head-to-head comparative statistic between Pre-MIRACLE2 and the full MIRACLE2 score.",
+        "outcome": "Primary outcome was poor neurological outcome (defined as Cerebral Performance Category 3-5) at hospital discharge, which occurred in 54.4% of the study cohort. Performance of the Pre-MIRACLE2 score was excellent, with an AUROC of 0.85 (95% CI 0.83, 0.87); in the prospective GLOBAL-MIRACLE validation cohort the AUROC was 0.85 (95% CI 0.82-0.88) with a calibration slope of 1.11 (95% CI 0.95-1.29)."
+      },
+      "pico_ko": {
+        "population": "[다국가] 심인성으로 추정되는 원외 심정지(OHCA)에서 소생되어 자발순환회복(ROSC)이 지속된 환자; 2012년 5월 1일부터 2023년 5월 31일까지 2149명이 소생되었다. ROSC 후에도 혼수가 아니었던(non-comatose) 환자와 점수가 불완전한 환자를 제외한 후, 후향적으로 분석된 EUCAR Registry(2012년 5월 1일–2021년 12월 31일)의 1402명과 전향적 GLOBAL-MIRACLE Registry(2022년 1월 1일–2023년 5월 31일)의 747명이 최종 분석에 포함되었다.",
+        "intervention": "MIRACLE2 점수에서 pH 항목을 제외한 Pre-MIRACLE2 점수를, 병원 전 환경 또는 pH를 측정할 수 없는 상황에서 신경학적 위험을 층화하는 도구로 적용.",
+        "comparison": "별도의 대조군은 없음; pH <7.20 항목을 포함하는 모(parent) MIRACLE2 점수가 pH를 제거한 개념적 기준이지만, 초록은 Pre-MIRACLE2와 전체 MIRACLE2 점수 간 직접 비교 통계치를 보고하지 않는다.",
+        "outcome": "일차 결과는 퇴원 시 불량한 신경학적 예후(Cerebral Performance Category 3-5로 정의)로, 연구 코호트의 54.4%에서 발생했다. Pre-MIRACLE2 점수의 성능은 우수하여 AUROC 0.85 (95% CI 0.83, 0.87)였고, 전향적 GLOBAL-MIRACLE 검증 코호트에서는 AUROC 0.85 (95% CI 0.82-0.88), calibration slope 1.11 (95% CI 0.95-1.29)이었다."
+      },
+      "keyFindings": [
+        "In 2149 OHCA patients with sustained ROSC (1402 EUCAR retrospective + 747 GLOBAL-MIRACLE prospective; final analysis after excluding non-comatose and incomplete-score patients), poor neurological outcome (CPC 3-5) at hospital discharge occurred in 54.4%.",
+        "The Pre-MIRACLE2 score (MIRACLE2 with pH removed) showed excellent discrimination for poor neurological outcome with an overall AUROC of 0.85 (95% CI 0.83, 0.87).",
+        "On prospective external validation in GLOBAL-MIRACLE, the AUROC was again 0.85 (95% CI 0.82-0.88) with a calibration slope of 1.11 (95% CI 0.95-1.29), indicating good discrimination and calibration without the pH component."
+      ],
+      "keyFindings_ko": [
+        "자발순환회복이 지속된 OHCA 환자 2149명(후향적 EUCAR 1402명 + 전향적 GLOBAL-MIRACLE 747명; 비혼수·점수 불완전 환자 제외 후 최종 분석)에서, 퇴원 시 불량한 신경학적 예후(CPC 3-5)가 54.4%에서 발생했다.",
+        "Pre-MIRACLE2 점수(pH를 제거한 MIRACLE2)는 불량한 신경학적 예후에 대해 전체 AUROC 0.85 (95% CI 0.83, 0.87)로 우수한 판별력을 보였다.",
+        "전향적 외부 검증(GLOBAL-MIRACLE)에서도 AUROC 0.85 (95% CI 0.82-0.88), calibration slope 1.11 (95% CI 0.95-1.29)로, pH 항목 없이도 양호한 판별력과 보정을 나타냈다."
+      ],
+      "evidenceLevel": "Moderate",
+      "references": [
+        {
+          "label": "PubMed — PMID 42379417",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42379417/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111176",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111176"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42379417, Resuscitation 2026;226:111176, Pre-MIRACLE2)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42379417/"
+        },
+        {
+          "label": "웹 — University of Minnesota Experts — publication abstract (Pre-hospital neurological risk stratification at ROSC)",
+          "url": "https://experts.umn.edu/en/publications/pre-hospital-neurological-risk-stratification-at-return-of-sponta/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42379417, Resuscitation 2026;226:111176, Pre-MIRACLE2)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42379417/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "University of Minnesota Experts — publication abstract (Pre-hospital neurological risk stratification at ROSC)",
+          "url": "https://experts.umn.edu/en/publications/pre-hospital-neurological-risk-stratification-at-return-of-sponta/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
