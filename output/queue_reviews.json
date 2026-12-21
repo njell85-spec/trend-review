@@ -3454,23 +3454,6 @@
       "status": "queued"
     },
     {
-      "pmid": "38197931",
-      "title": "ICU-acquired infections in immunocompromised patients.",
-      "journal": "Intensive Care Med",
-      "score": 2.2,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "면역저하 ICU 감염 — 중환자 감염 핵심 종설",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "38278171",
       "title": "Hyperthyroidism.",
       "journal": "Lancet",
@@ -18384,6 +18367,125 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "38197931",
+      "title": "ICU-acquired infections in immunocompromised patients.",
+      "journal": "Intensive Care Med",
+      "score": 2.2,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "면역저하 ICU 감염 — 중환자 감염 핵심 종설",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-21",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "38197931",
+          "title": "ICU-acquired infections in immunocompromised patients.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2024-1-10",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38197931/",
+          "doi": "10.1007/s00134-023-07295-2"
+        },
+        "title_ko": "면역저하 환자의 중환자실 획득 감염",
+        "scope_ko": "이 종설은 중환자실(ICU)에서 비중이 커지고 있는 면역저하 환자에게서 발생하는 'ICU 획득 감염'을 다룹니다. 가장 흔한 인공호흡기 관련 하기도 감염(VAP·기관기관지염)과 혈류감염, 다제내성균의 집락·감염 동태, 그리고 진균·바이러스 감염의 진단과 치료를 정리하고 향후 연구 과제를 제시합니다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "서론 — 달라진 ICU 환자 구성과 집단의 이질성",
+            "body_ko": "면역저하 환자는 전형적인 ICU 환자 구성(case-mix)에서 차지하는 비중이 점점 커지고 있습니다. 암과 자가면역질환을 겨냥한 새로운 약물이 늘어나고, 가장 중증의 면역저하 ICU 환자(혈액암 환자 포함)에 대한 치료가 개선되면서, 중증 면역저하 환자는 대단히 이질적인(highly heterogeneous) 집단을 이루게 되었습니다.\n\n또한 겉으로는 면역억제가 없어 보이는 상당수의 ICU 환자도 실제로는 면역반응을 변화시키는 기저질환을 가지고 있거나, 패혈증·외상·대수술의 결과로 'ICU 획득 면역결핍(ICU-acquired immune deficiency)'이 생깁니다. 즉 면역저하는 명확히 구분되는 범주가 아니라 연속선 위에 있다는 점을 저자들은 강조합니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "근거의 공백 — 이 환자군은 왜 연구·지침에서 빠져 있는가",
+            "body_ko": "감염은 중증 면역저하 환자에서 상당한 이환과 사망을 유발하지만, 정작 이 집단에서 'ICU 획득 감염'의 발생률·미생물학·치료·예후에 관한 특이적(specific) 데이터는 매우 적습니다. 그 결과 면역저하 환자는 ICU 획득 감염의 관리에 관한 임상시험과 진료지침에서 통상적으로 배제되어 왔습니다. 따라서 이 환자군에 대한 권고는 상당 부분 비면역저하 환자의 근거를 외삽(extrapolation)한 것에 머물러 있습니다. 저자들이 이 종설을 쓴 문제의식이 바로 여기에 있습니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "가장 흔한 ICU 획득 감염 — 인공호흡기 관련 하기도 감염과 혈류감염",
+            "body_ko": "면역저하 환자에서 가장 흔한 ICU 획득 감염은 (1) 인공호흡기 관련 하기도 감염(ventilator-associated lower respiratory tract infections, VA-LRTI — 여기에는 인공호흡기 관련 폐렴(VAP)과 기관기관지염(tracheobronchitis)이 포함됩니다)과 (2) 혈류감염(bloodstream infections, BSI)입니다.\n\n최근 여러 대규모 관찰연구가 이들 감염의 역학적 특성, 그리고 이 환자군에서 다제내성균(multidrug-resistant bacteria, MDR)의 집락(colonization)과 감염의 동태(dynamics)에 관해 새로운 사실들을 밝혀냈으며, 이 종설은 이를 다룹니다. (초록 수준에서는 구체 수치가 제시되지 않습니다 — 아래 '[보강]'으로 표시된 절에 관련 대규모 연구의 수치를 분리해 정리했습니다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "진균·바이러스 감염",
+            "body_ko": "면역저하 환자는 비면역저하 숙주에 비해 진균(fungal) 감염과 바이러스(viral) 감염의 위험도 더 높습니다. 이 종설은 이들 감염의 진단적·치료적 관리(diagnostic and therapeutic management)를 다룹니다. (초록 단계에서는 구체적인 진단 역치나 약제·용량이 제시되지 않으므로, 본문에 해당하는 세부는 전문에서 확인이 필요합니다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "향후 연구 과제",
+            "body_ko": "마지막으로 저자들은 앞으로 중요하게 탐구해야 할 몇 가지 영역(important areas of future investigation)을 제안합니다. 이는 이 환자군을 겨냥한 전향적·특이적 근거의 부족을 메우기 위한 방향으로, 초록에서 구체 목록까지는 제시되지 않습니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 혈류감염(BSI) — 면역저하와 ICU 획득 세균성 BSI 발생률의 관계(COCONUT 연구)",
+            "body_ko": "이 종설이 인용·논의하는 대표적 대규모 관찰연구인 COCONUT(단일기관 후향 코호트, n=1,313 중 면역저하 271명[20.6%])의 핵심 결과입니다.\n\n28일 누적 ICU 획득 세균성 BSI 발생률은 면역저하군 27/271(10.0%), 비면역저하군 115/1,042(11.0%)로, 보정 전 cause-specific HR 1.12(95% CI 0.73–1.70, P=0.60), 보정 후 cHR 1.57(95% CI 0.99–2.49, P=0.053)이었습니다 — 저자 표현으로 '통계적 유의성에 거의 근접'했습니다.\n\n보조 분석에서 1,000 ICU-일당 발생률은 22.9 대 20.8(보정 IRR 1.33, 0.97–1.80, P=0.069), 1,000 카테터-일당 29.3 대 25.3(보정 IRR 1.38, 1.01–1.89, P=0.038)로, 카테터-일 기준 보정 IRR만이 유일하게 유의했습니다. 미생물학은 그람음성막대균 64.1%(주로 Klebsiella pneumoniae, Enterobacter), 그람양성알균 34.5%(주로 coagulase-negative staphylococci)였고, MDR이 47건(33.1%)으로 두 군 간 분포는 비슷했습니다(면역저하 29.6% 대 비면역저하 33.9%). BSI의 가장 흔한 원발소는 VAP, 다음이 카테터 관련 BSI였습니다. 결론적으로 저자들은 'ICU 획득 세균성 BSI의 발생률은 면역저하 여부에 따라 다르지 않았다'고 했고, 임상관리를 면역상태에 따라 달리할 필요가 없을 수 있다고 제언하되 연구의 검정력 부족·후향성을 한계로 명시했습니다.\n— 보강 출처: COCONUT study (Zebian, Kreitmann et al., Annals of Intensive Care 2024) — PMC11153408 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11153408/)",
+            "origin": "augmented",
+            "sourceLabel": "COCONUT study (Zebian, Kreitmann et al., Annals of Intensive Care 2024) — PMC11153408",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153408/"
+          },
+          {
+            "heading_ko": "[웹 보강] 인공호흡기 관련 하기도 감염(VA-LRTI) — 역학·MDR·사망률",
+            "body_ko": "같은 주제를 다루는 관련 종설/대규모 코호트가 보고한 수치입니다.\n\n역학: TAVeM 데이터베이스 기반 Moreau 등은 면역저하 환자의 VA-LRTI 발생률을 16.6%로 추정했고, 면역저하 환자가 비면역저하 환자보다 VAT(7% 대 12%)와 VAP(9% 대 13%) 모두 오히려 더 낮았습니다. MIMOSA 코호트(9개국 118개 ICU, 48시간 초과 침습적 인공환기 면역저하 성인 854명, 중앙연령 65세, 혈액암 162명)에서는 혈액암군의 28일 누적 세균성 VA-LRTI 발생률이 13.6%로 그 외 면역억제 유형의 20.1%보다 낮았으며(보정 cause-specific HR 0.61), 저자들은 이를 주로 VAP가 더 적기 때문으로 보았습니다.\n\nMDR: Moreau 등에서 VAP 중 MDR 원인균 비율은 78% 대 58%(OR 2.39, 95% CI 1.29–4.48)로 면역저하군에서 높았으나, MDR 관련 VAP의 누적 발생률 자체는 7.4% 대 7.7%로 비슷해, 교란 보정 후에는 면역억제 단독이 MDR 위험을 올리지 않을 수 있다고 시사했습니다(CIMDREA에서는 28일 누적 MDR-VAP 33.3% 대 38.3%). 또 다른 다기관 코호트에서 면역저하 환자는 ICU 획득 MDR 집락·감염 발생이 오히려 낮았고(보정 IR 0.68, 95% CI 0.52–0.91), 유의성은 집락에서 있었고 감염에서는 없었습니다.\n\n사망률: Moreau 등에서 VA-LRTI 환자의 ICU 사망률은 면역저하 54% 대 비면역저하 30%(OR 2.68, 95% CI 1.78–4.02), 면역억제는 ICU 사망의 독립 예측인자였습니다(HR 1.6, 95% CI 1.19–2.16). VAP의 귀속사망률은 한 메타분석에서 약 13%로 추정되나 경쟁위험을 모형화하면 더 낮아집니다.\n— 보강 출처: Ventilator-Associated Pneumonia in Immunosuppressed Patients (review) — PMC9952186; MIMOSA (PMID 39982132) (https://pmc.ncbi.nlm.nih.gov/articles/PMC9952186/)",
+            "origin": "augmented",
+            "sourceLabel": "Ventilator-Associated Pneumonia in Immunosuppressed Patients (review) — PMC9952186; MIMOSA (PMID 39982132)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9952186/"
+          },
+          {
+            "heading_ko": "[웹 보강] VAP 진단과 경험적 항생제 — 면역저하 환자에서의 쟁점",
+            "body_ko": "진단: 면역저하 환자의 VAP는 비감염성 모방질환이 흔해 진단이 어렵고, 흉부 CT가 흔히 1차로 쓰입니다. 바이오마커는 성능이 낮아 PCT AUC 0.51·0.62, CRP AUC 0.7·0.8 수준이며 단일 CRP가 VAP 배제에 다소 도움될 수 있습니다. 기관지폐포세척(BAL)과 비침습적 전략은 진단율이 유사했고(79.6% 대 78.3%), BAL galactomannan(지수 cutoff 1.0)은 아스페르길루스증에 대해 민감도·특이도가 모두 0.90 이상이었습니다(혈청검사는 열등, 감시 목적에 적합). 항생제 선노출 환자에서 BAL PCR은 배양보다 세균 검출이 많았고(58% 대 21%), 메타유전체 NGS는 배양보다 민감도가 높았습니다(0.90 대 0.50). BAL 합병증은 대개 일과성으로, 저산소혈증이 약 4명 중 1명, 중증 출혈은 종양혈액 환자에서 약 1/500로 추정됩니다.\n\n치료: 유럽·미국 VAP 지침은 면역저하 환자에 항녹농균 β-락탐을 포함한 광범위 병용요법을 권고하나, 이는 대체로 상식과 제한된 근거에 기반합니다. 저자들은 다른 MDR 위험인자가 없는 안정된 환자에서는 광범위 경험적 치료가 정당화되지 않을 수 있다고 보되, 지침 변경 전 추가 연구가 필요하다고 했습니다. VAT에 대해서는 미국 지침이 항생제 투여를 권고하지 않으며(약한 권고·낮은 근거), 유럽 지침은 VAT 치료에 대한 언급이 없습니다.\n— 보강 출처: Ventilator-Associated Pneumonia in Immunosuppressed Patients (review) — PMC9952186 (https://pmc.ncbi.nlm.nih.gov/articles/PMC9952186/)",
+            "origin": "augmented",
+            "sourceLabel": "Ventilator-Associated Pneumonia in Immunosuppressed Patients (review) — PMC9952186",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9952186/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "4411e301b1481fc2c294338a1e1c1117bf1fbc73211ca8093f6b19f71250e291",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-21T00:44:49.576Z",
+          "resultFingerprint": "a21dba1afb93eb6cecf14dc8755129356dc96977152aea954d433ebce3976aa0",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 3,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "이 종설은 '면역저하이므로 ICU 획득 감염이 당연히 더 흔하고 더 광범위하게 치료해야 한다'는 통념을 데이터로 흔듭니다. 혈류감염 발생률은 면역상태에 따라 뚜렷이 다르지 않았고(COCONUT), VA-LRTI는 오히려 비면역저하 환자보다 적을 수 있어, 다른 MDR 위험인자가 없는 안정 환자에서 반사적 광범위 병용요법을 재고할 여지를 줍니다. 다만 일단 VAP가 생기면 MDR 비율과 사망률이 높으므로, BAL·galactomannan·분자진단을 적극 활용해 원인균을 조기 확정하고, 이 환자군이 대부분의 지침·시험에서 배제되었다는 근거의 한계를 염두에 두고 개별화해 판단해야 합니다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 38197931",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38197931/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-023-07295-2",
+            "url": "https://doi.org/10.1007/s00134-023-07295-2"
+          },
+          {
+            "label": "웹 — Springer / Intensive Care Medicine — article landing page (abstract only, full text paywalled)",
+            "url": "https://link.springer.com/article/10.1007/s00134-023-07295-2"
+          },
+          {
+            "label": "웹 — COCONUT study — ICU-acquired bacterial BSI in immunocompromised vs non-immunocompromised (PMC11153408)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153408/"
+          },
+          {
+            "label": "웹 — Ventilator-Associated Pneumonia in Immunosuppressed Patients — related review (PMC9952186)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9952186/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18441,9 +18543,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "outcome": "published",
-    "publishedId": "41117944"
+    "publishedId": "38197931"
   },
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-21"
 }

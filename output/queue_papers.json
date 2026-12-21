@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42379417",
-      "title": "Pre-hospital neurological risk stratification at return of spontaneous circulation (ROSC) after out-of-hospital cardiac arrest - the Pre-MIRACLE score.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.45,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-08"
-    },
-    {
       "pmid": "42264174",
       "title": "Temporal trends in treatment and outcomes of patients with cardiac arrest due to pulmonary embolism: a nationwide inpatient database study.",
       "journal": "Resuscitation",
@@ -1243,6 +1228,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-20"
+    },
+    {
+      "pmid": "42379417",
+      "title": "Pre-hospital neurological risk stratification at return of spontaneous circulation (ROSC) after out-of-hospital cardiac arrest - the Pre-MIRACLE score.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.45,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-08",
+      "publishedAt": "2026-12-21"
     }
   ],
   "rejected": [
@@ -1258,9 +1259,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "outcome": "published",
-    "publishedId": "42378681"
+    "publishedId": "42379417"
   },
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-21"
 }
