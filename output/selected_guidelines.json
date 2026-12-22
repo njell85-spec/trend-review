@@ -41127,7 +41127,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -41281,7 +41281,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -43240,7 +43240,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -43602,7 +43602,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -43986,7 +43986,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|sudden-unexpected-death-epilepsy-italian-expert-risk-mechanisms-prevention-therapeutic-strategies",
       "supersedes": [],
       "llmFit": {
@@ -44398,7 +44398,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -46222,16 +46222,28 @@
       "pubDate": "2026 Dec",
       "journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
       "publicationTypes": [
-        "English Abstract",
         "Journal Article",
-        "Review"
+        "Consensus Statement",
+        "Review",
+        "English Abstract"
       ],
       "discoveredBy": [
-        "pubmed-topic"
+        "pubmed-topic",
+        "pubmed-title"
       ],
       "discoveredAt": "2026-11-13T02:01:52.134Z",
       "abstract": "Extracorporeal cardiopulmonary resuscitation (ECPR) can be considered as a rescue strategy in highly selected patients with refractory cardiac arrest and a potentially reversible cause of cardiac arrest. Both ECPR itself and the subsequent treatment under extracorporeal life support (ECLS) are complex and resource intensive. There is currently no robust evidence for the superiority of ECPR over conventional cardiopulmonary resuscitation. The implementation and maintenance of an effective ECPR program requires clearly structured processes, defined communication channels and robust institutional infrastructure for quality assurance. Ensuring comprehensive and intersectoral quality of care requires the cooperative collaboration of many necessary disciplines. This consensus paper updates the document published in 2018 and defines a common framework of central structural, procedural and clinical requirements.",
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "Extracorporeal Membrane Oxygenation",
+        "Cardiopulmonary Resuscitation",
+        "Heart Arrest",
+        "Germany",
+        "Intersectoral Collaboration",
+        "Interdisciplinary Communication",
+        "Quality Assurance, Health Care",
+        "Shock, Cardiogenic"
+      ],
       "keywords": [
         "Cardiogenic shock",
         "Extracorporeal cardiopulmonary resuscitation",
@@ -46255,10 +46267,10 @@
         "officialDocument": false,
         "organizationId": null
       },
-      "priority": 6,
+      "priority": 7,
       "breakdown": {
         "authority": 0,
-        "topic": 3,
+        "topic": 4,
         "recency": 2,
         "scope": 0,
         "confidence": 1
@@ -46273,7 +46285,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -46353,7 +46365,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -46618,7 +46630,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -46684,7 +46696,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -46925,7 +46937,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -47005,7 +47017,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -47149,7 +47161,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47230,7 +47242,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47306,7 +47318,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47384,7 +47396,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47455,7 +47467,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -47544,7 +47556,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -47622,7 +47634,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -47685,7 +47697,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -47758,7 +47770,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -47826,7 +47838,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -47887,7 +47899,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -47950,7 +47962,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -48020,7 +48032,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -48097,7 +48109,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48173,7 +48185,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48240,7 +48252,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -48312,7 +48324,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "lineageKey": "unknown|ers-esrs-clinical-practice-continuous-positive-airway-pressure-treatment-adult-obstructive-sleep-apnoea",
       "supersedes": [],
       "lineageReview": false,
@@ -48374,13 +48386,91 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-21T00:38:45.990Z",
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
       "llmFit": {
         "version": 1,
         "score": 5,
         "keep": false,
         "reason": "초록없음·제목판단; 술후AF 지침 논평, 심장수술 중환자 접점 제한적",
         "at": "2026-12-20T00:00:14.086Z"
+      }
+    },
+    {
+      "id": "pmid:43113843",
+      "pmid": "43113843",
+      "title": "[Practical guidance on ethics in outpatient intensive care for adults : Consensus paper by the sections on ethics, disorders of consciousness and coma, studies and standards in neuromedicine, and early rehabilitation in intensive care of the German Interdisciplinary Association for Intensive Care and Emergency Medicine (DIVI)].",
+      "pubDate": "2026 Dec",
+      "journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
+      "publicationTypes": [
+        "Journal Article",
+        "Consensus Statement",
+        "Review",
+        "English Abstract"
+      ],
+      "discoveredBy": [
+        "pubmed-title"
+      ],
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
+      "abstract": "Thanks to advances in intensive care medicine, an increasing number of patients are surviving the acute phase of a critical illness - often with considerable uncertainty regarding their prognosis. It is therefore necessary to make prognoses and to define treatment goals and limits as part of a shared decision-making process whilst patients are still receiving intensive care. Failure to do so risks a 'treatment automatism', which shifts decisions on limiting treatment to secondary areas such as outpatient intensive care. There, there is often a continuing need for intensive care management and unresolved ethical conflicts, which contribute to prolonged inappropriate or excessive care. Particular areas of tension arise between prolonging life and quality of life, and between autonomy and care. This article highlights key ethical issues in outpatient intensive care for adults, clarifies them from a normative perspective and bundles them into practical recommendations.",
+      "meshTerms": [
+        "Humans",
+        "Critical Care",
+        "Ambulatory Care",
+        "Germany",
+        "Coma",
+        "Adult",
+        "Decision Making, Shared",
+        "Consciousness Disorders",
+        "Prognosis",
+        "Intersectoral Collaboration"
+      ],
+      "keywords": [
+        "Ethics",
+        "Justice",
+        "Outpatient intensive care",
+        "Shared decision making",
+        "Therapy goal"
+      ],
+      "doi": "10.1007/s00063-026-01526-2",
+      "pmcid": "",
+      "region": "eu",
+      "by": "nationality",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": false,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": null
+      },
+      "priority": 4.8,
+      "breakdown": {
+        "authority": 0,
+        "topic": 0.8,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "needsReview",
+      "verdict": "needsReview",
+      "documentType": null,
+      "reasons": [
+        "insufficient-positive-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
+      "llmFit": {
+        "version": 1,
+        "score": 4,
+        "keep": false,
+        "reason": "외래 중환자 윤리 합의문 — 침상 판단 변화는 제한적, 인접",
+        "at": "2026-12-22T02:50:24.683Z"
       }
     }
   ],
@@ -69213,6 +69303,122 @@
         ]
       },
       "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "pmid:42625066",
+      "pmid": "42625066",
+      "title": "[Heat-related illnesses in emergency and intensive care medicine : Consensus paper of the German Society for Internal Intensive Care and Emergency Medicine (DGIIN) and the German Association for Emergency Medicine (DGINA)].",
+      "pubDate": "2026 Dec",
+      "journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
+      "publicationTypes": [
+        "Journal Article",
+        "Consensus Statement",
+        "Review"
+      ],
+      "discoveredBy": [
+        "pubmed-title"
+      ],
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
+      "abstract": "",
+      "meshTerms": [
+        "Humans",
+        "Germany",
+        "Heat Stress Disorders",
+        "Critical Care",
+        "Heat Stroke",
+        "Climate Change",
+        "Diagnosis, Differential"
+      ],
+      "keywords": [],
+      "doi": "10.1007/s00063-026-01497-4",
+      "pmcid": "",
+      "region": "eu",
+      "by": "nationality",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": false,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": false,
+        "explicitRecommendation": false,
+        "officialDocument": false,
+        "organizationId": null
+      },
+      "priority": 4.8,
+      "breakdown": {
+        "authority": 0,
+        "topic": 1.8,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 1
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "needsReview",
+      "documentType": null,
+      "reasons": [
+        "insufficient-positive-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-22T02:50:23.302Z",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "응급·중환자 열손상 합의지침, 환경응급 직결(초록없어 제목판단)",
+        "at": "2026-12-22T02:50:24.683Z"
+      },
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "42625066",
+          "title": "[Heat-related illnesses in emergency and intensive care medicine : Consensus paper of the German Society for Internal Intensive Care and Emergency Medicine (DGIIN) and the German Association for Emergency Medicine (DGINA)].",
+          "journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
+          "pubDate": "2026 Dec",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42625066/",
+          "doi": "10.1007/s00063-026-01497-4"
+        },
+        "org": "DGIIN/DGINA",
+        "version": "2026",
+        "title_ko": "응급·중환자의학에서의 열 관련 질환: 독일 내과적 중환자·응급의학회(DGIIN)와 독일 응급의학회(DGINA) 공동 합의문",
+        "scope_ko": "폭염·기후변화 맥락에서 성인(특히 고령자·만성질환자 등 취약군 및 운동성 환자)의 열 관련(heat-related) 및 열 연관(heat-associated) 질환을, 병원전·응급실·중환자실 전 과정에 걸쳐 감별진단·예방·치료 관점에서 다루는 양대 학회 최초 공동 합의문이다. 열사병(heat stroke)을 시간-민감성 응급질환으로 중점 다룬다.",
+        "summary": [
+          "This is the FIRST joint consensus paper of DGIIN and DGINA on heat illness; it provides a shared terminology and management framework for the ED–ICU continuum rather than formally graded recommendations (expert consensus; a formal class/level-of-evidence scheme is not reported in the accessible secondary sources).",
+          "It classifies disorders into directly HEAT-RELATED illnesses — heat syncope, heat cramps, heat exhaustion, and heat stroke — versus HEAT-ASSOCIATED illnesses (heat-triggered decompensation or worsening of pre-existing conditions), as reported by sources summarizing the paper.",
+          "Scope is framed around differential diagnosis, prophylaxis, and therapy, reflecting that climate change is increasing the frequency and severity of heat waves and the vulnerability of elderly, chronically ill, renal, CNS-impaired, and certain-medication patients.",
+          "Heat stroke is presented as a time-critical vital emergency in which immediate, effective ACTIVE COOLING is the central therapeutic priority (as emphasized in society/policy documents citing this consensus); the evidence base is stronger for exertional heat stroke than for classic heat stroke of the elderly."
+        ],
+        "summary_ko": [
+          "DGIIN과 DGINA의 최초 공동 합의문으로, 등급화된 권고라기보다 응급실–중환자실 전 과정을 아우르는 공통 용어·관리 틀을 제시한다(전문가 합의이며, 접근 가능한 2차 자료에서는 공식 class/level 등급체계가 보고되지 않음).",
+          "질환을 직접적 열 관련(heat-related) 질환 — 열실신(heat syncope), 열경련(heat cramps), 열탈진(heat exhaustion), 열사병(heat stroke) — 과 열 연관(heat-associated, 폭염으로 기존 질환이 악화·비대상화되는 경우)으로 구분한다(이 논문을 요약한 자료 기준).",
+          "기후변화로 폭염의 빈도·강도와 취약군(고령자, 만성질환자, 신장질환, 중추신경계 장애, 특정 약물 복용자) 위험이 커지는 상황을 반영하여, 감별진단·예방·치료를 중심으로 범위를 설정한다.",
+          "열사병을 시간-민감성 생명 응급으로 보며 즉각적·효과적 능동 냉각(active cooling)을 핵심 치료 우선순위로 제시한다(이 합의를 인용한 학회·정책 문서에서 강조). 근거는 고전적(고령자) 열사병보다 운동성 열사병에서 더 탄탄하다."
+        ],
+        "keyChanges": [],
+        "changesUnavailable": true,
+        "augmentedSections": [],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "For EM/CCM, suspect heat stroke in any heat-exposed patient with core temperature >40°C plus CNS dysfunction (seizures, altered mentation) — sweating does NOT exclude it — and begin aggressive ACTIVE cooling before transport, with the fastest available method (cold/ice-water whole-body immersion preferred) targeting a rapid drop of core temperature to below 39°C, ideally within ~30 minutes, using continuous central temperature monitoring. Cooling packs or chilled infusions alone are inadequate for heat stroke, and antipyretics (paracetamol, NSAIDs) and dantrolene are NOT recommended. Because German surveys show most EDs lack a standardized heat-illness pathway or immersion capability, departments should pre-build a protocol and improvised immersion capacity (e.g., body bags + ice) and run ABCD stabilization in parallel with cooling.",
+        "practiceImpact_ko": "응급·중환자의학에서는 열 노출 환자가 심부체온 >40°C이면서 중추신경계 기능이상(경련, 의식변화)을 보이면 열사병을 의심해야 하며(발한이 있어도 배제 불가), 이송보다 먼저 가장 빠른 방법(전신 냉/빙수 침수 immersion 우선)으로 적극적 능동 냉각을 시작해 심부체온을 가능한 한 30분 이내에 39°C 미만으로 신속히 낮추고, 심부체온을 지속적·중심성으로 측정한다. 냉각팩·차가운 수액만으로는 열사병에서 충분치 않으며, 해열제(paracetamol, NSAIDs)와 dantrolene은 권장되지 않는다. 독일 조사에서 대다수 응급실이 표준화된 열질환 경로나 침수 역량이 없으므로, 사전에 프로토콜과(바디백+얼음 등) 임시 침수 역량을 갖추고 냉각과 동시에 ABCD 안정화를 병행해야 한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 42625066",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42625066/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00063-026-01497-4",
+            "url": "https://doi.org/10.1007/s00063-026-01497-4"
+          },
+          {
+            "label": "웹 — Europe PMC core record (PMID 42625066, DOI, authors, journal/volume)",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42625066&resultType=core&format=json"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-22"
     }
   ],
   "rejected": [
@@ -74514,7 +74720,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-21T00:38:36.838Z",
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -74576,7 +74782,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-21T00:38:36.838Z",
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -74734,7 +74940,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-21T00:38:36.838Z",
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -75015,7 +75221,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-21T00:38:36.838Z",
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -75048,7 +75254,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-21T00:38:36.838Z",
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -75081,7 +75287,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-21T00:38:36.838Z",
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -75100,6 +75306,33 @@
       "documentType": null,
       "reasons": [
         "commentary-or-evaluation"
+      ]
+    },
+    {
+      "id": "pmid:43222010",
+      "pmid": "43222010",
+      "title": "Correction to: 2026 ESC Guidelines for the management of heart failure: Developed by the task force for the management of heart failure of the European Society of Cardiology (ESC)With the special contribution of the Heart Failure Association (HFA) of the ESCEndorsed by the European Association for Cardio-Thoracic Surgery (EACTS).",
+      "pubDate": "2026 Dec 21",
+      "journal": "European heart journal",
+      "publicationTypes": [
+        "Published Erratum"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-12-22T02:50:13.393Z",
+      "abstract": "",
+      "meshTerms": [],
+      "keywords": [],
+      "doi": "10.1093/eurheartj/ehag1025",
+      "pmcid": "",
+      "region": "eu",
+      "by": "org-name",
+      "status": "rejected",
+      "verdict": "rejected",
+      "documentType": "guideline",
+      "reasons": [
+        "correction-or-erratum"
       ]
     }
   ],
@@ -75153,9 +75386,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261221_093607:guideline:2026-12-21",
+    "runId": "trend_review_20261222_114813:guideline:2026-12-22",
     "outcome": "published",
-    "publishedId": "pmid:39716733",
+    "publishedId": "pmid:42625066",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -75174,21 +75407,21 @@
             "term": "((consensus[Title] OR \"consensus statement\"[Title] OR \"scientific statement\"[Title] OR \"position statement\"[Title] OR \"focused update\"[Title] OR \"clinical recommendations\"[Title] OR \"practice recommendations\"[Title] OR \"expert recommendations\"[Title] OR statement[Title] OR recommendations[Title]) OR (consensus[Publication Type] OR statement[Publication Type] OR recommendations[Publication Type])) AND (\"emergency medicine\"[MeSH] OR \"critical care\"[MeSH] OR \"sepsis\"[MeSH] OR \"respiratory distress syndrome\"[MeSH] OR \"resuscitation\"[MeSH] OR \"heart arrest\"[MeSH] OR \"shock\"[MeSH] OR \"respiration, artificial\"[MeSH])",
             "attempted": true,
             "succeeded": true,
-            "totalFound": 7,
-            "idsFetched": 7,
+            "totalFound": 10,
+            "idsFetched": 10,
             "truncated": false,
             "error": null
           }
         ],
-        "mergedTotal": 160,
+        "mergedTotal": 168,
         "overlapCount": 1,
         "ptOnlyCount": 4,
-        "expandedOnlyCount": 6,
+        "expandedOnlyCount": 9,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan",
         "window": {
-          "minDate": "2026/11/21",
-          "maxDate": "2026/12/21"
+          "minDate": "2026/11/22",
+          "maxDate": "2026/12/22"
         },
         "retmax": 60,
         "topics": [
@@ -75196,7 +75429,7 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 71,
+            "totalFound": 72,
             "idsFetched": 60,
             "truncated": true,
             "error": null
@@ -75205,8 +75438,8 @@
             "id": "pubmed-topic:sepsis_shock",
             "label": "패혈증·쇼크·혈역학",
             "succeeded": true,
-            "totalFound": 11,
-            "idsFetched": 11,
+            "totalFound": 12,
+            "idsFetched": 12,
             "truncated": false,
             "error": null
           },
@@ -75232,8 +75465,8 @@
             "id": "pubmed-topic:neuro",
             "label": "신경 응급",
             "succeeded": true,
-            "totalFound": 17,
-            "idsFetched": 17,
+            "totalFound": 19,
+            "idsFetched": 19,
             "truncated": false,
             "error": null
           },
@@ -75250,8 +75483,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 10,
-            "idsFetched": 10,
+            "totalFound": 11,
+            "idsFetched": 11,
             "truncated": false,
             "error": null
           },
@@ -75268,8 +75501,8 @@
             "id": "pubmed-topic:critical_care_practice",
             "label": "중환자 진료 실무",
             "succeeded": true,
-            "totalFound": 14,
-            "idsFetched": 14,
+            "totalFound": 15,
+            "idsFetched": 15,
             "truncated": false,
             "error": null
           },
@@ -75292,7 +75525,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 149,
+        "topicOnlyCount": 154,
         "ptPmids": [
           "43171626",
           "42860272",
@@ -75303,9 +75536,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 160,
-          "enriched": 160,
-          "withAbstract": 129,
+          "requested": 168,
+          "enriched": 168,
+          "withAbstract": 135,
           "error": null
         }
       },
@@ -75358,8 +75591,10 @@
       ],
       "collectionError": null,
       "fit": {
-        "skipped": "nothing-unscored",
-        "scored": 0
+        "scored": 2,
+        "batches": 1,
+        "failed": 0,
+        "error": null
       },
       "scopeExclusions": [
         {
@@ -75665,6 +75900,13 @@
         },
         {
           "stage": "region",
+          "pmid": "43219474",
+          "title": "Benchmarking Large Language Model Aminoglycoside Renal-Safety Recommendations in Sepsis: A Dual-Cohort ICU Simulation.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "43212039",
           "title": "Association of provider treatment recommendations with caregiver use of oral rehydration salts to treat childhood diarrhoea in India and Nigeria.",
           "region": null,
@@ -75910,6 +76152,13 @@
         },
         {
           "stage": "region",
+          "pmid": "43219748",
+          "title": "Consensus guidelines for the management of pregnant women with moderate to severe traumatic brain injury in countries with limited resources.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "43204140",
           "title": "Effectiveness of a Clinical Practice Guideline for the Care of Patients With Severe Traumatic Brain Injury at Surat Thani Hospital.",
           "region": null,
@@ -75933,6 +76182,13 @@
           "stage": "region",
           "pmid": "43202360",
           "title": "Guidelines in Action: Early Transfer for Hematoma Evacuation in Lobar Intracerebral Hemorrhage.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43199233",
+          "title": "[Guideline for emergency management of traumatic brain injury in severe cold and low-temperature environments (2026 edition)].",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -76106,6 +76362,13 @@
         },
         {
           "stage": "region",
+          "pmid": "42906879",
+          "title": "Clinical nutrition for critically ill patients: A practical appraisal of guideline gaps and perspectives for future research.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "42766836",
           "title": "The 2025 revision of JPOS/JASCC clinical guidelines for delirium in adult patients with cancer: a summary of recommendations.",
           "region": null,
@@ -76171,18 +76434,18 @@
       ],
       "decisions": {
         "queued": 185,
-        "needsReview": 482,
-        "rejected": 141,
+        "needsReview": 483,
+        "rejected": 142,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:39716733",
+        "candidateId": "pmid:42625066",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-21T00:41:58.612Z",
+  "updatedAt": "2026-12-22T02:55:06.763Z",
   "configVersion": "guideline-v2"
 }

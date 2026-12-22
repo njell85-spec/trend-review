@@ -3471,23 +3471,6 @@
       "status": "queued"
     },
     {
-      "pmid": "38388984",
-      "title": "Dyspnoea in acutely ill mechanically ventilated adult patients: an ERS/ESICM statement.",
-      "journal": "Intensive Care Med",
-      "score": 2.2,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "기계환기 환자 호흡곤란 ERS/ESICM — 호흡·기도 핵심",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "38407240",
       "title": "Toward Equitable Kidney Function Estimation in Critical Care Practice: Guidance From the Society of Critical Care Medicine's Diversity, Equity, and Inclusion in Renal Clinical Practice Task Force.",
       "journal": "Crit Care Med",
@@ -18486,6 +18469,92 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "38388984",
+      "title": "Dyspnoea in acutely ill mechanically ventilated adult patients: an ERS/ESICM statement.",
+      "journal": "Intensive Care Med",
+      "score": 2.2,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "기계환기 환자 호흡곤란 ERS/ESICM — 호흡·기도 핵심",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-22",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "38388984",
+          "title": "Dyspnoea in acutely ill mechanically ventilated adult patients: an ERS/ESICM statement.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2024-2-23",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38388984/",
+          "doi": "10.1007/s00134-023-07246-x"
+        },
+        "title_ko": "급성 중증 성인 인공호흡 환자의 호흡곤란(dyspnoea): ERS/ESICM 성명서",
+        "scope_ko": "중환자실에서 침습적 기계환기를 받는 성인 환자의 호흡곤란에 대해 그 정의·병태생리·역학·단기 및 중기 영향·탐지와 정량화·예방과 치료를 문헌과 현행 진료를 토대로 검토한 ERS(유럽호흡기학회)와 ESICM(유럽중환자의학회) 공동 성명서다. 핵심 주장은 호흡곤란을 모든 환자에서 찾아내고 예방하며 완화해야 한다는 것이다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "개요와 범위 — 학회 공동 성명서",
+            "body_ko": "이 성명서는 중증(급성)으로 기계환기를 받는 성인 환자에서 호흡곤란의 유병률, 임상적 의의, 진단, 그리고 관리에 관한 문헌과 현행 진료를 검토한 것이다. 다루는 영역은 정의(definition), 병태생리(pathophysiology), 역학(epidemiology), 단기 및 중기 영향(short- and middle-term impact), 탐지와 정량화(detection and quantification), 예방과 치료(prevention and treatment)이다. 유럽호흡기학회(ERS)와 유럽중환자의학회(ESICM)가 공동으로 작성하였다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "호흡곤란의 의미 — 통증보다 더 나쁠 수 있다",
+            "body_ko": "저자들은 호흡곤란이 인간이 견뎌야 하는 가장 고통스러운 경험 가운데 하나라고 기술한다. 통증과 여러 면에서 유사하지만, 호흡곤란은 원초적 공포 반응(primal fear response)을 불러일으킨다는 점에서 통증보다 훨씬 더 나쁠 수 있다. 그렇기에 호흡곤란은 보편적이면서도 구체적인 주의를 받을 가치가 있으며, 모든 환자에서 반드시 식별·예방·완화되어야 한다고 저자들은 강조한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "역학 — 약 40%가 호소, 평균 강도 VAS 45 mm",
+            "body_ko": "중환자실에서 침습적 기계환기를 받는 환자의 약 40%가 호흡곤란을 호소하며, 그 평균 강도는 0~100 mm 시각아날로그척도(visual analogue scale, VAS)에서 45 mm이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "왜 중환자실에서 특히 문제인가 — 높은 위험과 신호의 장벽",
+            "body_ko": "중환자실의 기계환기 환자는 자신의 생리적 상태 때문에, 그리고 일부 경우에는 기계환기 그 자체 때문에 호흡곤란을 겪을 위험이 높다. 동시에 이들 환자는 자신의 고통을 알릴 수 있는 수단에 장벽을 안고 있다(기관내관 등으로 인해 호소가 제한됨). 이처럼 위험은 높은데 고통을 신호할 길은 막혀 있다는 점이 핵심적 난제다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "핵심 메시지 — 교육·훈련의 필요와 통증 대비 방치된 현실",
+            "body_ko": "이 중대한 임상적 과제를 해결하려면 교육과 훈련이 필요하며, 중환자실 의료진과 환자 모두가 관여해야 한다. 이것이 더욱 중요한 이유는, 통증은 보편적 의료 관심사가 된 반면 기계환기 중환자의 호흡 고통(respiratory suffering)의 식별과 관리에는 거의 관심이 기울여지지 않았기 때문이다.",
+            "origin": "article"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "db410f39777f51eb1990e5adb6d1ee3142f45c738a105a7fa7f7ae14ccfe052e",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-22T03:00:18.258Z",
+          "resultFingerprint": "c89e7c68b2bde33aa40d8a9aeeaa60f9a9183fa566cc83691b7b31dd66ac7ffa",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 0,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "기계환기 환자의 약 40%가 호흡곤란을 겪지만(평균 VAS 45 mm) 삽관으로 호소가 막혀 있어 통증처럼 능동적으로 찾지 않으면 놓치기 쉬우므로, 침상에서 호흡곤란을 통증과 동급의 일상 평가 항목으로 삼을 근거가 된다. 자가보고가 가능한 환자에게는 유도 질문과 NRS(≥4를 유의 역치로)로, 불가능한 환자에게는 IC-RDOS·MV-RDOS 같은 관찰 척도로 선별하고, 안심시키기·비호흡성 자극 감소·호흡기 설정 최적화·안면 기류 등 비약물 수단을 먼저 쓰고 필요 시 약물로 단계적으로 완화한다. 발관 전후 지속되는 호흡곤란은 이탈 실패·재삽관·90일 PTSD 위험과 연관되므로 적극적으로 평가·완화할 근거가 된다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 38388984",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38388984/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-023-07246-x",
+            "url": "https://doi.org/10.1007/s00134-023-07246-x"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18543,9 +18612,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "outcome": "published",
-    "publishedId": "38197931"
+    "publishedId": "38388984"
   },
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }
