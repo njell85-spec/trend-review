@@ -3743,23 +3743,6 @@
       "status": "queued"
     },
     {
-      "pmid": "39235771",
-      "title": "Diagnosis, Risk Stratification, and Treatment of Pericarditis: A Review.",
-      "journal": "JAMA",
-      "score": 2.2,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "심낭염 진단·치료 종설, 응급실 흔한 심혈관 주제",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "39254734",
       "title": "Complement system activation: bridging physiology, pathophysiology, and therapy.",
       "journal": "Intensive Care Med",
@@ -18555,6 +18538,119 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "39235771",
+      "title": "Diagnosis, Risk Stratification, and Treatment of Pericarditis: A Review.",
+      "journal": "JAMA",
+      "score": 2.2,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "심낭염 진단·치료 종설, 응급실 흔한 심혈관 주제",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-23",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "39235771",
+          "title": "Diagnosis, Risk Stratification, and Treatment of Pericarditis: A Review.",
+          "journal": "JAMA",
+          "pubDate": "2024-9-5",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39235771/",
+          "doi": "10.1001/jama.2024.12935"
+        },
+        "title_ko": "심막염의 진단, 위험 계층화, 치료: 종설(Review)",
+        "scope_ko": "이 종설은 급성 심막염과 재발성 심막염을 중심으로, 진단 기준·역학·원인·위험 계층화, 그리고 NSAID·colchicine·코르티코스테로이드·IL-1 차단제, 결핵성 심막염의 항결핵 치료를 아우르는 치료 전략을 다룬다. 응급실에서 비허혈성 흉통의 흔한 원인인 심막염의 평가와 관리가 핵심 대상이다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "중요성(Importance) — 역학과 예후, 생명을 위협하는 합병증",
+            "body_ko": "심막염은 북미와 서유럽에서 비허혈성(nonischemic) 흉통으로 인한 응급실 내원의 최대 5%를 차지한다. 적절한 치료를 받으면 이들 환자의 70~85%는 양호한(benign) 경과를 보인다.\n\n급성 심막염에서 수축성 심막염(constrictive pericarditis, <0.5%)과 심막 압전(pericardial tamponade, <3%)의 발생은 생명을 위협할 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "진단 기준(2가지 이상 충족)",
+            "body_ko": "급성 심막염은 다음 중 2가지 이상이 있을 때 진단한다.\n\n• 누우면(supine) 악화되는 날카롭고 흉막성(pleuritic)인 흉통 — 약 90%\n• 새롭게 나타난 광범위한(widespread) 심전도상 ST분절 상승과 PR분절 저하 — 약 25~50%\n• 새로 생기거나 증가한 심막 삼출, 대개 소량(small) — 약 60%\n• 심막 마찰음(pericardial friction rub) — 30% 미만\n\n각 소견 옆의 백분율은 급성 심막염 환자에서 해당 소견이 관찰되는 대략적 빈도로 저자가 제시한 값이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "원인 — 지역별 분포와 결핵성 심막염",
+            "body_ko": "북미와 서유럽에서 급성 심막염의 가장 흔한 원인은 특발성(idiopathic) 또는 바이러스성이며, 그 다음으로 흔한 것이 심장 시술(cardiac procedures) 또는 수술(operations) 후에 발생하는 심막염이다.\n\n결핵은 유행(endemic) 지역에서 가장 흔한 원인으로, 항결핵 요법(antituberculosis therapy)으로 치료한다. 결핵성 심막염에 동반된 수축성 심막염에 대해서는 코르티코스테로이드 사용을 고려한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "치료 — 급성 특발성 및 심장 시술·수술 후 심막염",
+            "body_ko": "급성 특발성 심막염과 심장 시술·수술 후 심막염의 치료는 고용량 NSAID(nonsteroidal anti-inflammatory drugs) 사용을 포함한다. 용량은 흉통이 소실되고 C-반응단백(C-reactive protein, CRP)이 정상화된 뒤 감량하며, 감량은 전형적으로 수 주에 걸쳐 이루어진다.\n\n이들 환자는 증상 완화와 재발 위험 감소를 위해 3개월간의 colchicine 투여를 받아야 한다. colchicine은 재발을 줄이는 것으로 나타났다(재발 37.5% 대 16.7%; 절대위험감소[absolute risk reduction] 20.8%).",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "재발성 심막염의 치료 — colchicine 연장, 코르티코스테로이드, IL-1 차단제",
+            "body_ko": "심막염이 첫 재발(first recurrence)을 보이면 colchicine을 최소 6개월 이상 지속해야 한다.\n\n심막염이 NSAID와 colchicine로 호전되지 않으면 흔히 코르티코스테로이드를 사용한다.\n\n수년에 걸쳐 나타날 수 있는 다발성 재발(multiple recurrences)을 보이는 일부 환자에서는 interleukin 1(IL-1) 차단제가 효능을 입증하였으며, 코르티코스테로이드보다 선호될 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결론(Conclusions)",
+            "body_ko": "급성 심막염은 비허혈성 흉통의 흔한 원인이다. 결핵은 유행 지역에서 심막염의 주된 원인이며 항결핵 요법으로 치료한다. 북미와 서유럽에서는 심막염이 전형적으로 특발성이거나, 바이러스 감염 이후 발생하거나, 심장 시술·수술 이후 발생한다.\n\nNSAID와 colchicine 치료는 대부분의 환자에서 양호한 예후로 이어지나, 15~30%의 환자는 재발을 겪는다. 다발성 재발성 심막염 환자는 질병 지속 기간이 수년 이상일 수 있고 흔히 코르티코스테로이드로 치료되며, 선택된 환자에서는 스테로이드 절약(steroid-sparing) 요법으로 IL-1 차단제를 사용할 수 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 위험 계층화와 입원 적응증",
+            "body_ko": "※ 아래는 이 논문의 본문을 구하지 못해, 동일 주제를 다룬 ACC의 요약(2015 ESC 심막질환 가이드라인 기반)에서 보강한 내용이다. 이 JAMA 종설 자체가 제시한 수치가 아니라 참고용 임상 맥락이다.\n\n입원을 고려해야 하는 고위험(high-risk) 소견: 고열(>38°C), 아급성(subacute) 발병, 대량 심막 삼출 또는 압전, 1주간의 항염증 치료에 무반응, 심근 침범(myocardial involvement)의 증거. 추가 위험인자로 면역억제 상태, 경구 항응고제 사용, 외상이 있다.\n\n진단 시 염증 지표와 심근 손상 지표 검사가 권고되며, 진단이 불확실하거나 심초음파가 제한적이거나 심근 침범이 의심될 때 심장 MRI가 도움이 된다.\n— 보강 출처: ACC Ten Points to Remember: Management of Acute and Recurrent Pericarditis (https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/01/07/10/59/Management-of-Acute-and-Recurrent-Pericarditis)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember: Management of Acute and Recurrent Pericarditis",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/01/07/10/59/Management-of-Acute-and-Recurrent-Pericarditis"
+          },
+          {
+            "heading_ko": "[웹 보강] 생명을 위협하는 합병증의 처치 — 압전과 수축성 심막염",
+            "body_ko": "※ 이 절은 논문 본문 대신 ACC 요약에서 보강한 임상 맥락이다(본 종설 초록은 이 합병증의 발생률만 제시함).\n\n심막 압전(cardiac tamponade)은 즉시 배액이 필요하며, 배액은 대개 영상 유도 하 경피적으로 시행하나 일부는 수술이 필요하다.\n\n수축성 심막염(constrictive pericarditis)은 거의 모든 심막질환을 합병할 수 있다. 진단은 침상 소견과 심초음파를 결합하며, 심장 MRI가 LGE를 통해 활동성 심막 염증을 확인·검출할 수 있고, 비침습 검사가 불명확하면 침습적 혈역학 카테터 검사가 필요할 수 있다. 염증성 구축에는 항염증 치료와(용적 과부하 시) 신중한 이뇨를, 활동성 염증 없는 만성 구축에는 근치적 심막절제술을 고려한다.\n— 보강 출처: ACC Ten Points to Remember: Management of Acute and Recurrent Pericarditis (https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/01/07/10/59/Management-of-Acute-and-Recurrent-Pericarditis)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember: Management of Acute and Recurrent Pericarditis",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/01/07/10/59/Management-of-Acute-and-Recurrent-Pericarditis"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "03a26e08922eb8cbbd13a668bac0cef9c850613fc5c4cc247ef19aeb93ab20f3",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-23T01:44:15.490Z",
+          "resultFingerprint": "d1e541ea7cc871ec7868d3532be68da70e1d17d51e7fd3b3e4a1db47863a7404",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "응급실·중환자실에서 급성 심막염은 2-of-4 기준(흉막성 흉통, 광범위 ST상승·PR저하, 신규/증가 삼출, 마찰음)으로 진단하고, 특발성·시술후 심막염은 고용량 NSAID + 3개월 colchicine을 1차로 쓰되 흉통 소실과 CRP 정상화를 감량 기준으로 삼는다. 첫 재발 시 colchicine은 최소 6개월로 연장하고, 코르티코스테로이드는 NSAID+colchicine 실패 시로 미루며 다발성 재발에는 스테로이드 절약 목적의 IL-1 차단제를 고려한다. 압전(<3%)과 수축성 심막염(<0.5%)은 드물지만 치명적이므로 조기 식별이 필요하고, 결핵 유행 지역에서는 결핵성 원인과 항결핵 치료를 염두에 둔다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 39235771",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39235771/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1001/jama.2024.12935",
+            "url": "https://doi.org/10.1001/jama.2024.12935"
+          },
+          {
+            "label": "웹 — JAMA Patient Page — What Is Pericarditis? (이 종설을 인용한 공개 환자 페이지)",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/2830037"
+          },
+          {
+            "label": "웹 — ACC Ten Points to Remember: Management of Acute and Recurrent Pericarditis",
+            "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/01/07/10/59/Management-of-Acute-and-Recurrent-Pericarditis"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18612,9 +18708,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "outcome": "published",
-    "publishedId": "38388984"
+    "publishedId": "39235771"
   },
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-23"
 }

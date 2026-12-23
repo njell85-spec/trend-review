@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "43025026",
-      "title": "The association between normal capillary refill time and 28-day mortality in septic shock patients subjected to early hemodynamic resuscitation.",
-      "journal": "Journal of critical care",
-      "score": 7.9,
-      "topic": "sepsis_shock",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.9,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "43167898",
       "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
       "journal": "Critical care (London, England)",
@@ -1245,6 +1230,22 @@
       },
       "addedAt": "2026-12-08",
       "publishedAt": "2026-12-22"
+    },
+    {
+      "pmid": "43025026",
+      "title": "The association between normal capillary refill time and 28-day mortality in septic shock patients subjected to early hemodynamic resuscitation.",
+      "journal": "Journal of critical care",
+      "score": 7.9,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.9,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-23"
     }
   ],
   "rejected": [
@@ -1260,9 +1261,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "outcome": "published",
-    "publishedId": "42264174"
+    "publishedId": "43025026"
   },
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-23"
 }
