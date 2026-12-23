@@ -7448,6 +7448,57 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-23",
+      "pmid": "43025026",
+      "title": "The association between normal capillary refill time and 28-day mortality in septic shock patients subjected to early hemodynamic resuscitation.",
+      "title_ko": "조기 혈역학적 소생술을 받은 패혈성 쇼크 환자에서 정상 모세혈관 재충전 시간(CRT)과 28일 사망률의 연관성",
+      "journal": "Journal of critical care",
+      "doi": "10.1016/j.jcrc.2026.155827",
+      "badge": "초록 + 레지스트리",
+      "clinicalQuestion_ko": "프로토콜 기반 조기 혈역학적 소생술을 받는 패혈성 쇼크 환자에서, 추가적인 혈역학 최적화를 유발하지 않는 정상 기저 CRT(≤3초)가 비정상 기저 CRT(>3초)에 비해 더 낮은 28일 사망률과 연관되는가?",
+      "pico": {
+        "population": "[Latin America] All randomized patients from the ANDROMEDA-SHOCK 1 and 2 trials with septic shock undergoing protocolized resuscitation; among 1885 patients, 691 (36.7%) had normal baseline CRT. Per the trial registry (NCT03078712), inclusion was septic shock diagnosed at ICU admission per Sepsis-3 (septic patients with hypotension requiring norepinephrine to maintain MAP ≥65 mmHg, and serum lactate >2 mmol/L after initial fluid resuscitation of at least 20 mL/kg in one hour); key exclusions included pregnancy, do-not-resuscitate status, Child B or C liver cirrhosis, active bleeding, acute hematological malignancy, severe concomitant ARDS, and >4 h after meeting septic shock criteria.",
+        "intervention": "Normal baseline capillary refill time (CRT), classified as ≤3 s, resulting in no additional attempts to optimize hemodynamics; despite normal CRT, many had abnormal hemodynamic features: 335 (48.5%) heart rate >100/min, 258 (37.3%) systolic arterial pressure <100 mmHg, 152 (22.0%) mean arterial pressure <65 mmHg, 157 (22.7%) diastolic arterial pressure <50 mmHg, and 683 (98.8%) lactate >2 mmol/L.",
+        "comparison": "Abnormal baseline CRT, classified as >3 s.",
+        "outcome": "Primary outcome was 28-day mortality (all-cause), analyzed using Cox proportional hazards regression. Patients with normal baseline CRT had significantly lower 28-day mortality than those with abnormal CRT (21.1% vs. 34.3%; HR 0.61, 95% CI 0.50–0.74; p < 0.001)."
+      },
+      "pico_ko": {
+        "population": "[중남미] ANDROMEDA-SHOCK 1 및 2 시험에서 무작위 배정된 전체 패혈성 쇼크 환자로, 프로토콜 기반 소생술을 받았으며 총 1885명 중 691명(36.7%)이 정상 기저 CRT를 가졌다. 시험 등록부(NCT03078712)에 따르면 포함 기준은 Sepsis-3에 따라 ICU 입실 시 진단된 패혈성 쇼크(저혈압으로 MAP ≥65 mmHg 유지를 위해 norepinephrine이 필요하고, 1시간 내 최소 20 mL/kg 초기 수액 소생 후 혈중 lactate >2 mmol/L인 환자)였고, 주요 제외 기준은 임신, DNR 상태, Child B 또는 C 간경변, 활동성 출혈, 급성 혈액암, 중증 동반 ARDS, 패혈성 쇼크 기준 충족 후 4시간 초과 등이었다.",
+        "intervention": "정상 기저 CRT(≤3초로 분류)로, 추가적인 혈역학 최적화 시도를 유발하지 않았다. 정상 CRT에도 불구하고 상당수가 비정상 혈역학 소견을 보였다: 335명(48.5%) 심박수 >100/min, 258명(37.3%) 수축기 동맥압 <100 mmHg, 152명(22.0%) 평균 동맥압 <65 mmHg, 157명(22.7%) 이완기 동맥압 <50 mmHg, 683명(98.8%) lactate >2 mmol/L.",
+        "comparison": "비정상 기저 CRT(>3초로 분류).",
+        "outcome": "일차 결과는 28일(전원인) 사망률로 Cox proportional hazards 회귀로 분석하였다. 정상 기저 CRT 환자는 비정상 CRT 환자보다 유의하게 낮은 28일 사망률을 보였다(21.1% vs. 34.3%; HR 0.61, 95% CI 0.50–0.74; p < 0.001)."
+      },
+      "keyFindings": [
+        "Among 1885 septic shock patients from ANDROMEDA-SHOCK 1 and 2, 691 (36.7%) had normal baseline CRT (≤3 s).",
+        "Normal baseline CRT was associated with significantly lower 28-day mortality than abnormal CRT (21.1% vs. 34.3%; HR 0.61, 95% CI 0.50–0.74; p < 0.001), with a similar finding for 90-day mortality (25.9% vs. 40.6%; HR 0.61, 95% CI 0.52–0.73; p < 0.001).",
+        "Despite normal CRT, many patients had abnormal hemodynamics — 98.8% (683) had lactate >2 mmol/L, 48.5% (335) heart rate >100/min, and 22.0% (152) MAP <65 mmHg — and mortality remained quite high (21.1% at 28 days)."
+      ],
+      "keyFindings_ko": [
+        "ANDROMEDA-SHOCK 1 및 2의 패혈성 쇼크 환자 1885명 중 691명(36.7%)이 정상 기저 CRT(≤3초)를 보였다.",
+        "정상 기저 CRT는 비정상 CRT보다 유의하게 낮은 28일 사망률과 연관되었고(21.1% vs. 34.3%; HR 0.61, 95% CI 0.50–0.74; p < 0.001), 90일 사망률에서도 유사했다(25.9% vs. 40.6%; HR 0.61, 95% CI 0.52–0.73; p < 0.001).",
+        "정상 CRT에도 불구하고 상당수가 비정상 혈역학을 보였고(683명[98.8%] lactate >2 mmol/L, 335명[48.5%] 심박수 >100/min, 152명[22.0%] MAP <65 mmHg), 사망률은 여전히 상당히 높았다(28일 21.1%)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 43025026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43025026/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.jcrc.2026.155827",
+          "url": "https://doi.org/10.1016/j.jcrc.2026.155827"
+        },
+        {
+          "label": "ClinicalTrials.gov — NCT03078712 (구조화 레지스트리)",
+          "url": "https://clinicaltrials.gov/study/NCT03078712"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract+registry",
+      "dossier": null,
+      "pdfLink": null
     }
   ],
   "driveState": {
