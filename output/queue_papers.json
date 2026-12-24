@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "43167898",
-      "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
-      "journal": "Critical care (London, England)",
-      "score": 7.5,
-      "topic": "endo_metabolic",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.5392,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "42302399",
       "title": "Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial.",
       "journal": "Critical care medicine",
@@ -1246,6 +1231,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-23"
+    },
+    {
+      "pmid": "43167898",
+      "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+      "journal": "Critical care (London, England)",
+      "score": 7.5,
+      "topic": "endo_metabolic",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.5392,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-24"
     }
   ],
   "rejected": [
@@ -1261,9 +1262,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "outcome": "published",
-    "publishedId": "43025026"
+    "publishedId": "43167898"
   },
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }

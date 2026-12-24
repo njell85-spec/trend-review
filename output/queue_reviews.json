@@ -3896,23 +3896,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "37014337",
-      "title": "Diagnosis and Treatment of Acute Myocarditis: A Review.",
-      "journal": "JAMA",
-      "score": 1.8,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "급성 심근염 종설, 심장응급 핵심 복습감",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "37052436",
       "title": "Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU: Neurology, Peri-Transplant Medicine, Infectious Disease, and Gastroenterology Considerations.",
       "journal": "Crit Care Med",
@@ -18651,6 +18634,128 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "37014337",
+      "title": "Diagnosis and Treatment of Acute Myocarditis: A Review.",
+      "journal": "JAMA",
+      "score": 1.8,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "급성 심근염 종설, 심장응급 핵심 복습감",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-24",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "37014337",
+          "title": "Diagnosis and Treatment of Acute Myocarditis: A Review.",
+          "journal": "JAMA",
+          "pubDate": "2023-4-5",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/37014337/",
+          "doi": "10.1001/jama.2023.3371"
+        },
+        "title_ko": "급성 심근염의 진단과 치료: 리뷰",
+        "scope_ko": "바이러스·전신 자가면역질환·약물·백신 등 다양한 원인으로 생기는 성인 급성 심근염의 역학, 임상 양상, 진단(바이오마커·심전도·심초음파·심장 MRI·심내막심근생검), 중증도에 따른 치료와 예후를 정리한 JAMA 종설이다. 특정 조직형(호산구성·거대세포성)과 전신 자가면역질환 동반 심근염에서의 면역억제 치료와 그 근거의 한계까지 다룬다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "중요성(Importance) — 정의와 질병 부담",
+            "body_ko": "급성 심근염은 심근에 대한 갑작스러운 염증성 손상으로 정의된다. 전 세계적으로 매년 약 10만 명당 4~14명에게 발생하며, 사망률은 약 1~7%로 보고된다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "관찰(Observations) — 원인",
+            "body_ko": "심근염의 가장 흔한 원인은 다음과 같다. ① 바이러스(예: 인플루엔자, 코로나바이러스), ② 전신 자가면역질환(예: 전신홍반루푸스, SLE), ③ 약물(예: 면역관문억제제, immune checkpoint inhibitors), ④ 백신(두창(smallpox) 백신과 mRNA COVID-19 백신 포함).",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "관찰 — 임상 양상",
+            "body_ko": "급성 심근염 성인 환자의 약 82~95%가 흉통으로 내원하고, 19~49%는 호흡곤란을, 5~7%는 실신을 호소한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "관찰 — 진단",
+            "body_ko": "심근염은 내원 당시의 증상, 트로포닌 등 바이오마커 상승, ST 분절의 심전도 변화, 심초음파에서의 벽운동 이상(wall motion abnormality) 또는 벽 비후(wall thickening) 소견으로 의심할 수 있다. 확진을 위해서는 심장 자기공명영상(cardiac MRI) 또는 심내막심근생검(endomyocardial biopsy)이 필요하다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "관찰 — 치료와 경과·예후",
+            "body_ko": "치료는 급성도, 중증도, 임상 양상, 원인에 따라 달라진다.\n\n심근염으로 입원한 환자의 약 75%는 합병증 없는 경과(uncomplicated course)를 보이며, 이 경우 사망률은 약 0%이다. 이와 대조적으로 급성 심부전이나 심실성 부정맥으로 합병된 급성 심근염은 원내 사망 또는 심장이식 필요가 약 12%에 이른다.\n\n환자의 약 2~9%는 혈역학적 불안정(말단 장기 관류를 적절히 유지하지 못하는 상태)을 보여, 기능 회복을 돕기 위해 강심제(inotropic agents)나 체외생명유지장치(extracorporeal life support) 같은 기계적 순환 보조장치가 필요하다. 이들 환자의 60일 시점 사망 또는 심장이식 비율은 약 28%이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "관찰 — 면역억제 치료",
+            "body_ko": "면역억제 치료(예: 코르티코스테로이드)는 호산구성(eosinophilic) 또는 거대세포성(giant cell) 심근 침윤을 특징으로 하는 심근염, 또는 전신 자가면역질환에 의한 심근염 환자에게 적절하다. 다만 심근염 환자의 예후를 개선하기 위해 구체적으로 어떤 면역세포를 표적해야 하는지는 아직 불분명하다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "결론 및 의의(Conclusions and Relevance)",
+            "body_ko": "급성 심근염은 매년 약 10만 명당 4~14명에게 발생한다. 1차 치료는 급성도·중증도·임상 양상·원인에 따라 달라지며 지지 치료(supportive care)를 포함한다. 코르티코스테로이드가 특정 형태의 심근염(예: 호산구성 또는 거대세포성 침윤)에 흔히 사용되지만, 이 관행은 일화적 근거(anecdotal evidence)에 기반한 것이며, 급성 심근염의 최적 치료 중재에 대한 무작위 임상시험이 필요하다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 환자용 요약 — 증상, 백신 대 감염 위험, 운동 제한",
+            "body_ko": "이 JAMA 종설의 공개 동반 페이지(JAMA Patient Page)에서 환자용으로 정리한 내용이다. 증상은 흉통, 호흡곤란, 두근거림(palpitation)이며 드물게 실신이 나타난다. 상당수 환자는 발병 전 발열·피로·기침·오심·구토·복통 같은 독감 유사 증상을 겪는다.\n\n가장 흔한 원인은 코로나바이러스·인플루엔자·parvovirus B19 등 바이러스 감염이며, 일부 자가면역질환(루푸스), 일부 약물(면역관문억제제), 일부 백신(mRNA COVID-19 및 두창 백신)과도 연관된다. 중요한 점으로, 심근염 위험은 mRNA COVID-19 백신 접종 후보다 SARS-CoV-2 감염 후가 상당히 더 높다고 명시한다. 발생률은 10만 명당 연 4~14명이며, 남성에서 더 흔하고 흔히 30~45세에 발생하지만 소아·청소년·고령자에서도 생길 수 있다.\n\n경과는 대부분 심각한 후유증을 남기지 않으나, 약 25%는 심장 수축력 저하, 심장 리듬 이상, 또는 급성 심부전을 겪고, 3~9%는 심인성 쇼크(cardiogenic shock)로 진행하며, 약 1~7%는 급성 심근염으로 사망한다. 흉통은 보통 아스피린을 포함한 NSAID로 치료하고, 자가면역 연관 사례는 스테로이드(필요 시 추가 면역억제제)로 치료하며, 원인 약물은 중단한다. 심부전·심인성 쇼크 환자는 긴밀한 입원 모니터링이 필요하고 대동맥내풍선펌프(IABP)나 ECMO 같은 보조장치가 필요할 수 있으며, 실패 시 좌심실보조장치(LVAD)나 심장이식을 고려한다. 진단 후 3~6개월간 격렬한 신체활동을 피하도록 권고되는 경우가 많다.\n— 보강 출처: JAMA Patient Page, 'What Is Acute Myocarditis?' (이 종설의 공개 동반 페이지) (https://jamanetwork.com/journals/jama/fullarticle/2807985)",
+            "origin": "augmented",
+            "sourceLabel": "JAMA Patient Page, 'What Is Acute Myocarditis?' (이 종설의 공개 동반 페이지)",
+            "sourceUrl": "https://jamanetwork.com/journals/jama/fullarticle/2807985"
+          },
+          {
+            "heading_ko": "[웹 보강] 위험 계층화와 생검·치료의 세부 — 동일 저자의 2024 최신지견",
+            "body_ko": "같은 제1저자(Ammirati)의 권위 있는 후속 종설에서 본 JAMA 리뷰의 임상 분류와 치료 틀을 더 구체적으로 제시한 내용으로, 침상 활용을 돕기 위해 보강한다(수치는 해당 2차 출처 기준).\n\n임상 분류: 약 75%는 합병증 없는 경과로 원내 사망률이 약 0%이다. 약 25%는 '합병된 임상 양상(complicated clinical presentation, CCP)' — 초기 심초음파에서 LVEF <50%, 심실성 부정맥, 또는 급성 심부전(전격성 포함) — 을 보이며 원내 사망 또는 이식이 12%, 5년 시점 15%에 이른다. 전격성 심근염(fulminant myocarditis)은 3~9%에서 나타나고 입원 시 또는 입원 48시간 내 심인성 쇼크로 정의되며, 60일 사망 또는 심장이식(HTx) 약 28%, 7년 시점 48%이다.\n\n심내막심근생검(EMB): 보고된 민감도는 21~39%이며 약 25%에서 치료 방침을 바꾼다. 수율이 가장 높은 상황은 ① 2주 이내 새로 발생한 심부전으로 좌심실이 정상~경도 확장이면서 혈역학적 손상이 있는 경우, ② 알레르기 반응이나 호산구증가증과 연관된 확장성 심근병증형 심부전, ③ 좌심실 확장과 함께 심실성 부정맥 또는 2~3도 방실차단이 있거나 2주 내 심부전 치료에 반응하지 않는 2주~3개월 발병 심부전이다.\n\n치료: 전문가 합의는 호산구성 심근염, 거대세포성 심근염(GCM), 심장 유육종증(cardiac sarcoidosis), 면역관문억제제 연관 심근염, 전신 자가면역질환 동반 심근염에 면역억제를 권고한다. GCM은 대개 병합 면역억제가 필요하며 전격성 GCM에서는 60일 조기 사망 또는 이식이 최대 62.5%에 이른다. 전격성 호산구성·림프구성 심근염의 60일 사망 또는 이식은 각각 26.3%, 21.0%였다. 고용량 메틸프레드니솔론 펄스 요법이 염증을 줄일 수 있으나 근거는 제한적이며, 전격성 포함 중증 림프구성 심근염에서 조기 고용량 메틸프레드니솔론을 검증하는 MYTHS 시험(NCT05150704)이 진행 중이다. 저자들은 신속한 인지, 허브센터 의뢰, 적극적·적시의 일시적 기계적 순환 보조(t-MCS), 48시간 내 생검, 특정 원인에 대한 코르티코스테로이드로 구성된 'R2ABC' 번들을 제시한다.\n— 보강 출처: Ammirati et al., 'Acute myocarditis: 2024 state of the art', European Heart Journal Supplements (https://academic.oup.com/eurheartjsupp/article/27/Supplement_1/i56/8023327)",
+            "origin": "augmented",
+            "sourceLabel": "Ammirati et al., 'Acute myocarditis: 2024 state of the art', European Heart Journal Supplements",
+            "sourceUrl": "https://academic.oup.com/eurheartjsupp/article/27/Supplement_1/i56/8023327"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "7aeb0cd1b56a3dc665562789086e520f35906205056ecbcd30ab9442d32367aa",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-24T01:47:09.318Z",
+          "resultFingerprint": "818360d96d0d9937bfd36da903cc24a7dc0639f308d3a787ed47050a91089ff5",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 3,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "흉통·호흡곤란으로 내원한 환자에서 트로포닌 상승과 ST 변화·벽운동 이상이 있으면 급성 심근염을 감별에 두되, 확진은 심장 MRI 또는 심내막심근생검이 필요함을 인지한다. 환자의 약 75%는 합병증 없이 사망률 ~0%이지만, LVEF 저하·심실성 부정맥·급성 심부전(CCP)이 동반되면 원내 사망/이식 ~12%, 혈역학적 불안정(전격성)에서는 60일 ~28%로 급증하므로 조기 위험 계층화와 강심제·ECMO 등 기계적 순환 보조로의 신속한 상향이 핵심이다. 코르티코스테로이드 면역억제는 호산구성·거대세포성·전신 자가면역질환 동반 심근염에 한정해 적용하되, 그 근거가 일화적 수준이고 무작위 시험이 부족함을 염두에 둔다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 37014337",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37014337/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1001/jama.2023.3371",
+            "url": "https://doi.org/10.1001/jama.2023.3371"
+          },
+          {
+            "label": "웹 — JAMA abstract — Diagnosis and Treatment of Acute Myocarditis: A Review (Ammirati & Moslehi, 2023)",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2023.3371"
+          },
+          {
+            "label": "웹 — JAMA Patient Page — What Is Acute Myocarditis? (companion to this review)",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/2807985"
+          },
+          {
+            "label": "웹 — Ammirati et al., Acute myocarditis: 2024 state of the art (Eur Heart J Suppl)",
+            "url": "https://academic.oup.com/eurheartjsupp/article/27/Supplement_1/i56/8023327"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18708,9 +18813,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "outcome": "published",
-    "publishedId": "39235771"
+    "publishedId": "37014337"
   },
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }

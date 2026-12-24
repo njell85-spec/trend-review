@@ -393,86 +393,6 @@
       "lineageReason": "co-publication-not-new-edition"
     },
     {
-      "id": "pmid:39297198",
-      "pmid": "39297198",
-      "title": "Management of Patients With Cardiac Arrest Requiring Interfacility Transport: A Scientific Statement From the American Heart Association.",
-      "pubDate": "2024 Oct 29",
-      "journal": "Circulation",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "discoveredBy": [
-        "pubmed-title",
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-08-17T04:35:33.642Z",
-      "abstract": "People who experience out-of-hospital cardiac arrest often require care at a regional center for continued treatment after resuscitation, but many do not initially present to the hospital where they will be admitted. For patients who require interfacility transport after cardiac arrest, the decision to transfer between centers is complex and often based on individual clinical characteristics, resources at the presenting hospital, and available transport resources. Once the decision has been made to transfer a patient after cardiac arrest, there is little direct guidance on how best to provide interfacility transport. Accepting centers depend on transferring emergency departments and emergency medical services professionals to make important and nuanced decisions about postresuscitation care that may determine the efficacy of future treatments. The consequences of early care are greater when transport delays occur, which is common in rural areas or due to inclement weather. Challenges of providing interfacility transfer services for patients who have experienced cardiac arrest include varying expertise of clinicians, differing resources available to them, and nonstandardized communication between transferring and receiving centers. Although many aspects of care are insufficiently studied to determine implications for specific out-of-hospital treatment on outcomes, a general approach of maintaining otherwise recommended postresuscitation care during interfacility transfer is reasonable. This includes close attention to airway, vascular access, ventilator management, sedation, cardiopulmonary monitoring, antiarrhythmic treatments, blood pressure control, temperature control, and metabolic management. Patient stability for transfer, equity and inclusion, and communication also must be considered. Many of these aspects can be delivered by protocol-driven care.",
-      "meshTerms": [
-        "Humans",
-        "Out-of-Hospital Cardiac Arrest",
-        "American Heart Association",
-        "Patient Transfer",
-        "United States",
-        "Cardiopulmonary Resuscitation",
-        "Emergency Medical Services",
-        "Transportation of Patients",
-        "Heart Arrest"
-      ],
-      "keywords": [
-        "AHA Scientific Statements",
-        "heart arrest",
-        "out-of-hospital cardiac arrest",
-        "patient transfer"
-      ],
-      "doi": "10.1161/CIR.0000000000001282",
-      "pmcid": "PMC11669938",
-      "region": "us",
-      "by": "org-name",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": true,
-        "approvedOrgPath": false,
-        "normativeContent": true,
-        "explicitRecommendation": true,
-        "officialDocument": false,
-        "organizationId": "aha"
-      },
-      "priority": 10.267559726807583,
-      "breakdown": {
-        "authority": 4,
-        "topic": 4,
-        "recency": 0.26755972680758255,
-        "scope": 0,
-        "confidence": 2
-      },
-      "organizationId": "aha",
-      "tier": 1,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "guideline",
-      "documentType": "scientific-statement",
-      "reasons": [
-        "format-evidence",
-        "publisher-evidence",
-        "normative-evidence"
-      ],
-      "lastSeenAt": "2026-08-17T04:36:16.922Z",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "심정지 후 병원간 이송 성명, 소생 실무 관련",
-        "at": "2026-08-17T04:43:32.344Z"
-      },
-      "lineageKey": "aha|management-patients-with-cardiac-arrest-requiring-interfacility-transport-from",
-      "supersedes": [],
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
-    },
-    {
       "id": "pmid:39151721",
       "pmid": "39151721",
       "title": "Performance of the ERC/ESICM-recommendations for neuroprognostication after cardiac arrest: Insights from a prospective multicenter cohort.",
@@ -41045,7 +40965,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -42108,7 +42028,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "esc|artificial-intelligence-predicted-heart-failure",
       "supersedes": [],
       "llmFit": {
@@ -43158,7 +43078,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -43520,7 +43440,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -43904,7 +43824,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "unknown|sudden-unexpected-death-epilepsy-italian-expert-risk-mechanisms-prevention-therapeutic-strategies",
       "supersedes": [],
       "llmFit": {
@@ -44316,7 +44236,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -46203,7 +46123,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -46283,7 +46203,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -46855,7 +46775,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -46935,7 +46855,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -47079,7 +46999,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47160,7 +47080,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47236,7 +47156,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47314,7 +47234,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47385,7 +47305,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -47474,7 +47394,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -47552,7 +47472,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -47615,7 +47535,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -47688,7 +47608,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -47756,7 +47676,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -47817,7 +47737,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -47880,7 +47800,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -47950,7 +47870,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -48027,7 +47947,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48103,7 +48023,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48170,7 +48090,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -48242,7 +48162,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "lineageKey": "unknown|ers-esrs-clinical-practice-continuous-positive-airway-pressure-treatment-adult-obstructive-sleep-apnoea",
       "supersedes": [],
       "lineageReview": false,
@@ -48304,7 +48224,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -48382,13 +48302,82 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2026-12-24T01:41:45.385Z",
       "llmFit": {
         "version": 1,
         "score": 4,
         "keep": false,
         "reason": "외래 중환자 윤리 합의문 — 침상 판단 변화는 제한적, 인접",
         "at": "2026-12-22T02:50:24.683Z"
+      }
+    },
+    {
+      "id": "pmid:43228762",
+      "pmid": "43228762",
+      "title": "General practitioners' barriers to implementing COPD guideline‑based care for their patients: the Greek COPD COCARE study.",
+      "pubDate": "2026 Dec 22",
+      "journal": "NPJ primary care respiratory medicine",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
+      "abstract": "Although adherence to COPD guidelines among general practitioners (GPs) is essential for providing effective patient care, studies indicate significant variation in their implementation. The present study aimed to investigate the barriers to providing COPD guideline-based care among GPs in Greece, and explore potential solutions to mitigate guideline non-adherence. This qualitative study was conducted within the COPD-focused study \"COCARE - usual primary care vs collaborative care in primary care patients with COPD\" in eight primary care practices in Crete (rural and urban), Greece. Ten GPs from these practices participated in semi-structured interviews. An interview guide was developed to explore barriers and challenges GPs face in providing COPD guideline-based care in primary care settings. In addition, potential intervention strategies to improve COPD guideline adherence are also discussed. Thematic analysis with an inductive approach is used to analyse the data. Barriers to providing care and following COPD guidelines include lack of awareness and familiarity with guidelines, lack of agreement and skills to provide patient assessment and education, time constraints and heavy workload, organisational constraints such as lack of equipment and services, limited patients' resources and poor adherence, and lack of interdisciplinary communication. In this context, potential solutions that derived from GPs that may foster implementation and adherence to COPD guidelines focus on dissemination and continuing education, development of short, user-friendly guidelines specifically for primary care, improvements in the organisation of care, and stronger multiprofessional collaboration within primary care and between primary and secondary care. In conclusion, our results suggest that providing COPD guideline-based care in primary care remains challenging due to personal and external barriers of GPs. Although findings are based on a small, purposively selected group of relatively COPD-engaged GPs, they suggest the need for a multifaceted approach with administrative and policy changes to achieve better adherence to COPD guidelines.",
+      "meshTerms": [
+        "Pulmonary Disease, Chronic Obstructive",
+        "Humans",
+        "Greece",
+        "Guideline Adherence",
+        "General Practitioners",
+        "Primary Health Care",
+        "Practice Guidelines as Topic",
+        "Qualitative Research",
+        "Male",
+        "Attitude of Health Personnel"
+      ],
+      "keywords": [],
+      "doi": "10.1038/s41533-026-00588-1",
+      "pmcid": "",
+      "region": "eu",
+      "by": "nationality",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": false,
+        "explicitRecommendation": false,
+        "officialDocument": false,
+        "organizationId": null
+      },
+      "priority": 7,
+      "breakdown": {
+        "authority": 0,
+        "topic": 4,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 1
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "needsReview",
+      "verdict": "needsReview",
+      "documentType": "guideline",
+      "reasons": [
+        "insufficient-positive-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-24T01:41:45.386Z",
+      "llmFit": {
+        "version": 1,
+        "score": 1,
+        "keep": false,
+        "reason": "일차진료 COPD 지침 이행 장벽 연구, 응급·중환자 무관",
+        "at": "2026-12-24T01:41:47.617Z"
       }
     }
   ],
@@ -69558,6 +69547,165 @@
         ]
       },
       "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "pmid:39297198",
+      "pmid": "39297198",
+      "title": "Management of Patients With Cardiac Arrest Requiring Interfacility Transport: A Scientific Statement From the American Heart Association.",
+      "pubDate": "2024 Oct 29",
+      "journal": "Circulation",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "discoveredBy": [
+        "pubmed-title",
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-08-17T04:35:33.642Z",
+      "abstract": "People who experience out-of-hospital cardiac arrest often require care at a regional center for continued treatment after resuscitation, but many do not initially present to the hospital where they will be admitted. For patients who require interfacility transport after cardiac arrest, the decision to transfer between centers is complex and often based on individual clinical characteristics, resources at the presenting hospital, and available transport resources. Once the decision has been made to transfer a patient after cardiac arrest, there is little direct guidance on how best to provide interfacility transport. Accepting centers depend on transferring emergency departments and emergency medical services professionals to make important and nuanced decisions about postresuscitation care that may determine the efficacy of future treatments. The consequences of early care are greater when transport delays occur, which is common in rural areas or due to inclement weather. Challenges of providing interfacility transfer services for patients who have experienced cardiac arrest include varying expertise of clinicians, differing resources available to them, and nonstandardized communication between transferring and receiving centers. Although many aspects of care are insufficiently studied to determine implications for specific out-of-hospital treatment on outcomes, a general approach of maintaining otherwise recommended postresuscitation care during interfacility transfer is reasonable. This includes close attention to airway, vascular access, ventilator management, sedation, cardiopulmonary monitoring, antiarrhythmic treatments, blood pressure control, temperature control, and metabolic management. Patient stability for transfer, equity and inclusion, and communication also must be considered. Many of these aspects can be delivered by protocol-driven care.",
+      "meshTerms": [
+        "Humans",
+        "Out-of-Hospital Cardiac Arrest",
+        "American Heart Association",
+        "Patient Transfer",
+        "United States",
+        "Cardiopulmonary Resuscitation",
+        "Emergency Medical Services",
+        "Transportation of Patients",
+        "Heart Arrest"
+      ],
+      "keywords": [
+        "AHA Scientific Statements",
+        "heart arrest",
+        "out-of-hospital cardiac arrest",
+        "patient transfer"
+      ],
+      "doi": "10.1161/CIR.0000000000001282",
+      "pmcid": "PMC11669938",
+      "region": "us",
+      "by": "org-name",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": "aha"
+      },
+      "priority": 10.267559726807583,
+      "breakdown": {
+        "authority": 4,
+        "topic": 4,
+        "recency": 0.26755972680758255,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "aha",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "scientific-statement",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence",
+        "normative-evidence"
+      ],
+      "lastSeenAt": "2026-08-17T04:36:16.922Z",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "심정지 후 병원간 이송 성명, 소생 실무 관련",
+        "at": "2026-08-17T04:43:32.344Z"
+      },
+      "lineageKey": "aha|management-patients-with-cardiac-arrest-requiring-interfacility-transport-from",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "39297198",
+          "title": "Management of Patients With Cardiac Arrest Requiring Interfacility Transport: A Scientific Statement From the American Heart Association.",
+          "journal": "Circulation",
+          "pubDate": "2024 Oct 29",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39297198/",
+          "doi": "10.1161/CIR.0000000000001282"
+        },
+        "org": "AHA",
+        "version": "2024",
+        "title_ko": "심정지 후 병원 간 이송(Interfacility Transport)이 필요한 환자의 관리: 미국심장협회(AHA) 과학 성명서",
+        "scope_ko": "원외 심정지에서 소생된 뒤 소생 후 집중치료·원인 치료를 위해 지역 거점병원으로 병원 간 이송(IFT)이 필요한 환자를 대상으로, 이송 결정이 내려진 이후 '어떻게 안전하고 신속하게 이송할 것인가'에 초점을 둔 성명서다. 이송 팀 구성·수준, 이송 전 안정화, 이송 중 기도·호흡기·순환·체온·대사 관리, 의사소통과 지역 치료체계, 형평성(DEI) 및 연구 공백을 포괄한다(권고의 공식 Class/Level은 과학 성명서 특성상 대부분 부여되지 않고 'reasonable/advise' 수준의 서술형 권고).",
+        "summary": [
+          "Use dedicated, trained transport teams (train together, common equipment, ground or air) rather than ad hoc teams for Specialty/Critical Care Transport; teams of ≥2 clinicians delivering tertiary-level critical care are associated with lower rates of adverse events. Post-arrest patients at higher risk of deterioration should go by Specialty Care/Critical Care Transport (paramedic-level or higher with vasopressor titration, mechanical circulatory support, advanced ventilator, blood product capability), while BLS/ALS IFT is reserved for lower-risk patients.",
+          "Place an advanced airway device (AAD) before transport; it should be placed by the clinician with the highest airway expertise (often the transferring hospital/ED expert, sometimes a critical-care-trained EMS clinician), decided by direct pre-procedure conversation. ETI is preferred over a supraglottic airway before transport when adequate intubation expertise exists; IFT teams should use continuous waveform capnography where available to confirm placement and detect dislodgement.",
+          "Optimize unstable vital signs BEFORE departure: stabilize and perform focused diagnostics to identify arrest etiology/sequelae needing emergent treatment, delaying IFT until key results are available when appropriate; specifically evaluate for and decompress pneumothorax before transport.",
+          "Anticipate rearrest and deterioration: observational IFT data show rearrest in ~5–6% of post-arrest transports, and hypotension/hypoxia adverse events in ~23–28% of critically ill transports — events linked to worse survival with good neurologic outcome. In selected high-rearrest-risk patients, transport with defibrillator pads already in place and consider a mechanical CPR device.",
+          "Maintain otherwise-recommended post-resuscitation care continuously throughout IFT — airway, vascular access, ventilator management, sedation, cardiopulmonary monitoring, antiarrhythmic therapy, blood pressure control, temperature control, and metabolic management — and deliver many of these via standardized protocol-driven care.",
+          "Manage aeromedical physiology: effective inspired O2 falls with altitude (≈20.9% at sea level → 19.4% at ~2000 ft rotor-wing → 15.4% at ~8000 ft fixed-wing) and trapped gas expands (~5–10% at 1500–4000 ft, up to ≥25% at fixed-wing/mountainous altitude). Guide by continuous pulse oximetry (less of a concern in ventilated patients where FiO2/PEEP can be adjusted) and mitigate by cabin pressurization or lower cruising altitude.",
+          "Build regional systems of care: receiving centers should conduct outreach and training of community hospitals on initial stabilization and transfer preparation, and ensure standardized, structured communication among transferring ED, transport team, and receiving center, with the transport vendor involved in system-level preplanning."
+        ],
+        "summary_ko": [
+          "Specialty/Critical Care Transport에는 임시 편성(ad hoc) 팀이 아니라 함께 훈련하고 공통 장비를 쓰는 전담 이송팀(지상 또는 항공)을 쓴다. 3차 병원 수준의 중환자 치료를 제공하는 2인 이상 임상진 팀은 이상사건 발생률이 더 낮다. 악화 위험이 높은 심정지 후 환자는 승압제 적정·기계순환보조(MCS)·고급 인공호흡기·혈액제제 투여가 가능한 Specialty/Critical Care Transport(패러메딕 이상)로 이송하고, BLS/ALS IFT는 저위험 환자에 한정한다.",
+          "이송 전에 고급기도기(AAD)를 삽입하며, 기도관리 숙련도가 가장 높은 임상진(대개 이송 병원/ED 전문가, 때로는 중환자 훈련을 받은 EMS 임상진)이 시행하도록 사전 직접 대화로 결정한다. 삽관 숙련도가 충분하면 이송 전 기도는 성문상기도기(SGA)보다 기관내삽관(ETI)을 선호하며, 가능하면 지속적 파형 호기말이산화탄소(waveform capnography)로 위치 확인·이탈 감지를 한다.",
+          "출발 전에 불안정한 활력징후를 먼저 최적화한다: 안정화 후 집중 진단으로 정지 원인·후유증을 규명하고 응급 처치가 필요한 것을 치료하며, 필요하면 핵심 검사 결과가 나올 때까지 IFT를 지연한다. 특히 기흉 여부를 평가하고 이송 전에 감압한다.",
+          "재정지·악화를 예상한다: 관찰연구에서 심정지 후 이송의 약 5–6%에서 재정지가, 중환자 이송 전반의 약 23–28%에서 저혈압/저산소증 이상사건이 발생하며, 이는 양호한 신경학적 생존 감소와 연관된다. 재정지 고위험으로 선택된 환자는 제세동 패드를 미리 부착한 채 이송하고 기계식 CPR 장치 사용을 고려한다.",
+          "IFT 전 구간에서 평소 권고되는 소생 후 치료를 끊김 없이 유지한다 — 기도, 혈관 접근, 인공호흡기 관리, 진정, 심폐 모니터링, 항부정맥 치료, 혈압 조절, 체온 조절, 대사 관리 — 이 중 상당수는 표준화된 프로토콜 기반 치료로 제공한다.",
+          "항공이송 생리를 관리한다: 고도가 오르면 유효 흡입 산소가 떨어지고(해수면 약 20.9% → 회전익 약 2000 ft 19.4% → 고정익 약 8000 ft 15.4%) 갇힌 가스가 팽창한다(1500–4000 ft에서 약 5–10%, 고정익·산악에서 25% 이상). 지속적 맥박산소측정으로 유도하고(FiO2/PEEP 조절이 가능한 인공호흡 환자에서는 덜 문제), 기내 여압 또는 순항고도 저하로 완화한다.",
+          "지역 치료체계를 구축한다: 수용 거점병원은 지역 병원에 초기 안정화·이송 준비에 대한 아웃리치와 교육을 제공하고, 이송 ED·이송팀·수용센터 간 표준화·구조화된 의사소통을 보장하며, 이송 업체를 시스템 차원의 사전계획에 참여시킨다."
+        ],
+        "keyChanges": [],
+        "changesUnavailable": true,
+        "augmentedSections": [
+          {
+            "heading_ko": "AHA 공식 요약(Top Things to Know)이 꼽은 핵심 포인트",
+            "body_ko": "AHA 공식 요약 페이지(및 검색으로 확인된 발행 정보)에 따르면, 이 성명서는 2024년 9월 19일 Circulation에 온라인 게재(2024 Oct 29;150(18):e316-e327; doi 10.1161/CIR.0000000000001282)되었고 Teresa L. May, Jonathan Elmer 등이 집필했다. 공식 요약이 강조한 바: (1) 소생 후 환자는 IFT 중 악화·이차 손상 위험이 높다; (2) 이런 환자는 승압제 적정·기계순환보조·인공호흡기 관리에 숙련된 패러메딕 수준(critical care transport) 팀이 돌봐야 한다; (3) 이송 전 안정된 기도와 혈관 접근, 그리고 이를 유지·확보할 역량이 필요하다; (4) 이송·수용·이송팀 간 명확한 의사소통이 안전의 핵심이다; (5) 안전·효과적 IFT 체계 구축 방법은 연구가 부족해 지식 공백이 많고, 향후 레지스트리·임상시험에 다양성·형평·포용(DEI) 데이터 수집이 필요하다. ※ 이는 성명서 자체 문구를 2차 요약한 것으로, 공식 분류(Class/Level)는 별도 확인이 필요하다.",
+            "sourceLabel": "AHA Professional – Top Things to Know (professional.heart.org)",
+            "sourceUrl": "https://professional.heart.org/en/science-news/management-of-patients-with-cardiac-arrest-requiring-interfacility-transport"
+          },
+          {
+            "heading_ko": "[이 성명서가 아닌 별개 후속 연구] IFT 중 심정지에서 Critical Care Transport와 ROSC (Peters 2026, UMEM Pearl)",
+            "body_ko": "주의: 아래는 이 2024 성명서 본문이 아니라, 성명서의 '고급 이송팀' 권고와 맞닿는 별개의 2026년 후속 연구를 University of Maryland(UMEM) 교육 pearl에서 읽은 것이다. Peters 등(2026, Prehospital Emergency Care)의 전국 단면연구(5,400만여 EMS 접촉 중 이송 EMS가 목격한 심정지 1,466건)에서 전체 ROSC 50.3%, 치료등급별로 BLS 32.9%·ALS 45.3%·CCT(critical care transport) 59.5%였고, CCT는 ALS 대비 ROSC 교차비 aOR 2.21(95% CI 1.42–3.48), 비제세동 리듬(PEA/무수축)에서도 aOR 2.65(1.64–4.33)로 더 높았다. 지상 vs 항공 aOR 0.61(0.38–0.97), 기계식 CPR 장치 사용 14.7%. 저자들은 CCT 이점을 다수 승압제 적정 능력과 2인 임상진에 의한 병렬 처치·중복 모니터링으로 가설한다. 이는 관찰적 연관성이며 치료 지침이 아니고, UMEM pearl도 '2024 성명서를 바꾸지 않는다'고 명시한다. 다만 성명서의 'IFT는 숙련된 critical care transport 팀으로'라는 권고를 맥락적으로 뒷받침하는 근거로 참고할 수 있다.",
+            "sourceLabel": "UMEM Educational Pearl #5130 (University of Maryland Dept. of Emergency Medicine)",
+            "sourceUrl": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5130"
+          }
+        ],
+        "fullTextSource": "PMC",
+        "practiceImpact": "Treat the post-arrest IFT window as a discrete high-risk procedure, not just 'a ride': before any transfer, secure a definitive airway (ETI preferred when expertise allows) with waveform capnography, confirm vascular access, correct unstable vitals, and rule out/decompress pneumothorax — and in high-rearrest-risk patients pre-apply defibrillator pads and consider mechanical CPR. Match the transport tier to deterioration risk (Critical Care/Specialty Care Transport with a trained ≥2-clinician team for unstable post-arrest patients, not BLS/ALS), and continue every element of post-ROSC bundle care (ventilation, sedation, hemodynamics, temperature, metabolic) uninterrupted via standing protocols. EM/CCM leaders should hardwire structured transfer communication and build referring-hospital outreach so these steps happen reliably, especially in rural/weather-delayed transfers.",
+        "practiceImpact_ko": "소생 후 IFT 구간을 단순한 '이동'이 아니라 별개의 고위험 처치로 다룬다: 이송 전에 확정적 기도(숙련도가 되면 ETI 선호)와 파형 capnography 확보, 혈관 접근 확인, 불안정 활력징후 교정, 기흉 배제·감압을 끝내고, 재정지 고위험 환자는 제세동 패드를 미리 부착하고 기계식 CPR을 고려한다. 악화 위험에 맞춰 이송 등급을 정하고(불안정 소생 후 환자는 BLS/ALS가 아니라 훈련된 2인 이상 Critical Care/Specialty Care Transport), 환기·진정·혈역학·체온·대사 등 소생 후 번들 치료 전 요소를 상시 프로토콜로 끊김 없이 이어간다. EM/CCM 리더는 구조화된 이송 인계 의사소통을 정착시키고 의뢰 병원 아웃리치를 구축해, 특히 농촌·악천후 지연 이송에서도 이 단계들이 안정적으로 수행되게 해야 한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 39297198",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39297198/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1161/CIR.0000000000001282",
+            "url": "https://doi.org/10.1161/CIR.0000000000001282"
+          },
+          {
+            "label": "웹 — AHA Professional – Management of Patients With Cardiac Arrest Requiring Interfacility Transport (statement page)",
+            "url": "https://professional.heart.org/en/science-news/management-of-patients-with-cardiac-arrest-requiring-interfacility-transport"
+          },
+          {
+            "label": "웹 — AHA Professional – Guidelines & Statements entry (acir0000000000001282)",
+            "url": "https://professional.heart.org/en/guidelines-statements/management-of-patients-with-cardiac-arrest-requiring-interfacility-transport-acir0000000000001282"
+          },
+          {
+            "label": "웹 — UMEM Educational Pearl #5130 (related 2026 Peters study on IFT cardiac arrest)",
+            "url": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5130"
+          },
+          {
+            "label": "웹 — PubMed – PMID 39297198 (statement citation record)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39297198/"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-24"
     }
   ],
   "rejected": [
@@ -74859,7 +75007,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -74921,7 +75069,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -75079,7 +75227,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -75360,7 +75508,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "BACKGROUND: American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients.\nMETHODS: We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality.\nRESULTS: Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; <0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; <0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; =0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]).\nCONCLUSIONS: AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
       "meshTerms": [],
       "keywords": [
@@ -75393,7 +75541,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -75426,7 +75574,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -75459,7 +75607,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-23T01:34:40.577Z",
+      "discoveredAt": "2026-12-24T01:41:33.404Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -75525,9 +75673,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261223_103322:guideline:2026-12-23",
+    "runId": "trend_review_20261224_104008:guideline:2026-12-24",
     "outcome": "published",
-    "publishedId": "pmid:39538025",
+    "publishedId": "pmid:39297198",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -75552,15 +75700,15 @@
             "error": null
           }
         ],
-        "mergedTotal": 172,
+        "mergedTotal": 171,
         "overlapCount": 1,
         "ptOnlyCount": 4,
         "expandedOnlyCount": 10,
         "oldestFetchedDate": "2026",
-        "newestFetchedDate": "2027 Jan",
+        "newestFetchedDate": "2027 Jan 1",
         "window": {
-          "minDate": "2026/11/23",
-          "maxDate": "2026/12/23"
+          "minDate": "2026/11/24",
+          "maxDate": "2026/12/24"
         },
         "retmax": 60,
         "topics": [
@@ -75568,7 +75716,7 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 81,
+            "totalFound": 82,
             "idsFetched": 60,
             "truncated": true,
             "error": null
@@ -75586,8 +75734,8 @@
             "id": "pubmed-topic:resp_airway",
             "label": "호흡·기도·기계환기",
             "succeeded": true,
-            "totalFound": 16,
-            "idsFetched": 16,
+            "totalFound": 17,
+            "idsFetched": 17,
             "truncated": false,
             "error": null
           },
@@ -75595,8 +75743,8 @@
             "id": "pubmed-topic:infection",
             "label": "감염 (비패혈증 국소)",
             "succeeded": true,
-            "totalFound": 27,
-            "idsFetched": 27,
+            "totalFound": 26,
+            "idsFetched": 26,
             "truncated": false,
             "error": null
           },
@@ -75604,8 +75752,8 @@
             "id": "pubmed-topic:neuro",
             "label": "신경 응급",
             "succeeded": true,
-            "totalFound": 20,
-            "idsFetched": 20,
+            "totalFound": 18,
+            "idsFetched": 18,
             "truncated": false,
             "error": null
           },
@@ -75622,8 +75770,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 11,
-            "idsFetched": 11,
+            "totalFound": 12,
+            "idsFetched": 12,
             "truncated": false,
             "error": null
           },
@@ -75631,8 +75779,8 @@
             "id": "pubmed-topic:trauma_hemorrhage",
             "label": "외상·출혈",
             "succeeded": true,
-            "totalFound": 3,
-            "idsFetched": 3,
+            "totalFound": 2,
+            "idsFetched": 2,
             "truncated": false,
             "error": null
           },
@@ -75640,8 +75788,8 @@
             "id": "pubmed-topic:critical_care_practice",
             "label": "중환자 진료 실무",
             "succeeded": true,
-            "totalFound": 15,
-            "idsFetched": 15,
+            "totalFound": 16,
+            "idsFetched": 16,
             "truncated": false,
             "error": null
           },
@@ -75664,7 +75812,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 157,
+        "topicOnlyCount": 156,
         "ptPmids": [
           "43171626",
           "42860272",
@@ -75675,9 +75823,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 172,
-          "enriched": 172,
-          "withAbstract": 137,
+          "requested": 171,
+          "enriched": 171,
+          "withAbstract": 138,
           "error": null
         }
       },
@@ -75730,8 +75878,10 @@
       ],
       "collectionError": null,
       "fit": {
-        "skipped": "nothing-unscored",
-        "scored": 0
+        "scored": 1,
+        "batches": 1,
+        "failed": 0,
+        "error": null
       },
       "scopeExclusions": [
         {
@@ -75988,6 +76138,13 @@
         },
         {
           "stage": "region",
+          "pmid": "42850059",
+          "title": "Timing of heart failure diagnosis and uptake of newly recommended therapies following clinical guideline updates.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "42751124",
           "title": "The 2026 pulmonary embolism guideline in a regional intensive care unit: Reading the recommendations without a catheter laboratory.",
           "region": null,
@@ -76025,13 +76182,6 @@
           "stage": "region",
           "pmid": "42679682",
           "title": "Venous thromboembolism (VTE) in neurosurgery, a literature review. Assessing the evidence for a venous thromboembolism prophylaxis guideline.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42647379",
-          "title": "Artificial intelligence and heart failure guidelines: prediction or judgement?",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -76380,13 +76530,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43073624",
-          "title": "Discordance Between Guidelines and Practice in ICP Monitoring in Traumatic Brain Injury: Insights from the CENTER-TBI Cohort Study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "42928541",
           "title": "Clinical practice guidelines for managing psychosocial difficulties in adults with moderate-to-severe traumatic brain injury: considerations for people from culturally and linguistically diverse backgrounds.",
           "region": null,
@@ -76457,8 +76600,8 @@
         },
         {
           "stage": "region",
-          "pmid": "43073015",
-          "title": "Resuscitative thoracotomy at a UK major trauma centre: guideline adherence and outcomes from a 5-year service evaluation.",
+          "pmid": "41773954",
+          "title": "Hemoadsorption combined with hemodialysis (HAHD): a consensus statement from an international expert panel.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -76592,25 +76735,31 @@
         },
         {
           "stage": "pediatric",
+          "pmid": "43231020",
+          "title": "Replacement of dislodged pediatric balloon gastrostomy tubes: Translating American Society for Parenteral and Enteral Nutrition guidelines into practice.",
+          "reason": "소아 전용"
+        },
+        {
+          "stage": "pediatric",
           "pmid": "42810900",
           "title": "Thromboprophylaxis in congenital and acquired heart disease across the lifespan. A French consensus position statement: Part 1 - from infancy to adolescence.",
           "reason": "소아 전용"
         }
       ],
       "decisions": {
-        "queued": 183,
-        "needsReview": 484,
+        "queued": 182,
+        "needsReview": 485,
         "rejected": 142,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:39538025",
+        "candidateId": "pmid:39297198",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-23T01:38:13.604Z",
+  "updatedAt": "2026-12-24T01:44:56.819Z",
   "configVersion": "guideline-v2"
 }
