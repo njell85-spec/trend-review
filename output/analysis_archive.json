@@ -7550,6 +7550,72 @@
       "fullTextSource": "PMC",
       "dossier": null,
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-25",
+      "pmid": "42302399",
+      "title": "Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial.",
+      "title_ko": "침상 식별과 전자적 감지 간 두개내압(ICP) 위기 일치도: BOOST II(중증 외상성 뇌손상에서의 뇌조직 산소 모니터링 및 관리) 시험에서 얻은 통찰",
+      "journal": "Critical care medicine",
+      "doi": "10.1097/CCM.0000000000007223",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "중증 외상성 뇌손상(TBI)에서, 가장 흔한 유형의 ICP 에피소드에 대해 침상 임상의의 일상적 두개내압 위기 식별(bedside ICP, B-ICP)이 백그라운드로 수집된 연속 전자 ICP(E-ICP) 데이터와 얼마나 잘 일치하는가?",
+      "pico": {
+        "population": "[USA] Seventy of 110 randomized BOOST II severe TBI patients with complete datasets for this study, managed across ten U.S. ICUs (adults and middle-aged, per MeSH).",
+        "intervention": "Background-collected continuous electronic ICP (E-ICP) detection of a crisis, using E-ICP during the defining 5-minute period (E-ICP5) ≥ 20 mm Hg, with average (E-ICP AVG) and maximal (E-ICP MAX) values over the full episode.",
+        "comparison": "Routine bedside-clinician (BC) ICP crisis identification during care (B-ICP), defined by 5 minutes of B-ICP ≥ 20 mm Hg (B-ICP5), for \"minimalist\" episodes lasting ≤ 60 minutes requiring only tier 1 treatments (83% of total BOOST II isolated ICP episodes).",
+        "outcome": "Concordance of crisis identification: corresponding E-ICP5 confirmed only 47% of the 509 bedside-identified minimalist B-ICP episodes."
+      },
+      "pico_ko": {
+        "population": "[미국] 완전한 데이터셋을 갖춘 BOOST II 무작위배정 중증 TBI 환자 110명 중 70명으로, 미국 내 10개 ICU에서 관리됨(MeSH 기준 성인 및 중년).",
+        "intervention": "백그라운드로 수집된 연속 전자 ICP(E-ICP) 기반 위기 감지. 규정 5분 구간의 E-ICP(E-ICP5) ≥ 20 mm Hg를 기준으로 하며, 에피소드 전체의 평균(E-ICP AVG) 및 최대(E-ICP MAX) 값을 함께 사용.",
+        "comparison": "진료 중 침상 임상의(BC)의 일상적 ICP 위기 식별(B-ICP). 5분간 B-ICP ≥ 20 mm Hg(B-ICP5)로 정의되며, tier 1 치료만 필요하고 ≤ 60분간 지속되는 \"minimalist\" 에피소드(BOOST II 단독 ICP 에피소드 총계의 83%)를 대상으로 함.",
+        "outcome": "위기 식별의 일치도: 침상에서 식별된 509개 minimalist B-ICP 에피소드 중 해당 E-ICP5가 확인한 비율은 47%에 불과함."
+      },
+      "keyFindings": [
+        "Of 509 bedside-clinician–identified, treated minimalist B-ICP episodes (B-ICP5 ≥ 20 mm Hg), corresponding electronic ICP during the same 5-minute window (E-ICP5) confirmed only 47%.",
+        "Even among 241 \"concordant\" episodes, average electronic ICP over the whole episode (E-ICP AVG) was < 20 mm Hg in 38%; among 286 \"discordant\" episodes, E-ICP AVG was < 20 mm Hg in 76% and both E-ICP AVG and E-ICP MAX were < 20 mm Hg in 31%.",
+        "Testing for confounding (brief, first, or easily controlled episodes) did not explain the discordance, suggesting current bedside identification may not reliably distinguish true sustained ICP episodes for the most common (minimalist) episode type."
+      ],
+      "keyFindings_ko": [
+        "침상 임상의가 식별·치료한 509개 minimalist B-ICP 에피소드(B-ICP5 ≥ 20 mm Hg) 중, 동일한 5분 구간의 전자 ICP(E-ICP5)가 확인한 비율은 47%에 불과했다.",
+        "241개 \"concordant\" 에피소드에서도 에피소드 전체 평균 전자 ICP(E-ICP AVG)가 < 20 mm Hg인 경우가 38%였고, 286개 \"discordant\" 에피소드에서는 E-ICP AVG < 20 mm Hg가 76%, E-ICP AVG와 E-ICP MAX 모두 < 20 mm Hg인 경우가 31%였다.",
+        "교란요인 검정(짧거나, 첫 번째이거나, 쉽게 조절된 에피소드)으로도 불일치가 설명되지 않아, 현재의 침상 식별이 가장 흔한(minimalist) 유형에서 진짜 지속성 ICP 에피소드를 신뢰성 있게 구별하지 못할 수 있음을 시사한다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42302399",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42302399/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1097/CCM.0000000000007223",
+          "url": "https://doi.org/10.1097/CCM.0000000000007223"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42302399)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42302399/"
+        },
+        {
+          "label": "웹 — Duke Scholars publication record (PMID/DOI/citation + confirmed result figures)",
+          "url": "https://scholars.duke.edu/publication/1907918"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42302399)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42302399/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Duke Scholars publication record (PMID/DOI/citation + confirmed result figures)",
+          "url": "https://scholars.duke.edu/publication/1907918",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
