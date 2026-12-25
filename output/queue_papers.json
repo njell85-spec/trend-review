@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42302399",
-      "title": "Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial.",
-      "journal": "Critical care medicine",
-      "score": 7.8,
-      "topic": "trauma",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6.82,
-        "cooldownPenalty": -1,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "43084896",
       "title": "Hyperoxaemia and outcomes following extracorporeal cardiopulmonary resuscitation in adult patients: A systematic review and meta-analysis.",
       "journal": "Journal of critical care",
@@ -1367,6 +1352,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-24"
+    },
+    {
+      "pmid": "42302399",
+      "title": "Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial.",
+      "journal": "Critical care medicine",
+      "score": 7.8,
+      "topic": "trauma",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.82,
+        "cooldownPenalty": -1,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-25"
     }
   ],
   "rejected": [
@@ -1382,9 +1383,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "outcome": "published",
-    "publishedId": "43167898"
+    "publishedId": "42302399"
   },
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-25"
 }

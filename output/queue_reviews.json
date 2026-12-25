@@ -4474,23 +4474,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "35696329",
-      "title": "Prognostication and shared decision making in neurocritical care.",
-      "journal": "BMJ",
-      "score": 1.4,
-      "topic": null,
-      "lowConfidence": true,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 8,
-        "keep": true,
-        "reason": "신경중환자 예후예측·공유의사결정 — ICU 실무 종설",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "35697356",
       "title": "Revascularization in stable coronary artery disease.",
       "journal": "BMJ",
@@ -18756,6 +18739,112 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "35696329",
+      "title": "Prognostication and shared decision making in neurocritical care.",
+      "journal": "BMJ",
+      "score": 1.4,
+      "topic": null,
+      "lowConfidence": true,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "신경중환자 예후예측·공유의사결정 — ICU 실무 종설",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-25",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "35696329",
+          "title": "Prognostication and shared decision making in neurocritical care.",
+          "journal": "BMJ (Clinical research ed.)",
+          "pubDate": "2022-6-14",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35696329/",
+          "doi": "10.1136/bmj-2021-060154"
+        },
+        "title_ko": "신경계 중환자 진료에서의 예후 예측과 공유의사결정",
+        "scope_ko": "중증 급성 뇌손상(SABI) 환자가 입원하는 신경계 중환자실(neuroICU)에서 예후 예측이 왜 중요하고 어떤 한계가 있는지, 그리고 예후 예측이 대리 결정자와의 공유의사결정(SDM)과 어떻게 맞물리는지를 관련 연구와 전문가 의견에 기반해 개관하는 BMJ 종설이다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "신경계 중환자실에서 예후 예측의 중요성",
+            "body_ko": "예후 예측(prognostication)은 신경계 중환자실(neuroICU)에서 결정적으로 중요하다. 중증 급성 뇌손상(severe acute brain injury, SABI) 환자는 손상 그 자체 또는 진정(sedation)의 필요성 때문에 스스로 의사결정을 내릴 수 없다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "대리 결정자(가족)의 역할과 준비 부족",
+            "body_ko": "그 결과 대개 가족 구성원인 대리 결정자(surrogate decision maker)가 환자를 대신하여 결정을 내려야 한다. 그러나 SABI는 갑작스럽고 예기치 못하게 닥치기 때문에, 많은 대리인이 대리 결정자로서의 역할에 준비되어 있지 않다. 대리인은 환자를 대신한 대체판단(substituted judgment)을 내리고 치료 및 돌봄 목표(goals of care)를 환자를 대신해 결정하기 위해, 전망(즉 예후)을 제공해 줄 neuroICU 임상의에게 의존하게 된다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "예후를 어떻게 도출하고 어떻게 전달하는가 — 그리고 현재의 과제",
+            "body_ko": "따라서 예후 추정치가 어떻게 도출되는지, 그리고 그것이 어떻게 전달되는지가 대단히 중요하다. 그러나 neuroICU에서의 예후 예측은 임상의 간·기관 간 변이(variability)가 크며, 근거 기반 지침(evidence based guidelines)이 부족한 실정이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "공유의사결정(SDM)과 예후 예측의 교차점",
+            "body_ko": "공유의사결정(shared decision making, SDM)은 대리인과 임상의가 환자의 가치관과 선호에 기반하여 함께 개별화된 결정에 이르는 과정으로, 임상의-가족 간 소통을 개선하고 환자가 스스로 선택했을 치료를 받도록 보장하는 기회로 제안되어 왔다. 본 종설은 neuroICU에서 예후 예측이 지니는 중요성과 현재의 과제, 그리고 예후 예측과 SDM이 어떻게 교차하는지를 관련 연구와 전문가 의견에 근거하여 개관한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 예후 불확실성을 다루는 틀",
+            "body_ko": "아래 내용은 이 BMJ 종설 본문이 아니라, 같은 주제(neuroICU의 예후 예측과 목표 일치 진료)를 다룬 2023년 2차 리뷰(Current Treatment Options in Neurology, Hendershot 등)에서 가져온 보강 자료로, 본 종설이 제기한 '변이성·불확실성' 문제에 구체적 수치를 더해 준다.\n\n이 리뷰는 불확실성을 세 층위로 설명한다: ① 기능적 회복(functional recovery)에 대한 불확실성, ② 환자가 가졌을 치료 의향에 대한 불확실성, ③ 환자·가족이 미래의 건강 상태에 얼마나 잘 적응할지에 대한 불확실성. Neurocritical Care Society 지침에 예후 척도·점수가 존재하나 한계가 있다고 지적한다(특정 점수명은 명시하지 않음). 소통 격차로는, 임상의의 예후 진술 중 62%가 '가능성(likelihood) 정보'를 담지 않았고 수치 추정치를 포함한 경우는 2%에 그쳤으며, 한 연구에서 환자-임상의 간 예후 불일치(discordance)가 환자의 61%에서 나타났고 비(非)백인 가족에서 더 흔했다. 소통 보조 틀로는 '최선/최악/가장 가능성 높은 경우(best case/worst case/most likely case)'가 제시되지만 근거는 혼재되어 있다고 본다. 또한 고정 기간을 정하지 않는 '시간 제한 시험(time-limited trial, TLT)'을 틀로 제안하며(예시로 '한 달 혹은 석 달' 정도를 든다), 인용된 ICU 질 연구에서 TLT는 더 짧은 ICU 재원과 더 적은 침습적 시술과 연관되었다고 전한다.\n— 보강 출처: Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료 업데이트 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/)",
+            "origin": "augmented",
+            "sourceLabel": "Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료 업데이트",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/"
+          },
+          {
+            "heading_ko": "[웹 보강] 환자의 가치관·선호를 결정에 반영하기",
+            "body_ko": "아래는 같은 2023년 2차 리뷰에서 가져온 보강 자료로, 본 BMJ 종설이 강조한 '환자의 가치·선호에 기반한 SDM'이 실제로는 얼마나 자주 누락되는지를 수치로 보여 준다.\n\n한 분석에서 ICU 가족 면담의 88% 이상이 환자의 가치관이나 바람을 전혀 논의하지 않았고, 다른 연구에서는 임상의가 환자의 가치를 치료 계획 수립에 활용한 면담이 8.2%에 불과했다. SABI에서는 사전연명의료의향서(advance directive)가 있는 경우가 드물고, 있더라도 SABI 특유의 상황을 다루지 못하는 경우가 많다. 한 코호트에서 가족의 55%는 환자가 생명 연장 치료를, 33%는 안위 중심 치료를 선호했을 것으로 믿었고 12%는 확신하지 못했다. 또 건강한 성인을 대리인으로 상정한 설문에서는 중증 장애에 대해 15%가, 지속적 식물 상태(persistent vegetative state)에 대해 11.4%가 생명 유지 치료를 선택했으며 두 값의 차이는 통계적으로 유의하지 않았다.\n— 보강 출처: Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료 업데이트 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/)",
+            "origin": "augmented",
+            "sourceLabel": "Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료 업데이트",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/"
+          },
+          {
+            "heading_ko": "[웹 보강] 가족의 정서적 부담과 목표 일치 진료",
+            "body_ko": "아래 역시 같은 2023년 2차 리뷰에서 가져온 보강 자료이며, 본 종설이 언급한 '가족의 부담'과 '환자가 원했을 치료 제공'의 결과 지표를 보완한다.\n\n가족 구성원의 약 절반이 입원 기간 중 중등도의 불안 또는 우울을 겪었고, 6개월 시점에도 20%가 그 수준에 머물렀다. 목표 일치(goal-concordant) 측면에서는, 수명 연장을 우선시한 환자의 88%가 그에 부합하는 진료를 받은 반면 안위를 우선시한 환자는 27%에 그쳤고, 고령 코호트에서는 46.6%가 대리인의 목표와 맞지 않는 시술을 적어도 한 번 받았다.\n— 보강 출처: Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료 업데이트 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/)",
+            "origin": "augmented",
+            "sourceLabel": "Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료 업데이트",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "d900d7690c1e338c3c519abddc22d372ee6f6d0f0eda79fc86ed8f122d7f0e0d",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-25T01:44:52.650Z",
+          "resultFingerprint": "d3f93eedf1b33ae30c991964850bc43f4bcbd8ebc0e87b8912762ca0f005279d",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 1,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "SABI 환자를 마주하는 응급·중환자 진료 침상에서, 이 종설은 예후를 '어떻게 도출하고 어떻게 전달하느냐'가 대리인의 결정을 좌우하므로 임상의·기관 간 변이와 근거 부족을 의식하고 조심스럽게 소통하도록 환기한다. 또한 예후 정보 전달을 가치관·선호에 기반한 공유의사결정(SDM) 과정 안에 통합하여, 환자가 스스로 선택했을 치료를 받도록 가족과 함께 개별화된 목표를 세우는 방향을 지지한다. (구체 수치·프로토콜은 종설 본문 성격상 단정하지 않으며, 본 작업에서는 초록까지만 확보되었다.)",
+        "sources": [
+          {
+            "label": "PubMed — PMID 35696329",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35696329/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1136/bmj-2021-060154",
+            "url": "https://doi.org/10.1136/bmj-2021-060154"
+          },
+          {
+            "label": "웹 — Current Treatment Options in Neurology 리뷰 (Hendershot 등, 2023) — neuroICU 완화의료/예후 불확실성 (실제 열람·판독함)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271663/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18813,9 +18902,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "outcome": "published",
-    "publishedId": "37014337"
+    "publishedId": "35696329"
   },
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-25"
 }
