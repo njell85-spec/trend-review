@@ -7616,6 +7616,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-26",
+      "pmid": "43084896",
+      "title": "Hyperoxaemia and outcomes following extracorporeal cardiopulmonary resuscitation in adult patients: A systematic review and meta-analysis.",
+      "title_ko": "성인 환자에서 체외심폐소생술(ECPR) 후 고산소혈증과 예후: 체계적 문헌고찰 및 메타분석",
+      "journal": "Journal of critical care",
+      "doi": "10.1016/j.jcrc.2026.155833",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "체외심폐소생술(ECPR)을 받은 성인 환자에서, 소생 후 치료 중 발생한 고산소혈증(상승된 PaO2)이 더 높은 사망률 및 더 나쁜 신경학적 예후와 연관되는가?",
+      "pico": {
+        "population": "[International] Adult patients receiving ECPR; ten studies comprising 5417 patients were included (eight studies reported on mortality, and four reported neurological outcomes), drawn from randomised trials and observational studies searched from inception to 15 January 2026.",
+        "intervention": "Hyperoxaemia (elevated partial pressure of arterial oxygen, PaO2) during post-resuscitation care; definitions varied across studies, with the most common threshold being PaO2 > 300 mmHg, and predefined subgroup thresholds of > 200 mmHg and > 300 mmHg.",
+        "comparison": "Patients without hyperoxaemia (lower/non-elevated PaO2 levels) receiving ECPR.",
+        "outcome": "Mortality at the longest available follow-up: hyperoxaemia was associated with higher mortality (OR = 1.83; 95% CI: 1.62–2.07; low certainty)."
+      },
+      "pico_ko": {
+        "population": "[다국가] ECPR을 받은 성인 환자; 총 5417명을 포함한 10개 연구가 선정됨(8개 연구는 사망률, 4개 연구는 신경학적 예후 보고). 무작위 배정 시험 및 관찰 연구를 대상으로 하였으며, 검색은 시작 시점부터 2026년 1월 15일까지 수행됨.",
+        "intervention": "소생 후 치료 중 발생한 고산소혈증(상승된 동맥혈 산소분압, PaO2); 정의는 연구마다 달랐고 가장 흔한 기준은 PaO2 > 300 mmHg였으며, 사전 지정된 소그룹 기준은 > 200 mmHg 및 > 300 mmHg였음.",
+        "comparison": "고산소혈증이 없는(PaO2가 낮거나 상승하지 않은) ECPR 환자.",
+        "outcome": "가장 긴 추적관찰 시점의 사망률: 고산소혈증은 더 높은 사망률과 연관됨(OR = 1.83; 95% CI: 1.62–2.07; low certainty)."
+      },
+      "keyFindings": [
+        "Across 10 studies (5417 patients), hyperoxaemia after ECPR was associated with higher mortality (OR = 1.83; 95% CI: 1.62–2.07; low certainty).",
+        "The mortality association persisted in predefined subgroups: PaO2 > 300 mmHg (OR = 2.67; 95% CI: 1.07–6.64; low certainty) and PaO2 > 200 mmHg (OR = 2.36; 95% CI: 1.21–4.60; moderate certainty).",
+        "Hyperoxaemia was also associated with lower odds of good neurological outcomes (OR = 0.68; 95% CI: 0.49–0.95; very low certainty)."
+      ],
+      "keyFindings_ko": [
+        "10개 연구(5417명)에서 ECPR 후 고산소혈증은 더 높은 사망률과 연관됨(OR = 1.83; 95% CI: 1.62–2.07; low certainty).",
+        "사망률 연관성은 사전 지정 소그룹에서도 유지됨: PaO2 > 300 mmHg(OR = 2.67; 95% CI: 1.07–6.64; low certainty) 및 PaO2 > 200 mmHg(OR = 2.36; 95% CI: 1.21–4.60; moderate certainty).",
+        "고산소혈증은 양호한 신경학적 예후의 가능성이 낮은 것과도 연관됨(OR = 0.68; 95% CI: 0.49–0.95; very low certainty)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 43084896",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43084896/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.jcrc.2026.155833",
+          "url": "https://doi.org/10.1016/j.jcrc.2026.155833"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 43084896)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43084896/"
+        },
+        {
+          "label": "웹 — NCBI E-utilities efetch (PubMed abstract/metadata, PMID 43084896; DOI 10.1016/j.jcrc.2026.155833)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43084896&rettype=abstract&retmode=text"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 43084896)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43084896/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "NCBI E-utilities efetch (PubMed abstract/metadata, PMID 43084896; DOI 10.1016/j.jcrc.2026.155833)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43084896&rettype=abstract&retmode=text",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
