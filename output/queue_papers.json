@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "43084896",
-      "title": "Hyperoxaemia and outcomes following extracorporeal cardiopulmonary resuscitation in adult patients: A systematic review and meta-analysis.",
-      "journal": "Journal of critical care",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 6,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "41794117",
       "title": "Deep learning-based ROSC prediction and ECG phenotyping in out-of-hospital cardiac arrest.",
       "journal": "Resuscitation",
@@ -1368,6 +1353,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-25"
+    },
+    {
+      "pmid": "43084896",
+      "title": "Hyperoxaemia and outcomes following extracorporeal cardiopulmonary resuscitation in adult patients: A systematic review and meta-analysis.",
+      "journal": "Journal of critical care",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-26"
     }
   ],
   "rejected": [
@@ -1383,9 +1384,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "outcome": "published",
-    "publishedId": "42302399"
+    "publishedId": "43084896"
   },
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-26"
 }

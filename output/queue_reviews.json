@@ -190,23 +190,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "38367642",
-      "title": "Heart failure with preserved ejection fraction: everything the clinician needs to know.",
-      "journal": "Lancet",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "HFpEF 임상 총정리, 응급실서 흔히 만남",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "38441582",
       "title": "Cardiac Amyloidosis Due to Transthyretin Protein: A Review.",
       "journal": "JAMA",
@@ -18845,6 +18828,106 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "38367642",
+      "title": "Heart failure with preserved ejection fraction: everything the clinician needs to know.",
+      "journal": "Lancet",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "HFpEF 임상 총정리, 응급실서 흔히 만남",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-26",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "38367642",
+          "title": "Heart failure with preserved ejection fraction: everything the clinician needs to know.",
+          "journal": "Lancet (London, England)",
+          "pubDate": "2024-2-18",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38367642/",
+          "doi": "10.1016/S0140-6736(23)02756-3"
+        },
+        "title_ko": "심박출률 보존 심부전(HFpEF): 임상의가 알아야 할 모든 것",
+        "scope_ko": "전체 심부전의 최소 절반을 차지하는 HFpEF(좌심실 박출률 ≥50%)의 정의·병태생리·역학·예후·진단기준·치료(비약물 및 약물)를 최근 임상시험과 최신 가이드라인에 근거해 정리한 Lancet 세미나다. 심부전을 세부전공하지 않는 일차진료의·일반의·일반 심장내과의를 위한 실용 지침을 지향한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "서론 — 배경과 이 세미나의 목적(원문 초록)",
+            "body_ko": "심박출률 보존 심부전(HFpEF)은 임상에서 점점 더 많이 인지·진단되고 있으며, 그 배경에는 인구 고령화와 비만·당뇨병 같은 기여 동반질환의 증가가 있다. 정의상 HFpEF는 좌심실 박출률(LVEF)이 50% 이상인 심부전을 가리킨다.\n\nHFpEF는 전체 심부전의 최소 절반을 차지하며, 복합적인 임상 증후군으로 인식된다. 병태생리가 다양하고 역학 양상이 일정하지 않으며 진단·치료 접근이 계속 진화하고 있어, 그 진단과 관리가 까다롭다.\n\n이 세미나는 최근의 임상시험, 역학 연구, 그리고 최신 가이드라인 권고를 통합하여 HFpEF에 관한 최신 지견을 정리한다. 구체적으로는 HFpEF의 정의, 병인, 역학, 진단기준, 관리 전략(비약물·약물)을 다루고, 진행 중인 임상시험과 이 분야의 향후 발전 방향을 짚는다.\n\n특히 이 세미나는 심부전을 세부전공하지 않는 일차진료의·일반의·일반 심장내과의에게 맞춘 실용적 안내를 제공하여 HFpEF 진단·관리의 복잡성을 단순화한다. 동반질환을 다루는 것의 중요성과 SGLT2 억제제 같은 최신 약물치료의 통합을 강조하면서, 실용적이고 근거에 기반한 권고를 제시한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "투명성 고지 — 원문의 자체 구성과 이번 번역의 확보 범위",
+            "body_ko": "원문(Lancet 2024;403(10431):1083–1092, Campbell FH 외)의 자체 목차는 다음 순서로 되어 있음을 확인했다: 서론 → 역학(하위 소절: 성별·사회경제적 지위) → 예후 → 병태생리(하위 소절: 염증) → 진단(1단계: HFpEF를 규정하는 특징 확인 / 2단계: HFpEF 위험점수 / 3단계: 충만압 상승 확인) → HFpEF 관리(비약물 관리 / 약물 관리) → HFpEF 유사질환(mimics of HFpEF) → 진행 중 임상시험 → 결론.\n\n다만 이번 작업에서는 출판사 전문이 유료장벽 뒤에 있고, 공개된 PDF 사본(UBC CPD본·Glasgow Enlighten 수용원고본)의 본문 텍스트 층이 압축되어 있어 저자가 본문 각 절에서 제시한 정확한 수치·용량·역치·근거등급을 원문 그대로 추출하지 못했다. 따라서 위 '서론' 절은 원문 초록에 충실히 옮긴 것(origin=article)이며, 본 번역의 coverage는 초록 수준(abstract-only)이다.\n\n아래 진단·약물치료·비약물치료 절의 구체적 수치는 원문 본문이 아니라, 실제로 열어 읽은 권위 있는 2차 출처(ACC 2025 리뷰, AAFP 2025 리뷰)에서 가져온 보강 내용으로, origin='augmented'로 명확히 구분하고 각 절에 출처를 표기했다. 즉 이 절들은 'HFpEF'라는 동일 주제 범위 안의 최신 임상 근거를 보충한 것이며, 이 세미나 본문이 실제로 서술한 문장 그대로는 아니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 진단 — 위험점수와 충만압 기준(보강)",
+            "body_ko": "진단 점수체계로는 H2FPEF와 HFA-PEFF가 쓰인다.\n\nH2FPEF 점수는 임상·에코 변수를 조합한다: 고령, 체질량지수 >30 kg/m², 고혈압 또는 심방세동(AF) 병력, E/e' 비 >9, 폐동맥 수축기압(PASP) >35 mmHg. (이 2차 출처는 각 항목 배점과 총점 절단값은 제시하지 않으며, 점수가 높으면 HFpEF 가능성이 높고 낮으면 낮으며 중간값이면 추가검사가 필요하다는 식으로 설명한다.)\n\nHFA-PEFF 점수는 세 영역의 주/부 기준으로 구성된다. 기능(functional) 영역: E/e' ≥9, 삼첨판 역류(TR) 속도 >2.8 m/s, 전반적 종축 변형률(GLS) <16%. 형태(morphologic) 영역: 좌심방 용적지수(LAVI) >29, 좌심실 질량지수(LVMI) >115/95 g/m², 상대 벽두께(RWT) >0.42, 좌심실 벽두께 >12 mm. 생체표지자(biomarker) 영역: 나트륨이뇨펩타이드 수치.\n\n충만압 상승의 역치: 안정 시 침습 측정에서 좌심실 이완기말압(LVEDP) >16 mmHg, 폐모세혈관쐐기압(PCWP) >15 mmHg. 운동부하 심초음파에서는 E/e' ≥15, TR 속도 >3.4 m/s. 운동 중 침습 측정에서는 PCWP >25 mmHg. 우심도자술(RHC)이 '표준(gold standard)'으로 기술되며 대개 진단이 불확실할 때로 국한된다. 나트륨이뇨펩타이드는 HFpEF에서 정상일 수 있다는 점이 강조된다. (이 절은 ACC 2025 리뷰에서 가져온 보강 내용이다.)\n— 보강 출처: ACC Cardiology Magazine — HFpEF: Where We Stand in 2025 (https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Cardiology Magazine — HFpEF: Where We Stand in 2025",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF"
+          },
+          {
+            "heading_ko": "[웹 보강] 약물 치료 — 주요 임상시험과 권고 등급(보강)",
+            "body_ko": "SGLT2 억제제(Class 2a): EMPEROR-Preserved(empagliflozin, EF ≥40%)와 DELIVER(dapagliflozin, EF ≥40%) 모두 위약 대비 심혈관 사망과 심부전 입원의 복합을 줄였으며, 주로 심부전 입원 감소가 그 효과를 주도했다. (ACC 리뷰 본문은 위험비·신뢰구간을 제시하지 않음. AAFP 리뷰는 두 약물이 증상 있는 HFpEF·나트륨이뇨펩타이드 상승 환자에서 심혈관 사망/심부전 입원 복합을 줄였다고 기술하며, EMPEROR-Preserved는 2021년, DELIVER는 2022년 보고로 식별한다.)\n\nMRA/finerenone(현재 HFpEF에서 Class 2b): FINEARTS-HF(finerenone, >7,400명)는 SGLT2 억제제를 복용 중인 환자를 포함해 위약 대비 심혈관 사망과 심부전 사건을 줄였다. TOPCAT(spironolactone)은 전체적으로 중립적이었으나 러시아·조지아를 제외한 미주(Americas) 환자에서 일차 결과의 유의한 감소가 나타났다.\n\nARNI(sacubitril/valsartan, Class 2b): PARAGON-HF(EF ≥45%, valsartan 대조)에서 심부전 입원 또는 심혈관 사망에 대해 위험비 0.87(95% CI 0.75–1.01)로 전체적으로는 유의하지 않았고, 여성과 낮은 EF 환자에서 이득이 더 컸다.\n\nGLP-1/비만 치료: STEP-HFpEF(semaglutide)는 건강 관련 삶의 질을 개선했고, SUMMIT(tirzepatide)는 심혈관 사망과 심부전 사건을 줄였다. 기전으로 체중감소에 따른 혈장량 감소가 제시되며, 근감소증 위험이 언급된다. (이 2차 출처는 어떤 약물의 용량도 제시하지 않는다. 이 절은 ACC·AAFP 2025 리뷰에서 가져온 보강 내용이다.)\n— 보강 출처: ACC Cardiology Magazine — HFpEF: Where We Stand in 2025 (https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Cardiology Magazine — HFpEF: Where We Stand in 2025",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF"
+          },
+          {
+            "heading_ko": "[웹 보강] 비약물 치료·기기·동반질환(보강)",
+            "body_ko": "폐동맥압 모니터링(CardioMEMS): CHAMPION은 심부전 입원을 줄였고 HFpEF 하위군도 유사했으며, GUIDE-HF는 심혈관 결과에 차이가 없었고, MONITOR-HF는 심부전 관련 입원을 줄이고 삶의 질을 개선했다. FDA 승인을 받았으며 2022 ACC/AHA 가이드라인에서 Class 2b이다.\n\n심방간 션트 기기: REDUCE LAP-HF II는 전체적으로 가짜시술(sham) 대비 차이가 없었고, 사후분석에서 반응군은 최대운동 시 폐혈관저항(PVR) <1.74 Wood units였다. RESPONDER-HF 시험이 진행 중이다(NCT05425459). 그 밖의 접근(자극요법, 신경 절제, 기계순환보조)은 유용성이 불확실해 추가 연구가 필요하다.\n\n동반질환: 고혈압·당뇨병·비만이 HFpEF 발생률 증가와 함께 가는 핵심 위험인자로 지목된다. 비만 관련 HFpEF는 좌심실 재형성이 더 심하고 충만압이 더 높은 양상을 보인다. (이 2차 출처는 앞서 언급한 항비만 약물 외에 구체적 동반질환 치료 프로토콜은 제시하지 않는다. 이 절은 ACC 2025 리뷰에서 가져온 보강 내용이다.)\n— 보강 출처: ACC Cardiology Magazine — HFpEF: Where We Stand in 2025 (https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Cardiology Magazine — HFpEF: Where We Stand in 2025",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "bf22ac4df8544ee7019f6b856c48021dbaf5363c94933156078af395fd7c98fe",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-26T01:47:43.412Z",
+          "resultFingerprint": "4abfd0aa7801ca86b204b8febffe35ee7f0e190163d91164e4ff1e38bc0324f3",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "이 세미나의 요지는 HFpEF가 전체 심부전의 최소 절반을 차지하는 흔한 증후군이라는 점, 그래서 고령·비만·당뇨병·심방세동을 가진 호흡곤란 환자에서 박출률이 보존되어 있어도 심부전을 배제해서는 안 된다는 점이다. EM/CCM 침상에서는 보존된 LVEF가 심부전을 배제하지 않으며, 나트륨이뇨펩타이드가 정상일 수 있다는 점을 염두에 두고 임상·에코 단서를 종합해 판단하는 것이 달라지는 부분이다. 또한 세미나가 강조하듯 동반질환 관리와 SGLT2 억제제가 치료의 중심축으로 자리잡았다. (진단 점수의 구체적 역치와 임상시험 수치는 원문 본문을 확보하지 못해 2차 출처에서 보강한 것이므로, 중요한 임상 결정 전에는 원문 및 최신 가이드라인 원자료 확인을 권한다.)",
+        "sources": [
+          {
+            "label": "PubMed — PMID 38367642",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38367642/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1016/S0140-6736(23)02756-3",
+            "url": "https://doi.org/10.1016/S0140-6736(23)02756-3"
+          },
+          {
+            "label": "웹 — Glasgow Enlighten eprints — Campbell et al. 2024 (record + 수용원고본 확인, 초록·서지 확보)",
+            "url": "https://eprints.gla.ac.uk/311237/"
+          },
+          {
+            "label": "웹 — ACC Cardiology Magazine — HFpEF: Where We Stand in 2025",
+            "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2025/06/01/01/Focus-on-Heart-Failure-HFpEF"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18902,9 +18985,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "outcome": "published",
-    "publishedId": "35696329"
+    "publishedId": "38367642"
   },
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-26"
 }
