@@ -7682,6 +7682,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-27",
+      "pmid": "41794117",
+      "title": "Deep learning-based ROSC prediction and ECG phenotyping in out-of-hospital cardiac arrest.",
+      "title_ko": "병원 밖 심정지에서 deep learning 기반 ROSC 예측과 ECG phenotyping",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111035",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "성인 병원 밖 심정지(OHCA) 환자에서 병원전 ECG 신호에 적용한 convolutional neural network(CNN)가 자발순환회복(ROSC)과 shockable rhythm을 정확히 예측하고, 임상적으로 의미 있는 ECG phenotype을 식별할 수 있는가?",
+      "pico": {
+        "population": "[Korea] Adult patients with nontraumatic OHCA who had prehospital ECG signals, drawn from the Korean OHCA Registry and Seoul emergency medical services ECG data between July 2021 and December 2023; 3452 patients (median age 73 years [IQR 61–81]; 34.4% female).",
+        "intervention": "A one-dimensional convolutional neural network (CNN) applied to 5-second ECG segments obtained during resuscitation to simultaneously predict the probability of ROSC within 2 min and classify the concurrent rhythm as shockable or non-shockable; ECG phenotypes were identified by applying K-means clustering to feature representations extracted from the trained CNN.",
+        "comparison": null,
+        "outcome": "AUC in the test set for predicting ROSC within 2 min was 0.921 (95% CI 0.897–0.945), and for predicting shockable rhythm was 0.983 (95% CI 0.979–0.988)."
+      },
+      "pico_ko": {
+        "population": "[한국] 병원전 ECG 신호가 있는 비외상성 OHCA 성인 환자로, Korean OHCA Registry와 서울 응급의료서비스(EMS)의 ECG 데이터(2021년 7월~2023년 12월)에서 추출; 총 3452명(중앙값 연령 73세 [IQR 61–81]; 여성 34.4%).",
+        "intervention": "소생술 중 획득한 5초 ECG 구간에 1차원 convolutional neural network(CNN)를 적용하여 2분 이내 ROSC 확률 예측과 shockable/non-shockable rhythm 분류를 동시에 수행; 학습된 CNN에서 추출한 feature representation에 K-means clustering을 적용해 ECG phenotype을 식별.",
+        "comparison": null,
+        "outcome": "test set에서 2분 이내 ROSC 예측 AUC는 0.921(95% CI 0.897–0.945), shockable rhythm 예측 AUC는 0.983(95% CI 0.979–0.988)이었다."
+      },
+      "keyFindings": [
+        "In 3452 OHCA patients (median age 73 years, 34.4% female), a 1D CNN on 5-second resuscitation ECG segments achieved a test-set AUC of 0.921 (95% CI 0.897–0.945) for predicting ROSC within 2 min and 0.983 (95% CI 0.979–0.988) for shockable rhythm.",
+        "Five novel ECG phenotypes with distinct morphologies and ROSC probabilities were identified: shockable/high (30.4%), shockable/low (4.8%), PEA/higher (5.2%), PEA/lower (0.5%), and asystole/near-asystole.",
+        "Transitions between ECG phenotypes during resuscitation were associated with CPR quality."
+      ],
+      "keyFindings_ko": [
+        "OHCA 환자 3452명(중앙값 연령 73세, 여성 34.4%)에서 5초 소생술 ECG 구간에 적용한 1D CNN이 2분 이내 ROSC 예측 test set AUC 0.921(95% CI 0.897–0.945), shockable rhythm 예측 AUC 0.983(95% CI 0.979–0.988)을 달성했다.",
+        "형태와 ROSC 확률이 구분되는 5개의 새로운 ECG phenotype을 식별: shockable/높음(30.4%), shockable/낮음(4.8%), PEA/상대적 높음(5.2%), PEA/낮음(0.5%), asystole/near-asystole.",
+        "소생술 중 ECG phenotype 간 전환은 CPR quality와 연관되었다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 41794117",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41794117/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111035",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111035"
+        },
+        {
+          "label": "웹 — Europe PMC REST API — record metadata (PMID 41794117, DOI 10.1016/j.resuscitation.2026.111035)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41794117&resultType=core&format=json"
+        },
+        {
+          "label": "웹 — Europe PMC REST API — title search (abstract/numeric details)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ROSC%20prediction%20ECG%20phenotyping%20out-of-hospital%20cardiac%20arrest%20deep%20learning&format=json"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "Europe PMC REST API — record metadata (PMID 41794117, DOI 10.1016/j.resuscitation.2026.111035)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41794117&resultType=core&format=json",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "Europe PMC REST API — title search (abstract/numeric details)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ROSC%20prediction%20ECG%20phenotyping%20out-of-hospital%20cardiac%20arrest%20deep%20learning&format=json",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
