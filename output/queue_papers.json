@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "41794117",
-      "title": "Deep learning-based ROSC prediction and ECG phenotyping in out-of-hospital cardiac arrest.",
-      "journal": "Resuscitation",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 5.95,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "42790861",
       "title": "The post-ROSC ECG: morphological spectrum of non-ST-elevation occlusion and prognostic markers after cardiac arrest.",
       "journal": "Resuscitation",
@@ -1369,6 +1354,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-26"
+    },
+    {
+      "pmid": "41794117",
+      "title": "Deep learning-based ROSC prediction and ECG phenotyping in out-of-hospital cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.95,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-27"
     }
   ],
   "rejected": [
@@ -1384,9 +1385,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "outcome": "published",
-    "publishedId": "43084896"
+    "publishedId": "41794117"
   },
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-27"
 }

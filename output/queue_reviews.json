@@ -292,23 +292,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "39616000",
-      "title": "A contemporary review of sudden cardiac arrest and death in competitive and recreational athletes.",
-      "journal": "Lancet",
-      "score": 8,
-      "topic": "cardiac_resus",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "운동선수 심정지·돌연사 종설, 소생 관련",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "41575283",
       "title": "What Is Sepsis, Who Gets It, How, and Why? The Keys to Unlocking Precision Medicine in Sepsis.",
       "journal": "Crit Care Med",
@@ -18928,6 +18911,146 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "39616000",
+      "title": "A contemporary review of sudden cardiac arrest and death in competitive and recreational athletes.",
+      "journal": "Lancet",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "운동선수 심정지·돌연사 종설, 소생 관련",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-27",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "39616000",
+          "title": "A contemporary review of sudden cardiac arrest and death in competitive and recreational athletes.",
+          "journal": "Lancet (London, England)",
+          "pubDate": "2024-12-1",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39616000/",
+          "doi": "10.1016/S0140-6736(24)02086-5"
+        },
+        "title_ko": "경쟁 및 레크리에이션 운동선수에서의 급성 심정지와 심장 돌연사에 관한 최신 종설",
+        "scope_ko": "모든 연령·성별·경기 수준에 걸친 경쟁 선수와 레크리에이션 참가자에서 발생하는 급성 심정지(SCA)와 심장 돌연사(SCD)를 다루는 종설로, 발생률과 역학, 연령에 따른 원인, 그리고 일차예방(참가 전 선별)과 이차예방(응급대응계획)을 포괄적으로 검토한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "서론 — 범위와 공중보건적 의의",
+            "body_ko": "급성 심정지(sudden cardiac arrest)와 심장 돌연사(sudden cardiac death)는 연령, 성별, 경기 수준의 전 범위에 걸쳐 경쟁 선수와 레크리에이션 운동선수 모두에서 발생한다. 이러한 사건은 비극적이며, 잠재적으로 예방 가능하고, 전 세계적인 공중보건 관심사에 해당한다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "발생률의 불확실성과 인종 간 결과 격차",
+            "body_ko": "현재 모든 운동선수를 통틀어 급성 심정지와 심장 돌연사의 정확한 발생률은 불확실한데, 이는 의무적 증례 보고(mandatory case reporting)가 없고 일반 인구에서 발생하는 모든 증례를 처리할 수 있는 기반(infrastructure)이 부재하기 때문이다.\n\n또한 흑인 선수와 백인 선수 사이에는 결과(outcome)의 격차가 존재하는데, 그 이유는 설명되지 않은 채로 남아 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "연령에 따른 원인과 예방의 기본 원칙",
+            "body_ko": "급성 심정지와 심장 돌연사의 원인은 연령 의존적이다. 더 젊은 운동선수에서는 유전성 심장질환과 원인 미상(즉, 부검 정상) 증례가 우세한 반면, 고령의 Masters 운동선수에서는 관상동맥질환(coronary artery disease)이 대부분의 증례를 차지한다.\n\n참가 전 선별(preparticipation screening)을 포함하여 일차적 급성 심정지·심장 돌연사의 예방을 위한 최선의 진료 방식을 정하는 문제는 여전히 논쟁적으로 남아 있다. 그러나 응급대응계획(emergency action plan)에 기반한 이차예방은 모든 운동선수에 대한 포괄적 심장 진료의 근본적 요소라는 점에는 논란의 여지가 없다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 운동선수의 정의와 역사적 배경",
+            "body_ko": "종설은 '운동선수'의 정의를 체계적·집중적 훈련을 요하는 경쟁 스포츠 참가자에 한정하지 말고 비경쟁 레크리에이션 참가자까지 포함해야 한다고 본다. 'Masters 운동선수'는 통상 35세 이상을 가리킨다.\n\n역사적으로 몇몇 유명 인사의 사망이 진료 관행을 형성했다. Jim Fixx(1984년, 52세, 달리기 — 조절되지 않은 심혈관 위험인자), Flo Hyman(1986년, 31세, 배구 — 대동맥 박리), Hank Gathers(1990년, 23세, 농구 — 심실빈맥 후 베타차단제 용량 감량), Marc-Vivien Foé(2003년, 28세, 축구 — 조기 CPR 부재로 응급대응계획의 필요성이 부각됨)가 그 예이다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] 젊은 운동선수에서의 역학",
+            "body_ko": "젊은 운동선수에서의 실제 발생률은 정확히 측정하기 어려워 추정치가 person-year당 1/2,400에서 1/417,000까지 넓게 분포한다. 남성은 여성보다 위험이 2~10배 높다. 흑인 선수는 백인 선수보다 위험이 최대 5배 높다. 농구, 축구, 사이클, 미식축구에서 다른 종목보다 위험이 높다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] 젊은 운동선수에서의 원인",
+            "body_ko": "젊은 선수(35세 미만)에서의 원인에는 다음이 포함된다. ① 유전성·구조적·선천성 심장질환 — 비후성 심근병증(hypertrophic cardiomyopathy), 관상동맥 기시 이상(anomalous coronary arteries), 고위험 승모판 탈출증(high-risk mitral valve prolapse), 부정맥 유발성 심근병증(arrhythmogenic cardiomyopathy) 등. ② 부정맥 증후군 — Wolff-Parkinson-White, long QT, 카테콜아민성 다형성 심실빈맥(catecholaminergic polymorphic VT) 등. ③ 후천적 원인 — 심근염, commotio cordis(심장진탕), 특발성 심근 섬유화, 그리고 경기력 향상 물질을 포함한 독소·약물.\n\n다만 전체적으로 가장 흔한 사망 원인은 '부검 음성의 설명되지 않는 돌연사(autopsy-negative sudden unexplained death)'이다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] Masters 운동선수의 역학과 원인",
+            "body_ko": "운동 관련 심장 돌연사의 대다수는 35세 이상 선수에서 발생한다. 이른바 '운동 역설(exercise paradox)'이 존재하는데, 규칙적인 고강도 운동은 심혈관 위험을 낮추지만, 기저 질환이 있는 사람은 격렬한 운동 중 급성 사건의 위험이 일시적으로 높아진다. 참가자 100,000명당 추정 발생률은 하프마라톤 약 0.54, 마라톤 약 0.39, 미국 트라이애슬론 약 1.74이다.\n\nMasters 선수에서 운동 관련 심장 돌연사는 가장 흔히 죽상경화성 관상동맥질환(atherosclerotic coronary artery disease)에 기인하며, 급성 플라크 파열에 따른 급성 관상동맥증후군이나, 부정맥을 유발하는 안정형 허혈을 통해 일어난다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] 젊은 경쟁 선수의 일차예방 — 참가 전 선별",
+            "body_ko": "참가 전 평가(pre-participation evaluation)는 증상, 가족력, 신체 소견을 다루지만 민감도가 제한적이다. 12-유도 심전도(12-lead ECG)는 일부 질환(채널병증, 조기흥분, 유전성 심근병증)을 발견하지만 다른 질환(관상동맥 기시 이상, 대동맥병증, 아드레날린성 부정맥)은 놓친다. 또한 ECG는 흑인 선수에서 위양성(false positive)이 더 많이 나온다. ECG가 병력 및 신체검사를 넘어 사망률을 개선하는지에 대해서는 근거가 상충한다. 일상적 심장 영상검사나 운동부하 검사를 지지할 만한 자료는 충분하지 않다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] Masters 운동선수의 일차예방",
+            "body_ko": "무증상 성인에서 일상적 운동부하 검사는 사망률을 낮추지 못한다. 다만 일부 지침은 관상동맥 위험인자를 하나 이상 가진 Masters 선수에게 선별 목적의 운동부하 검사를 권고한다. 이 집단에서 CT 관상동맥 칼슘(coronary calcium)의 예후적 가치는 확립되어 있지 않다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] 이차예방 — 응급대응계획(EAP)",
+            "body_ko": "젊은 경쟁 선수의 경우, 모든 조직화된 경쟁 스포츠에 응급대응계획(emergency action plan, EAP)이 필수적이다. 그 핵심 요소는 심장 돌연사의 즉각적 인지, 고품질 CPR, 즉시 사용 가능한 AED 접근, 그리고 정기적 점검과 AED 훈련이다.\n\nMasters 선수의 경우, 죽상경화성 관상동맥질환을 가진 생존자는 좌심실 기능, 잔존 허혈, 유발 가능한 악성 심실부정맥 평가를 포함한 위험 층화가 필요하다. 심장재활과 지침 기반 약물치료(guideline-directed medical therapy)를 시작해야 한다. 이 집단에서도 EAP는 똑같이 중요하다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "heading_ko": "[웹 보강] 향후 과제",
+            "body_ko": "흑인 선수와 백인 선수 간 심장 돌연사 발생률의 설명되지 않은 인종 격차에 대한 규명이 필요하다. 위험군 선수를 식별할 더 나은 도구(고유한 ECG 소견 등 가능성 포함)가 요구된다. 그리고 선별 전략을 개선하기 위해 젊은 경쟁 선수에서의 실제 발생률을 명확히 할 필요가 있다.\n— 보강 출처: ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약) (https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of)",
+            "origin": "augmented",
+            "sourceLabel": "ACC Ten Points to Remember (Kim JH et al., Lancet 2024 요약)",
+            "sourceUrl": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "62416bf9847475690bc3764839312e4f99734297d6c95208a58db16a137fc364",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-27T01:07:41.871Z",
+          "resultFingerprint": "011ffc8c1ad1b6cabb8e9d993fb6f0eec3380d9fe47821898932d19e71060919",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "응급의학·중환자의학 침상에서 핵심은 이차예방이다. 원문이 '논란의 여지가 없다'고 못박은 대로, 모든 조직화된 스포츠 현장에서 즉각적 인지–고품질 CPR–즉시 AED 접근으로 구성된 응급대응계획이 운동선수 심장 진료의 근간이며, 내원하는 운동 관련 심정지 환자를 연령에 따라 다르게 틀 짓는 것이 유용하다(35세 미만은 유전성·구조적 심질환과 부검 음성 돌연사, 35세 이상 Masters는 죽상경화성 관상동맥질환을 우선 고려). 반면 참가 전 선별(병력·신체검사 대 ECG 추가, 영상·운동부하 검사)은 근거가 상충·불충분하여 논쟁적이라는 점을 환자·보호자 상담에 반영한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 39616000",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39616000/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1016/S0140-6736(24)02086-5",
+            "url": "https://doi.org/10.1016/S0140-6736(24)02086-5"
+          },
+          {
+            "label": "웹 — ACC — Sudden Cardiac Arrest and Death in Athletes: Key Points (Kim JH et al. Lancet 2024 요약)",
+            "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/12/10/16/37/a-contemporary-review-of"
+          },
+          {
+            "label": "웹 — Lancet / Elsevier DOI 랜딩 페이지 (전문 유료 — 본문 확보 실패)",
+            "url": "https://doi.org/10.1016/S0140-6736(24)02086-5"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -18985,9 +19108,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "outcome": "published",
-    "publishedId": "38367642"
+    "publishedId": "39616000"
   },
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-27"
 }
