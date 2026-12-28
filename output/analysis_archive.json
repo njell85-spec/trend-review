@@ -7748,6 +7748,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-28",
+      "pmid": "42790861",
+      "title": "The post-ROSC ECG: morphological spectrum of non-ST-elevation occlusion and prognostic markers after cardiac arrest.",
+      "title_ko": "ROSC 후 첫 심전도: 비(非)ST분절상승 폐색(NST-OMI)의 형태학적 스펙트럼과 심정지 후 예후 지표",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111334",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "심정지 생존자에서 ROSC 후 첫 심전도상 non-ST-elevation occlusive myocardial infarction(NST-OMI) 패턴은 어떻게 분포하며, 정량적 심전도 지표가 30일 생존과 연관되는가?",
+      "pico": {
+        "population": "[Austria] Cardiac arrest survivors admitted to a tertiary ICU (2020-2025) in a retrospective single-centre analysis; of 214 patients, 101 had CAG-confirmed OMI; the cohort included Female and Male patients in the Middle Aged and Aged range.",
+        "intervention": "Evaluation of the first post-ROSC ECG for STEMI and NST-OMI patterns (e.g., left-main equivalent, Smith-modified Sgarbossa criteria, Aslanger pattern, lateral OMI, shark-fin sign, hyperacute t-wave) and for quantitative intervals (PQ, PR, P-wave, QRS, QTc).",
+        "comparison": "STEMI patterns versus NST-OMI patterns; patients undergoing versus not undergoing coronary angiography (CAG); and survivors versus non-survivors, with coronary angiography (CAG) as the reference standard for OMI.",
+        "outcome": "On multivariable adjustment, PR-segment prolongation was independently associated with reduced 30-day survival (aOR 0.977 [95% CI 0.956-0.998]; p = 0.032)."
+      },
+      "pico_ko": {
+        "population": "[오스트리아] 후향적 단일기관 분석으로, 3차 ICU에 입원한 심정지 생존자(2020-2025); 214명 중 101명이 CAG로 확진된 OMI였고, 코호트는 Female·Male 및 Middle Aged·Aged 연령대 환자를 포함함.",
+        "intervention": "ROSC 후 첫 심전도에서 STEMI 및 NST-OMI 패턴(left-main equivalent, Smith-modified Sgarbossa criteria, Aslanger pattern, lateral OMI, shark-fin sign, hyperacute t-wave 등)과 정량적 간격(PQ, PR, P-wave, QRS, QTc)을 평가함.",
+        "comparison": "STEMI 패턴 vs NST-OMI 패턴; coronary angiography(CAG) 시행군 vs 미시행군; 생존자 vs 비생존자이며, OMI의 기준 표준으로 coronary angiography(CAG)를 사용함.",
+        "outcome": "다변량 보정 후 PR-segment 연장은 30일 생존 감소와 독립적으로 연관되었다(aOR 0.977 [95% CI 0.956-0.998]; p = 0.032)."
+      },
+      "keyFindings": [
+        "Of 214 cardiac arrest survivors, 101 had CAG-confirmed OMI; NST-OMI morphologies concentrated around a few patterns—left-main equivalent and Smith-modified Sgarbossa criteria (each 8%), Aslanger pattern (5%), and lateral OMI, shark-fin sign and hyperacute t-wave (each 4%).",
+        "NST-OMI patterns were more prevalent than STEMI (overall 35% vs. 24%; among CAG-confirmed OMI 48% vs. 44%) but underwent CAG less often (78% vs. 98%; p = 0.002), and NST-OMI patients not undergoing CAG had the highest 30-day mortality (75%; p = 0.005).",
+        "PR-segment prolongation was independently associated with reduced 30-day survival after multivariable adjustment (aOR 0.977 [95% CI 0.956-0.998]; p = 0.032); non-survivors also had longer QRS (130 vs. 108 ms; p = 0.003) and longer PR-segment (74 vs. 57 ms; p = 0.008)."
+      ],
+      "keyFindings_ko": [
+        "심정지 생존자 214명 중 101명이 CAG 확진 OMI였고, NST-OMI 형태는 소수 패턴에 집중됨—left-main equivalent와 Smith-modified Sgarbossa criteria(각 8%), Aslanger pattern(5%), lateral OMI·shark-fin sign·hyperacute t-wave(각 4%).",
+        "NST-OMI 패턴은 STEMI보다 흔했으나(전체 35% vs. 24%; CAG 확진 OMI 48% vs. 44%) CAG는 덜 시행되었고(78% vs. 98%; p = 0.002), CAG를 받지 않은 NST-OMI 환자의 30일 사망률이 가장 높았다(75%; p = 0.005).",
+        "PR-segment 연장은 다변량 보정 후 30일 생존 감소와 독립적으로 연관되었고(aOR 0.977 [95% CI 0.956-0.998]; p = 0.032), 비생존자는 QRS(130 vs. 108 ms; p = 0.003)와 PR-segment(74 vs. 57 ms; p = 0.008)도 더 길었다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42790861",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42790861/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111334",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111334"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42790861, Resuscitation 2026;228:111334)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42790861/"
+        },
+        {
+          "label": "웹 — ESC365 — author/affiliation listing (Silwanis, Maier; Kepler University Hospital Linz, Austria)",
+          "url": "https://esc365.escardio.org/journal/82374"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42790861, Resuscitation 2026;228:111334)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42790861/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "ESC365 — author/affiliation listing (Silwanis, Maier; Kepler University Hospital Linz, Austria)",
+          "url": "https://esc365.escardio.org/journal/82374",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
