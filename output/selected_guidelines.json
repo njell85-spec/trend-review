@@ -40755,7 +40755,7 @@
         "normative-evidence",
         "official-evidence"
       ],
-      "lastSeenAt": "2026-12-27T01:02:14.348Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 7,
@@ -40909,7 +40909,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -41818,7 +41818,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "esc|artificial-intelligence-predicted-heart-failure",
       "supersedes": [],
       "llmFit": {
@@ -42868,7 +42868,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "esc|analysis-european-association-cardio-thoracic-surgery-valvular-heart-disease",
       "supersedes": [],
       "llmFit": {
@@ -43230,7 +43230,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -43614,7 +43614,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|sudden-unexpected-death-epilepsy-italian-expert-risk-mechanisms-prevention-therapeutic-strategies",
       "supersedes": [],
       "llmFit": {
@@ -44026,7 +44026,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -45557,88 +45557,6 @@
       }
     },
     {
-      "id": "pmid:42866888",
-      "pmid": "42866888",
-      "title": "Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific Statement From the American Heart Association.",
-      "pubDate": "2026 Nov 10",
-      "journal": "Circulation",
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "discoveredBy": [
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-11-10T03:43:30.986Z",
-      "abstract": "Antiplatelet therapy is a cornerstone of care for patients with acute coronary syndrome and chronic coronary disease, yet its optimal use requires careful balancing of thrombotic risk reduction with bleeding complications. Since the mid-2000s, advances in stent technology, antiplatelet pharmacotherapy, procedural technique, and risk stratification tools have led to increasingly individualized approaches to antiplatelet management. Current guidelines and evidence emphasize tailoring agent selection, intensity, and duration of therapy according to patient-, procedure-, and disease-specific factors rather than a uniform strategy. However, the growing complexity of evidence, frequent care transitions, social determinants of health, and variability in patient characteristics have increased the risk of inappropriate prescribing, nonadherence, and adverse outcomes. This scientific statement reviews contemporary evidence informing antiplatelet strategies and highlights the critical role of the multidisciplinary cardiovascular team (interventional cardiology, general cardiology, pharmacists, advanced practice nurses) and the importance of their collective expertise in ensuring antithrombotic stewardship in patients with acute coronary syndrome and chronic coronary disease.",
-      "meshTerms": [
-        "Humans",
-        "Platelet Aggregation Inhibitors",
-        "Acute Coronary Syndrome",
-        "American Heart Association",
-        "United States",
-        "Patient Care Team",
-        "Risk Factors",
-        "Risk Assessment",
-        "Hemorrhage"
-      ],
-      "keywords": [
-        "AHA Scientific Statements",
-        "acute coronary syndrome",
-        "coronary disease",
-        "duration of therapy",
-        "inappropriate prescribing",
-        "risk assessment",
-        "thrombosis"
-      ],
-      "doi": "10.1161/CIR.0000000000001478",
-      "pmcid": "",
-      "region": "us",
-      "by": "org-name",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": true,
-        "approvedOrgPath": false,
-        "normativeContent": false,
-        "explicitRecommendation": false,
-        "officialDocument": false,
-        "organizationId": "aha"
-      },
-      "priority": 10,
-      "breakdown": {
-        "authority": 4,
-        "topic": 2,
-        "recency": 2,
-        "scope": 0,
-        "confidence": 2
-      },
-      "organizationId": "aha",
-      "tier": 1,
-      "topicMatched": true,
-      "status": "queued",
-      "verdict": "guideline",
-      "documentType": "scientific-statement",
-      "reasons": [
-        "format-evidence",
-        "publisher-evidence"
-      ],
-      "attempts": 0,
-      "lastSeenAt": "2026-12-10T09:54:37.004Z",
-      "lineageKey": "aha|multidisciplinary-approach-antiplatelet-management-coronary-syndromes-from",
-      "supersedes": [],
-      "lineageReview": false,
-      "lineageReason": "no-matching-lineage",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "AHA 항혈소판 성명서, ACS 침상 판단에 닿는 실무 권고",
-        "at": "2026-11-10T03:43:39.967Z"
-      }
-    },
-    {
       "id": "pmid:43008190",
       "pmid": "43008190",
       "title": "Early ambulatory re-evaluation and follow-up of patients admitted in the acute cardiac care unit - Practical aspects on ambulatory follow-up of acute care patients: acute coronary syndromes, heart failure, ventricular arrhythmias, atrial arrhythmias, conductance disorders, myocarditis, pericarditis, other acute cardiac settings A Clinical Consensus Statement of the Association for Acute CardioVascular Care of the ESC.",
@@ -45913,7 +45831,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -45993,7 +45911,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -46565,7 +46483,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|heart-rhythm-society-heart-rhythm-advocates-prior-authorization-cardiac-electrophysiology-evidence-policy-reform",
       "supersedes": [],
       "lineageReview": false,
@@ -46645,7 +46563,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|belgian-referral-criteria-lung-volume-reduction-lung-transplantation-patients-with-severe-emphysema-copd",
       "supersedes": [],
       "lineageReview": false,
@@ -46789,7 +46707,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-risk-stratification-non-invasive-cardiac-investigation-asymptomatic-adults-being-assessed-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -46870,7 +46788,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -46946,7 +46864,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|joint-british-transplantation-society-british-cardiovascular-society-non-ischaemic-cardiac-disease-patients-being-considered-kidney-transplantation",
       "supersedes": [],
       "lineageReview": false,
@@ -47024,7 +46942,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47095,7 +47013,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -47184,7 +47102,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 8,
@@ -47262,7 +47180,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "aha|association-isolated-diastolic-hypertension-with-acute-myocardial-infarction-cerebrovascular-events-all-cause-mortality-comparison-acc-esc-nice-definitions",
       "supersedes": [],
       "lineageReview": false,
@@ -47325,7 +47243,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "idsa|clinical-highlights-hospitalist-pids-complicated-community-acquired-pneumonia",
       "supersedes": [],
       "lineageReview": false,
@@ -47398,7 +47316,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -47466,7 +47384,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -47527,7 +47445,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "esc|hfpef-heart-failure-when-simplicity-meets-complexity-evidence",
       "supersedes": [],
       "lineageReview": false,
@@ -47590,7 +47508,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -47660,7 +47578,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -47737,7 +47655,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47813,7 +47731,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47880,7 +47798,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -47952,7 +47870,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.348Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "lineageKey": "unknown|ers-esrs-clinical-practice-continuous-positive-airway-pressure-treatment-adult-obstructive-sleep-apnoea",
       "supersedes": [],
       "lineageReview": false,
@@ -48092,7 +48010,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -48161,7 +48079,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -48220,7 +48138,7 @@
         "commentary-or-evaluation"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48279,7 +48197,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-27T01:02:14.349Z",
+      "lastSeenAt": "2026-12-28T01:29:57.870Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -70118,6 +70036,155 @@
         ]
       },
       "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "pmid:42866888",
+      "pmid": "42866888",
+      "title": "Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific Statement From the American Heart Association.",
+      "pubDate": "2026 Nov 10",
+      "journal": "Circulation",
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-11-10T03:43:30.986Z",
+      "abstract": "Antiplatelet therapy is a cornerstone of care for patients with acute coronary syndrome and chronic coronary disease, yet its optimal use requires careful balancing of thrombotic risk reduction with bleeding complications. Since the mid-2000s, advances in stent technology, antiplatelet pharmacotherapy, procedural technique, and risk stratification tools have led to increasingly individualized approaches to antiplatelet management. Current guidelines and evidence emphasize tailoring agent selection, intensity, and duration of therapy according to patient-, procedure-, and disease-specific factors rather than a uniform strategy. However, the growing complexity of evidence, frequent care transitions, social determinants of health, and variability in patient characteristics have increased the risk of inappropriate prescribing, nonadherence, and adverse outcomes. This scientific statement reviews contemporary evidence informing antiplatelet strategies and highlights the critical role of the multidisciplinary cardiovascular team (interventional cardiology, general cardiology, pharmacists, advanced practice nurses) and the importance of their collective expertise in ensuring antithrombotic stewardship in patients with acute coronary syndrome and chronic coronary disease.",
+      "meshTerms": [
+        "Humans",
+        "Platelet Aggregation Inhibitors",
+        "Acute Coronary Syndrome",
+        "American Heart Association",
+        "United States",
+        "Patient Care Team",
+        "Risk Factors",
+        "Risk Assessment",
+        "Hemorrhage"
+      ],
+      "keywords": [
+        "AHA Scientific Statements",
+        "acute coronary syndrome",
+        "coronary disease",
+        "duration of therapy",
+        "inappropriate prescribing",
+        "risk assessment",
+        "thrombosis"
+      ],
+      "doi": "10.1161/CIR.0000000000001478",
+      "pmcid": "",
+      "region": "us",
+      "by": "org-name",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": false,
+        "explicitRecommendation": false,
+        "officialDocument": false,
+        "organizationId": "aha"
+      },
+      "priority": 10,
+      "breakdown": {
+        "authority": 4,
+        "topic": 2,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "aha",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "scientific-statement",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2026-12-10T09:54:37.004Z",
+      "lineageKey": "aha|multidisciplinary-approach-antiplatelet-management-coronary-syndromes-from",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "AHA 항혈소판 성명서, ACS 침상 판단에 닿는 실무 권고",
+        "at": "2026-11-10T03:43:39.967Z"
+      },
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "42866888",
+          "title": "Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific Statement From the American Heart Association.",
+          "journal": "Circulation",
+          "pubDate": "2026 Nov 10",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42866888/",
+          "doi": "10.1161/CIR.0000000000001478"
+        },
+        "org": "AHA",
+        "version": "2026",
+        "title_ko": "관상동맥 증후군에서 항혈소판 관리에 대한 다학제적 접근: 미국심장협회(AHA) 과학적 성명",
+        "scope_ko": "급성 관상동맥증후군(ACS)과 만성 관상동맥질환(CCD) 환자에서 항혈소판 요법의 약제 선택·강도·투여기간을 다루며, 혈전 위험과 출혈 위험의 균형을 개별 환자·시술·질환 특성에 맞춰 조정하는 전략과, 이를 안전하게 수행하기 위한 다학제 심혈관 팀(중재시술 심장내과·일반 심장내과·약사·전문간호사)의 역할을 다룬 과학적 성명이다. 특정 질환의 새 진단·치료 알고리즘이 아니라 '항혈전 스튜어드십(antithrombotic stewardship)'의 체계·역할 분담에 초점을 둔다.",
+        "summary": [
+          "Antiplatelet agent choice, dose, and duration should be individualized to each patient's thrombotic vs bleeding risk across both ACS and chronic coronary disease (CCD), rather than applying a uniform strategy.",
+          "Guideline-directed therapy remains the foundation: DAPT duration and P2Y12 inhibitor selection should be tailored to the clinical scenario (patient-, procedure-, and disease-specific factors).",
+          "Multidisciplinary, team-based care is endorsed for complex antiplatelet decisions; the statement notes this carries a Class 1, Level of Evidence A recommendation in current chronic coronary disease guidance.",
+          "Pharmacists are highlighted as key antithrombotic-stewardship partners — medication reconciliation, drug-interaction checks, patient education, adherence and access support, and quality improvement.",
+          "Medication adherence, affordability/cost, and transitions of care substantially affect antiplatelet outcomes; reconciliation, access checks, education, and structured handoffs are emphasized to reduce inappropriate prescribing and nonadherence.",
+          "Perioperative antiplatelet management (interrupting, continuing, bridging, and restarting therapy) requires coordinated multidisciplinary planning to balance thrombotic and bleeding risk.",
+          "Pharmacogenomic (e.g., CYP2C19) and platelet-function testing should remain selective rather than routine.",
+          "Antithrombotic stewardship — standardized care pathways, clinical decision support, active medication review, and longitudinal monitoring — is recommended to improve consistency and safety; research priorities include precision antiplatelet therapy, high-risk patients, and better individualized risk prediction."
+        ],
+        "summary_ko": [
+          "항혈소판 약제의 선택·용량·투여기간은 ACS와 만성 관상동맥질환(CCD) 모두에서 환자별 혈전 위험 대 출혈 위험에 맞춰 개별화해야 하며, 획일적 전략을 적용하지 않는다.",
+          "가이드라인 기반 치료가 근간으로 유지된다: DAPT 기간과 P2Y12 억제제 선택은 임상 상황(환자·시술·질환 특성)에 맞춰 조정한다.",
+          "복잡한 항혈소판 결정에는 다학제 팀 기반 진료가 권고되며, 성명은 이것이 현행 CCD 가이드라인에서 Class 1, 근거수준 A에 해당한다고 명시한다.",
+          "약사는 핵심 항혈전 스튜어드십 파트너로 강조된다 — 약물 조정(reconciliation), 약물상호작용 점검, 환자 교육, 복약순응·접근성 지원, 질 향상(QI).",
+          "복약순응도, 약값/경제성, 진료 이행(transition of care)은 항혈소판 치료 결과에 크게 영향을 미치므로, 부적절 처방과 비순응을 줄이기 위해 약물 조정·접근성 점검·교육·구조화된 인계가 강조된다.",
+          "수술 전후 항혈소판 관리(중단·지속·브리징·재개)는 혈전 위험과 출혈 위험을 저울질하기 위해 조율된 다학제 계획이 필요하다.",
+          "약물유전체(예: CYP2C19) 검사와 혈소판 기능 검사는 일상적 시행이 아니라 선택적으로 시행해야 한다.",
+          "항혈전 스튜어드십 — 표준화된 진료 경로, 임상의사결정지원(CDS), 적극적 약물 검토, 장기 모니터링 — 을 통해 일관성과 안전성을 높이도록 권고하며, 향후 연구 우선순위로 정밀 항혈소판 요법·고위험 환자·개별화된 위험예측 개선을 꼽는다."
+        ],
+        "keyChanges": [],
+        "changesUnavailable": true,
+        "augmentedSections": [
+          {
+            "heading_ko": "AHA 공식 'Top Things to Know' 요약 — 성명의 핵심 논점 정리",
+            "body_ko": "AHA professional 사이트의 이 성명 전용 'Top Things to Know' 페이지는 성명의 요지를 다음과 같이 정리한다: ① 항혈소판 약제·용량·기간은 ACS와 CCD 모두에서 혈전/출혈 위험에 맞춰 개별화한다. ② 가이드라인 기반 치료가 근간이며 DAPT 기간과 P2Y12 선택을 임상 상황에 맞춘다. ③ 다학제 팀 진료는 현행 만성 관상동맥질환 가이드라인에서 Class 1, 근거수준 A로 제시된다. ④ 약사는 약물 조정·상호작용 점검·교육·순응·접근성·질향상을 아우르는 항혈전 스튜어드십의 핵심 파트너다. ⑤ 복약순응·약값·진료 이행이 결과에 크게 영향을 주므로 reconciliation·접근성 점검·구조화된 인계가 중요하다. ⑥ 수술 전후 중단/지속/브리징/재개는 조율된 다학제 계획이 필요하다. ⑦ 약물유전체·혈소판 기능 검사는 일상적이 아니라 선택적으로 한다. ⑧ 표준 경로·의사결정지원·약물 검토·장기 모니터링이 일관성과 안전을 높이며, 향후 연구 우선순위로 정밀 항혈소판 요법·고위험 환자·개별 위험예측 개선을 든다. (주: 이 내용은 AHA 요약 페이지에서 확보한 것으로, 성명 자체의 요지를 공식 2차 자료 형태로 압축한 것이다.)",
+            "sourceLabel": "AHA Professional — Top Things to Know (official statement summary)",
+            "sourceUrl": "https://professional.heart.org/en/science-news/multidisciplinary-approach-to-antiplatelet-management-in-coronary-syndromes/top-things-to-know"
+          }
+        ],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "This is a workflow/stewardship statement rather than a new dosing algorithm, so the bedside change is structural: in the ED and ICU, build antiplatelet decisions (P2Y12 choice, DAPT duration, perioperative hold/bridge/restart) around a documented thrombotic-vs-bleeding risk assessment and loop in pharmacy and cardiology rather than defaulting to a single regimen. Treat medication reconciliation, cost/access, and structured handoffs at every care transition as safety-critical steps that prevent gaps and bleeding, and reserve pharmacogenomic/platelet-function testing for selected cases rather than ordering it routinely. For perioperative or procedural patients on antiplatelets, coordinate interruption and restart with the multidisciplinary team instead of making unilateral stop/continue calls.",
+        "practiceImpact_ko": "이 문서는 새로운 용량 알고리즘이라기보다 진료 흐름·스튜어드십 성명이므로, 병상에서의 변화는 구조적이다: 응급실·중환자실에서 항혈소판 결정(P2Y12 선택, DAPT 기간, 수술 전후 중단/브리징/재개)을 단일 레지멘 기본값에 맡기지 말고 문서화된 '혈전 위험 대 출혈 위험' 평가를 중심으로 세우고 약사·심장내과를 반드시 참여시킨다. 모든 진료 이행 시점에서 약물 조정·약값/접근성·구조화된 인계를 누락과 출혈을 막는 안전 핵심 단계로 다루고, 약물유전체·혈소판 기능 검사는 일상적으로 내지 말고 선별적으로만 시행한다. 수술 전후·시술 대상 환자에서는 중단·재개를 단독으로 결정하지 말고 다학제 팀과 조율한다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 42866888",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42866888/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1161/CIR.0000000000001478",
+            "url": "https://doi.org/10.1161/CIR.0000000000001478"
+          },
+          {
+            "label": "웹 — AHA Professional — Top Things to Know (official summary of this statement; content retrieved via search, direct fetch returned HTTP 403)",
+            "url": "https://professional.heart.org/en/science-news/multidisciplinary-approach-to-antiplatelet-management-in-coronary-syndromes/top-things-to-know"
+          },
+          {
+            "label": "웹 — ACC.org Journal Scan — ACC antiplatelet-in-ASCVD statement (fetched; confirmed to be a DIFFERENT 2026 document, not this AHA statement)",
+            "url": "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/06/29/15/38/ACC-Scientific-Statement-Guides-Use-of-Antiplatelet-Therapy"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-28"
     }
   ],
   "rejected": [
@@ -75419,7 +75486,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -75481,7 +75548,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "BACKGROUND: Noninvasive assessment of left atrial pressure (LAP) remains difficult in patients with atrial fibrillation (AF). The American Society of Echocardiography updated the Recommendations for the Evaluation of Left Ventricular Diastolic Function and introduced a specific algorithm for LAP estimation in AF. We retrospectively investigated the prognostic value of the new algorithm-based LAP assessment in patients with heart failure with preserved ejection fraction (HFpEF) and persistent AF.\nMETHODS: This study included 363 patients hospitalized for acutely decompensated HFpEF who had persistent AF at discharge. LAP was categorized as normal, elevated, or indeterminate at discharge using echocardiography, according to the algorithm outlined in the 2025 guidelines of the American Society of Echocardiography. Multivariable Cox proportional hazards models were constructed to assess associations between LAP classification and clinical outcomes, including death, heart failure (HF) hospitalization, and stroke, during a follow-up of 574 days.\nRESULTS: LAP was classified as elevated in 93 patients (25.6%) and as normal in 165 (45.5%), while it was indeterminate in 105 (28.9%) cases because of missing variables recommended in the 2025 guidelines. Elevated LAP was independently associated with HF hospitalization during the follow-up period (hazard ratio, 1.57; 95% CI, 1.05-2.37; P = .03), whereas it was not identified as an independent predictor of death or stroke after adjustment. This association remained significant after accounting for the competing risk of death and was largely preserved across multiple imputation and sensitivity analyses that used different assumptions for indeterminate cases. The incremental value of LAP estimation for predicting HF hospitalization over natriuretic peptides was modest and did not reach statistical significance.\nCONCLUSIONS: In patients hospitalized for HFpEF with persistent AF, LAP classification was associated with HF hospitalization, implying the clinical relevance of the 2025 algorithm-based approach in this challenging population.",
       "meshTerms": [
         "Humans",
@@ -75639,7 +75706,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -75953,7 +76020,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "BACKGROUND: Iron deficiency is common in heart failure and contributes to symptoms and adverse outcomes. Guidelines recommend iron status testing and intravenous iron therapy for symptomatic individuals with reduced ejection fraction having confirmed deficiency. This study assessed adherence to guideline-recommended testing and treatment in a Swedish regional population.\nMETHODS: A retrospective, population-based study was conducted using complete electronic health record data from Region Halland, Sweden. Individuals aged 40-90 years with two heart failure diagnoses ≥30 days apart during 2016-2021 were identified and followed from 2021 until 2024. Iron status testing, prevalence of iron deficiency, and initiation of intravenous iron therapy were evaluated across heart failure phenotypes. Outcomes included hemoglobin and iron testing ratios, detected iron deficiency, and treatment initiation.\nRESULTS: The cohort comprised 3581 individuals, of whom 54% had a left-ventricular ejection fraction <50%. Hemoglobin testing was performed in 86% during 2022, whereas iron status testing was performed in 33%. Among those tested, 14-18% of the total cohort were identified with iron deficiency annually, corresponding to 40-59% of tested individuals depending on year and phenotype. Intravenous iron therapy was initiated in 2-3% of the cohort each year, representing 14-22% of individuals with confirmed deficiency. Anemia was the strongest determinant of testing (OR 4.12, 95% CI 3.33-5.10). Individuals with left ventricular ejection fraction <50% were more likely to undergo assessment.\nCONCLUSIONS: Substantial gaps remain between guideline recommendations and clinical practice. Despite frequent hemoglobin testing, comprehensive iron evaluation and intravenous iron therapy were infrequently performed.",
       "meshTerms": [],
       "keywords": [
@@ -75986,7 +76053,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -76019,7 +76086,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -76046,7 +76113,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-27T01:02:01.999Z",
+      "discoveredAt": "2026-12-28T01:29:47.654Z",
       "abstract": "",
       "meshTerms": [
         "Heart Failure",
@@ -76118,9 +76185,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261227_100005:guideline:2026-12-27",
+    "runId": "trend_review_20261228_102755:guideline:2026-12-28",
     "outcome": "published",
-    "publishedId": "pmid:42489384",
+    "publishedId": "pmid:42866888",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -76152,8 +76219,8 @@
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Jan 1",
         "window": {
-          "minDate": "2026/11/27",
-          "maxDate": "2026/12/27"
+          "minDate": "2026/11/28",
+          "maxDate": "2026/12/28"
         },
         "retmax": 60,
         "topics": [
@@ -77183,19 +77250,19 @@
         }
       ],
       "decisions": {
-        "queued": 179,
+        "queued": 178,
         "needsReview": 487,
         "rejected": 143,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:42489384",
+        "candidateId": "pmid:42866888",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-27T01:05:21.330Z",
+  "updatedAt": "2026-12-28T01:31:58.807Z",
   "configVersion": "guideline-v2"
 }

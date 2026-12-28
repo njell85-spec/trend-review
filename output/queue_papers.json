@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42790861",
-      "title": "The post-ROSC ECG: morphological spectrum of non-ST-elevation occlusion and prognostic markers after cardiac arrest.",
-      "journal": "Resuscitation",
-      "score": 7.9,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 5.9292,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "42727702",
       "title": "Barriers to dispatcher-assisted CPR are associated with delayed bystander CPR and worse outcomes in out-of-hospital cardiac arrest: a retrospective cohort study.",
       "journal": "Resuscitation",
@@ -1370,6 +1355,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-27"
+    },
+    {
+      "pmid": "42790861",
+      "title": "The post-ROSC ECG: morphological spectrum of non-ST-elevation occlusion and prognostic markers after cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.9292,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-28"
     }
   ],
   "rejected": [
@@ -1385,9 +1386,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "outcome": "published",
-    "publishedId": "41794117"
+    "publishedId": "42790861"
   },
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-28"
 }

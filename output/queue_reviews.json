@@ -292,23 +292,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "41575283",
-      "title": "What Is Sepsis, Who Gets It, How, and Why? The Keys to Unlocking Precision Medicine in Sepsis.",
-      "journal": "Crit Care Med",
-      "score": 8,
-      "topic": "sepsis_shock",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "패혈증 개념·정밀의학 종설, 복습 유익",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "41586891",
       "title": "The next frontier in sepsis: connected ICU data for real-world clinical decision making.",
       "journal": "Intensive Care Med",
@@ -19051,6 +19034,100 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "41575283",
+      "title": "What Is Sepsis, Who Gets It, How, and Why? The Keys to Unlocking Precision Medicine in Sepsis.",
+      "journal": "Crit Care Med",
+      "score": 8,
+      "topic": "sepsis_shock",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "패혈증 개념·정밀의학 종설, 복습 유익",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-28",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "41575283",
+          "title": "What Is Sepsis, Who Gets It, How, and Why? The Keys to Unlocking Precision Medicine in Sepsis.",
+          "journal": "Critical care medicine",
+          "pubDate": "2026-1-23",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41575283/",
+          "doi": "10.1097/CCM.0000000000007043"
+        },
+        "title_ko": "패혈증이란 무엇이며, 누가, 어떻게, 왜 걸리는가? 패혈증 정밀의학의 문을 여는 열쇠",
+        "scope_ko": "패혈증이 임상·미생물·병태생리·면역 측면에서 왜 그토록 이질적인지를 개관하고, 하위집단(subgroup)·표현형(phenotype) 식별을 통해 더 균질한 환자군을 enrich함으로써 정밀의학을 패혈증에 적용하려는 현재의 전략과 최근 진전을 정리한 종설입니다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "서론 — 패혈증의 이질성과 '모두에게 통하는' 치료의 실패",
+            "body_ko": "패혈증은 그 임상 기준 자체가 비특이적이기 때문에, 임상적·미생물학적·병태생리학적·면역학적으로 매우 이질적인(highly heterogeneous) 상태입니다.\n\n그 결과, 수백 건에 이르는 임상시험이 수행되었음에도 불구하고 모든 환자에게 보편적으로(ubiquitously) 유효하다고 입증된 숙주 표적(host-targeted) 치료는 아직 하나도 없습니다. 저자들은 이 '모두에게 똑같이 통하는 치료가 없다'는 사실을, 이질성이라는 근본 문제에서 비롯된 당연한 귀결로 제시합니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "정밀의학적 접근으로의 전환 — 하위집단·표현형을 통한 집단 enrichment",
+            "body_ko": "이러한 반복된 실패는 연구자들로 하여금 더 정밀의학(precision medicine)에 기반한 접근을 추구하게 만들었습니다.\n\n그 핵심은 하위집단(subgroup) 또는 표현형(phenotype)을 식별하여 패혈증 환자 집단을 enrich하는 것입니다. 즉, 전체 패혈증 환자를 한 덩어리로 다루는 대신, 특정 치료에 반응할 가능성이 더 높거나 경과가 더 비슷한 더 균질한 집단을 추려내려는 전략입니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "이질성이 관찰되는 여러 영역들 — 도전인 동시에 기회",
+            "body_ko": "본 종설은 패혈증에서 이질성이 관찰되는 수많은(myriad) 영역들을 개관합니다.\n\n저자들은 이 영역별 이질성이 환자 결과(outcome)를 개선하는 데 있어 도전(challenge)인 동시에 기회(opportunity)이기도 하다는 점을 함께 다룹니다. 즉, 이질성은 지금까지 치료 개발을 가로막아 온 장애물이지만, 그 구조를 제대로 해부해내면 오히려 결과를 개선할 실마리가 된다는 관점입니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "더 균질한 하위집단을 식별하기 위한 현재 전략",
+            "body_ko": "이어서 본 종설은 연구자들이 더 균질한 하위집단을 식별하기 위해 현재 사용하고 있는 전략들을 정리합니다.\n\n이들 전략은 새로운 생물학적 측정(novel biological measurements)과/또는 계산 알고리즘(computational algorithms)을 활용합니다. 하위집단 분류의 기준은 병원체(pathogen) 특성일 수도, 숙주(host) 특성일 수도, 혹은 그 둘 모두일 수도 있습니다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "침상으로의 전환 — 가장 유망한 최근 진전들",
+            "body_ko": "마지막으로 본 종설은, 이처럼 복잡하고 혁신적인 발견들을 실제 침상(bedside)으로 가져와 패혈증에서 정밀의학을 실현(facilitate)하려는 가장 유망한(most promising) 최근 진전들을 개관합니다.\n\n초록 수준에서는 구체적인 약제나 역치가 열거되어 있지 않으며, 저자들은 이 발견들을 '복잡하고 혁신적'이라고 표현하면서 아직 침상으로 옮기는 과정 자체가 과제임을 시사합니다.",
+            "origin": "article"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "b6aaf735848a20f27e58d48d9a531ebbc784d0bdc8a0d80ee3525614c64f055e",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-28T01:37:57.291Z",
+          "resultFingerprint": "893c897c7a9548781e2df4838d31d6f8dec47a2485559aa2cde0bc1474a5bd57",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "이 종설 자체(초록)는 특정 약제·역치를 당장 바꾸라고 말하지 않습니다. 침상에서의 메시지는, 패혈증을 단일 질환이 아니라 임상·미생물·면역학적으로 이질적인 증후군으로 보고, '모두에게 통하는' 숙주 표적 치료는 아직 없다는 점을 인식하는 것입니다. 당분간 EM/CCM 진료의 핵심은 조기 인지·항생제·소생이라는 표준 치료를 유지하되, 향후 표현형·엔도타입 기반의 enrichment 전략과 신속 진단 도구가 임상시험에서 검증되어 들어올 가능성을 염두에 두는 데 있습니다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 41575283",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41575283/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1097/CCM.0000000000007043",
+            "url": "https://doi.org/10.1097/CCM.0000000000007043"
+          },
+          {
+            "label": "웹 — PubMed record (41575283) — abstract only; full text behind browser verification",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41575283/"
+          },
+          {
+            "label": "웹 — LWW / Critical Care Medicine full text (paywalled, HTTP 402)",
+            "url": "https://journals.lww.com/10.1097/CCM.0000000000007043"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -19108,9 +19185,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "outcome": "published",
-    "publishedId": "39616000"
+    "publishedId": "41575283"
   },
-  "updatedAt": "2026-12-27"
+  "updatedAt": "2026-12-28"
 }
