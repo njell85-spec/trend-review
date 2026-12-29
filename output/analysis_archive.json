@@ -7814,6 +7814,63 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-29",
+      "pmid": "42727702",
+      "title": "Barriers to dispatcher-assisted CPR are associated with delayed bystander CPR and worse outcomes in out-of-hospital cardiac arrest: a retrospective cohort study.",
+      "title_ko": "병원 밖 심정지에서 상황실 지도 CPR(DA-CPR)의 장애요인은 목격자 CPR 지연 및 더 나쁜 예후와 연관된다: 후향적 코호트 연구",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111305",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "상황실(dispatcher)이 이미 심정지를 인지한 병원 밖 심정지(OHCA)에서, 인지 이후에 발생하는 상황실 지도 CPR(DA-CPR)의 장애요인은 얼마나 흔하며, 이것이 목격자 CPR 시작/지연, 자발순환회복(ROSC), 30일 생존과 연관되는가?",
+      "pico": {
+        "population": "[Sweden] Among 3263 confirmed OHCA (patients including Female, Male, Middle Aged and Aged per MeSH), identified from transcribed 112 emergency calls from five OHCA studies linked to the Swedish Registry for Cardiopulmonary Resuscitation; calls included only if the dispatcher recognised cardiac arrest. 43.7% had at least one barrier.",
+        "intervention": "Barrier-present calls, classified as such if ≥1 barrier occurred after dispatcher recognition of cardiac arrest. Barriers included caller not with the patient, left/hang up the phone, language barriers, overly distraught caller, inability to move the patient, and CPR refusal (most common barrier: inability to move the patient, 55.8% of barrier-present calls).",
+        "comparison": "Barrier-free calls (no barrier occurring after dispatcher recognition of cardiac arrest).",
+        "outcome": "Cumulative bystander CPR initiation and delay to bystander CPR: barrier-free calls had the highest cumulative bystander CPR initiation, reaching 85%, whereas calls with ≥3 barriers remained below 50%; Bayesian modelling was used to estimate the delay to bystander CPR."
+      },
+      "pico_ko": {
+        "population": "[스웨덴] 확진된 OHCA 3263건(MeSH상 여성·남성·중년·고령 환자 포함)으로, 다섯 개 OHCA 연구에서 전사된 112 응급전화를 Swedish Registry for Cardiopulmonary Resuscitation에 연계하여 확인하였으며, 상황실이 심정지를 인지한 전화만 포함함. 43.7%에서 최소 1개 이상의 장애요인이 존재.",
+        "intervention": "상황실의 심정지 인지 이후 ≥1개의 장애요인이 발생한 경우로 분류한 '장애요인 존재(barrier-present)' 전화. 장애요인에는 신고자가 환자 곁에 없음, 전화를 두고 떠남/끊음, 언어 장벽, 과도하게 동요한 신고자, 환자를 옮길 수 없음, CPR 거부가 포함됨(가장 흔한 장애요인: 환자를 옮길 수 없음, 장애요인 존재 전화의 55.8%).",
+        "comparison": "장애요인 없는(barrier-free) 전화(상황실 심정지 인지 이후 장애요인이 발생하지 않은 경우).",
+        "outcome": "누적 목격자 CPR 시작 및 목격자 CPR까지의 지연: 장애요인 없는 전화가 가장 높은 누적 목격자 CPR 시작률(85%에 도달)을 보인 반면, 장애요인 ≥3개 전화는 50% 미만에 머묾. 목격자 CPR 지연은 Bayesian modelling으로 추정함."
+      },
+      "keyFindings": [
+        "Among 3263 confirmed OHCA, 43.7% had at least one barrier to DA-CPR after dispatcher recognition; the most common barrier was inability to move the patient (55.8% of barrier-present calls).",
+        "Cumulative bystander CPR initiation was highest for barrier-free calls (reaching 85%), while calls with ≥3 barriers remained below 50%.",
+        "Barrier-present calls were associated with lower ROSC (adjusted RR 0.89, 95% CrI 0.81-0.98) and markedly lower 30-day survival (adjusted RR 0.57, 95% CrI 0.46-0.71)."
+      ],
+      "keyFindings_ko": [
+        "확진 OHCA 3263건 중 43.7%에서 상황실 인지 이후 DA-CPR 장애요인이 ≥1개 발생했으며, 가장 흔한 장애요인은 환자를 옮길 수 없음(장애요인 존재 전화의 55.8%)이었다.",
+        "누적 목격자 CPR 시작률은 장애요인 없는 전화에서 가장 높았고(85%에 도달), 장애요인 ≥3개 전화는 50% 미만에 머물렀다.",
+        "장애요인 존재 전화는 더 낮은 ROSC(adjusted RR 0.89, 95% CrI 0.81-0.98)와 뚜렷하게 낮은 30일 생존(adjusted RR 0.57, 95% CrI 0.46-0.71)과 연관되었다."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42727702",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42727702/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111305",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111305"
+        },
+        {
+          "label": "웹 — PubMed — Boberg et al., Barriers to dispatcher-assisted CPR (PMID 42727702)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42727702/"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed — Boberg et al., Barriers to dispatcher-assisted CPR (PMID 42727702)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42727702/",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
