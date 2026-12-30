@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42401209",
-      "title": "Sedation early after return of spontaneous circulation and during pre-hospital transport after out-of-hospital cardiac arrest: retrospective analysis of the AfterROSC1 & 2 database.",
-      "journal": "Resuscitation",
-      "score": 7.9,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 5.91,
-        "cooldownPenalty": -2,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-16"
-    },
-    {
       "pmid": "42838500",
       "title": "Impact of cardiac rhythm dynamics during cardiopulmonary resuscitation on clinical outcomes in patients treated with extracorporeal cardiopulmonary resuscitation (ECPR): a systematic review and meta-analysis.",
       "journal": "Resuscitation",
@@ -1372,6 +1357,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-29"
+    },
+    {
+      "pmid": "42401209",
+      "title": "Sedation early after return of spontaneous circulation and during pre-hospital transport after out-of-hospital cardiac arrest: retrospective analysis of the AfterROSC1 & 2 database.",
+      "journal": "Resuscitation",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.91,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-16",
+      "publishedAt": "2026-12-30"
     }
   ],
   "rejected": [
@@ -1387,9 +1388,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "outcome": "published",
-    "publishedId": "42727702"
+    "publishedId": "42401209"
   },
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }
