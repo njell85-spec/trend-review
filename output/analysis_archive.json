@@ -7871,6 +7871,81 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-30",
+      "pmid": "42401209",
+      "title": "Sedation early after return of spontaneous circulation and during pre-hospital transport after out-of-hospital cardiac arrest: retrospective analysis of the AfterROSC1 & 2 database.",
+      "title_ko": "자발순환회복(ROSC) 직후 및 병원 전 이송 중 진정: 병원 밖 심정지 후 AfterROSC1 & 2 데이터베이스의 후향적 분석",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111196",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "병원 밖 심정지에서 소생된 성인에서, 병원 전 단계(ROSC 이후~ICU 입실 전)에 시작된 진정이 pre-ICU 진정을 하지 않은 경우와 비교하여 day-90 신경학적 양호 생존을 향상시키는 것과 연관되는가?",
+      "pico": {
+        "population": "[France] Of the 1596 included post-cardiac arrest patients from the prospective AfterROSC1 and AfterROSC2 cohort studies; in both groups males and cardiac arrest at home predominated. 1324 (83%) were sedated and 272 (17%) were not sedated before intensive-care-unit (ICU) admission.",
+        "intervention": "Sedation started during pre-hospital care, i.e. after the return of spontaneous circulation (ROSC) and before ICU admission (pre-ICU sedated group, n=1324, 83%).",
+        "comparison": "Post-cardiac arrest patients in whom sedation was NOT started during pre-hospital care / before ICU admission (no pre-ICU sedation group, n=272, 17%); this group had a higher mCAHP score (median 105 [90-116] vs. 90 [70-106], P = 0.001), indicating greater disease severity.",
+        "outcome": "Primary: day-90 survival with a favorable neurological outcome (modified Rankin scale 0-3). The pre-ICU sedated group had a higher proportion with a favorable day-90 outcome (32.4% vs. 11.8%; P = 0.001). This remained significant after adjustment for mCAHP score and center (adjusted odds ratio 2.19; 95% CI 1.31-3.65; P = 0.003) but NOT after propensity score adjustment (1.40 [95% CI: 0.70; 2.09]; P = 0.26)."
+      },
+      "pico_ko": {
+        "population": "[프랑스] 전향적 AfterROSC1 및 AfterROSC2 코호트 연구에서 포함된 심정지 후 환자 1596명; 두 군 모두 남성과 가정 내 심정지가 우세하였다. 1324명(83%)은 중환자실(ICU) 입실 전 진정을 받았고 272명(17%)은 받지 않았다.",
+        "intervention": "병원 전 단계, 즉 자발순환회복(ROSC) 이후 ICU 입실 전에 시작된 진정(pre-ICU 진정군, n=1324, 83%).",
+        "comparison": "병원 전 단계/ICU 입실 전에 진정을 시작하지 않은 심정지 후 환자(pre-ICU 비진정군, n=272, 17%); 이 군은 mCAHP 점수가 더 높아(중앙값 105 [90-116] vs. 90 [70-106], P = 0.001) 질병 중증도가 더 높음을 시사한다.",
+        "outcome": "일차 결과: day-90 신경학적 양호 생존(modified Rankin scale 0-3). pre-ICU 진정군이 day-90 양호 결과 비율이 더 높았다(32.4% vs. 11.8%; P = 0.001). 이는 mCAHP 점수 및 center 보정 후에도 유의하였으나(adjusted odds ratio 2.19; 95% CI 1.31-3.65; P = 0.003), propensity score 보정 후에는 유의하지 않았다(1.40 [95% CI: 0.70; 2.09]; P = 0.26)."
+      },
+      "keyFindings": [
+        "Among 1596 post-cardiac arrest patients, 1324 (83%) received pre-ICU sedation and 272 (17%) did not; the non-sedated group was sicker (mCAHP median 105 [90-116] vs. 90 [70-106], P = 0.001).",
+        "The pre-ICU sedated group had a higher rate of favorable day-90 neurological outcome (mRS 0-3): 32.4% vs. 11.8% (P = 0.001).",
+        "The association survived adjustment for mCAHP and center (adjusted OR 2.19; 95% CI 1.31-3.65; P = 0.003) but disappeared after propensity score adjustment (OR 1.40; 95% CI 0.70-2.09; P = 0.26)."
+      ],
+      "keyFindings_ko": [
+        "심정지 후 환자 1596명 중 1324명(83%)이 pre-ICU 진정을 받았고 272명(17%)은 받지 않았으며, 비진정군이 더 중증이었다(mCAHP 중앙값 105 [90-116] vs. 90 [70-106], P = 0.001).",
+        "pre-ICU 진정군은 day-90 신경학적 양호 결과(mRS 0-3) 비율이 더 높았다: 32.4% vs. 11.8% (P = 0.001).",
+        "이 연관성은 mCAHP 및 center 보정 후에도 유지되었으나(adjusted OR 2.19; 95% CI 1.31-3.65; P = 0.003) propensity score 보정 후에는 사라졌다(OR 1.40; 95% CI 0.70-2.09; P = 0.26)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42401209",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42401209/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111196",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111196"
+        },
+        {
+          "label": "웹 — Resuscitation article (Elsevier/ScienceDirect, DOI 10.1016/j.resuscitation.2026.111196)",
+          "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226002431"
+        },
+        {
+          "label": "웹 — DOI resolver (10.1016/j.resuscitation.2026.111196)",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111196"
+        },
+        {
+          "label": "웹 — PubMed / PMC lookup (bot-verification screen; no additional data extractable)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40528173"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "Resuscitation article (Elsevier/ScienceDirect, DOI 10.1016/j.resuscitation.2026.111196)",
+          "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226002431",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "DOI resolver (10.1016/j.resuscitation.2026.111196)",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111196",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "PubMed / PMC lookup (bot-verification screen; no additional data extractable)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40528173",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
