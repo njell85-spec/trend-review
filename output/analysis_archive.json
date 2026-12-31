@@ -7946,6 +7946,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2026-12-31",
+      "pmid": "42838500",
+      "title": "Impact of cardiac rhythm dynamics during cardiopulmonary resuscitation on clinical outcomes in patients treated with extracorporeal cardiopulmonary resuscitation (ECPR): a systematic review and meta-analysis.",
+      "title_ko": "심폐소생술 중 심장 리듬 변화(rhythm dynamics)가 체외순환 심폐소생술(ECPR)을 받은 환자의 임상 결과에 미치는 영향: 체계적 문헌고찰 및 메타분석",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111348",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "체외순환 심폐소생술(ECPR)을 받은 원외 심정지(OHCA) 성인에서, 통상적 CPR 중 심장 리듬의 변화 — 호전(non-shockable→shockable) 또는 악화(shockable→non-shockable) — 가 양호한 신경학적 결과와 생존을 예측하는가?",
+      "pico": {
+        "population": "[International] Ten observational studies evaluating 5183 subjects with out-of-hospital cardiac arrest treated with extracorporeal cardiopulmonary resuscitation were included.",
+        "intervention": "Rhythm dynamics during conventional cardiopulmonary resuscitation — specifically Rhythm Improvement (from non-shockable to shockable) or Rhythm Decay (from shockable to non-shockable).",
+        "comparison": "Refractory non-shockable rhythms (for the rhythm improvement comparison) and a sustained shockable rhythm (for the rhythm decay comparison).",
+        "outcome": "Survival with a favorable neurological outcome at the longest follow-up. Rhythm improvement was associated with a higher probability of a favorable neurological outcome (RR 3.12, 95% CI 1.26-7.74; GRADE: Low) compared with refractory non-shockable rhythms; rhythm decay reduced the likelihood of a favorable neurological outcome compared with a sustained shockable rhythm (RR 0.41, 95% CI 0.21-0.80; GRADE: Moderate)."
+      },
+      "pico_ko": {
+        "population": "[다국가] 체외순환 심폐소생술(ECPR)로 치료받은 원외 심정지(out-of-hospital cardiac arrest) 환자 5183명을 평가한 10개의 관찰 연구가 포함되었다.",
+        "intervention": "통상적 심폐소생술 중의 리듬 변화(rhythm dynamics) — 구체적으로 리듬 호전(Rhythm Improvement, non-shockable→shockable) 또는 리듬 악화(Rhythm Decay, shockable→non-shockable).",
+        "comparison": "불응성 non-shockable 리듬(리듬 호전 비교군) 및 지속적 shockable 리듬(리듬 악화 비교군).",
+        "outcome": "최장 추적관찰 시점의 양호한 신경학적 결과를 동반한 생존. 리듬 호전은 불응성 non-shockable 리듬 대비 양호한 신경학적 결과 가능성이 더 높았고(RR 3.12, 95% CI 1.26-7.74; GRADE: Low), 리듬 악화는 지속적 shockable 리듬 대비 양호한 신경학적 결과 가능성을 낮췄다(RR 0.41, 95% CI 0.21-0.80; GRADE: Moderate)."
+      },
+      "keyFindings": [
+        "Across 10 observational studies of 5183 OHCA patients treated with ECPR, rhythm improvement (non-shockable to shockable) was associated with ~3-fold higher odds of favorable neurological outcome vs refractory non-shockable rhythm (RR 3.12, 95% CI 1.26-7.74; GRADE Low).",
+        "Rhythm decay (shockable to non-shockable) reduced the likelihood of favorable neurological outcome vs sustained shockable rhythm (RR 0.41, 95% CI 0.21-0.80; GRADE Moderate).",
+        "Decay specifically toward asystole carried a robust negative association with good neurological recovery (RR 0.20, 95% CI 0.09-0.45; GRADE Moderate), whereas decay toward PEA was not statistically significant (RR 0.62, 95% CI 0.31-1.25; GRADE Low)."
+      ],
+      "keyFindings_ko": [
+        "ECPR로 치료받은 OHCA 환자 5183명 대상 10개 관찰연구에서, 리듬 호전(non-shockable→shockable)은 불응성 non-shockable 리듬 대비 양호한 신경학적 결과 가능성이 약 3배 높았다(RR 3.12, 95% CI 1.26-7.74; GRADE Low).",
+        "리듬 악화(shockable→non-shockable)는 지속적 shockable 리듬 대비 양호한 신경학적 결과 가능성을 낮췄다(RR 0.41, 95% CI 0.21-0.80; GRADE Moderate).",
+        "특히 asystole로의 악화는 양호한 신경학적 회복과 뚜렷한 음성 연관을 보였으나(RR 0.20, 95% CI 0.09-0.45; GRADE Moderate), PEA로의 악화는 통계적으로 유의하지 않았다(RR 0.62, 95% CI 0.31-1.25; GRADE Low)."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42838500",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42838500/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111348",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111348"
+        },
+        {
+          "label": "웹 — PubMed — PMID 42838500 (article record)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42838500/"
+        },
+        {
+          "label": "웹 — NCBI E-utilities efetch (bibliographic metadata: Resuscitation vol 229, article 111348, DOI 10.1016/j.resuscitation.2026.111348, Epub 2026-10-06)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42838500&rettype=abstract&retmode=text"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed — PMID 42838500 (article record)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42838500/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "NCBI E-utilities efetch (bibliographic metadata: Resuscitation vol 229, article 111348, DOI 10.1016/j.resuscitation.2026.111348, Epub 2026-10-06)",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42838500&rettype=abstract&retmode=text",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
