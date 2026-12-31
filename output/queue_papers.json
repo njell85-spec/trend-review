@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42838500",
-      "title": "Impact of cardiac rhythm dynamics during cardiopulmonary resuscitation on clinical outcomes in patients treated with extracorporeal cardiopulmonary resuscitation (ECPR): a systematic review and meta-analysis.",
-      "journal": "Resuscitation",
-      "score": 9.2,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.699999999999999,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-24"
-    },
-    {
       "pmid": "42863592",
       "title": "Mechanical versus manual bag-valve ventilation during cardiopulmonary resuscitation in adults with cardiac arrest: a systematic review and Bayesian meta-analysis.",
       "journal": "Resuscitation",
@@ -1373,6 +1358,22 @@
       },
       "addedAt": "2026-12-16",
       "publishedAt": "2026-12-30"
+    },
+    {
+      "pmid": "42838500",
+      "title": "Impact of cardiac rhythm dynamics during cardiopulmonary resuscitation on clinical outcomes in patients treated with extracorporeal cardiopulmonary resuscitation (ECPR): a systematic review and meta-analysis.",
+      "journal": "Resuscitation",
+      "score": 9.2,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.699999999999999,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-24",
+      "publishedAt": "2026-12-31"
     }
   ],
   "rejected": [
@@ -1388,9 +1389,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "outcome": "published",
-    "publishedId": "42401209"
+    "publishedId": "42838500"
   },
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
 }

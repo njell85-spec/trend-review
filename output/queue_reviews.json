@@ -479,23 +479,6 @@
       "status": "queued"
     },
     {
-      "pmid": "42301312",
-      "title": "Current knowledge and challenges of sepsis-associated encephalopathy.",
-      "journal": "Intensive Care Med",
-      "score": 8,
-      "topic": "sepsis_shock",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "패혈증 관련 뇌병증 종설, 중환자 복습 적합",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "42315625",
       "title": "How to optimize brain perfusion and prevent cerebral complications during extracorporeal life support.",
       "journal": "Intensive Care Med",
@@ -19338,6 +19321,100 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "42301312",
+      "title": "Current knowledge and challenges of sepsis-associated encephalopathy.",
+      "journal": "Intensive Care Med",
+      "score": 8,
+      "topic": "sepsis_shock",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "패혈증 관련 뇌병증 종설, 중환자 복습 적합",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2026-12-31",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "42301312",
+          "title": "Current knowledge and challenges of sepsis-associated encephalopathy.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2026-6-16",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42301312/",
+          "doi": "10.1007/s00134-026-08489-0"
+        },
+        "title_ko": "패혈증 연관 뇌병증(sepsis-associated encephalopathy)에 대한 현재의 지식과 과제",
+        "scope_ko": "중환자실 패혈증 환자에서 흔한 합병증인 패혈증 연관 뇌병증(SAE)을 다루는 최신 종설로, 역학·기전·임상 특징·합병증과 더불어 치료 발전을 위한 우선 과제를 종합한다. (본문은 유료 접근으로 확보하지 못해 이 번역은 논문 초록에 근거하며, 보강 절은 별도로 표시했다.)",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "역학과 임상 양상",
+            "body_ko": "뇌병증은 패혈증의 흔한 합병증으로, 중환자실(ICU)에 입원하는 패혈증 환자의 최대 70%에서 발생한다. 주로 섬망(delirium)에서 혼수(coma)에 이르는 의식 상태의 악화로 나타나지만, 뇌파(EEG) 변화와 경련(seizure)으로도 드러난다.\n\n(본 절은 이 논문 자체의 초록이 기술한 내용이다. 원문 본문의 역학 수치·세부 빈도는 유료 접근 제한으로 확보하지 못했다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "예후 — 사망률과 장기 후유증",
+            "body_ko": "패혈증 연관 뇌병증(SAE)은 사망률 증가와 연관되며, 이 사망률은 임상 양상의 중증도와 뇌파 이상의 중증도 양쪽 모두에 비례하여 상승한다. 또한 SAE는 흔히 장기적인 인지 장애(long-term cognitive impairment)와 기능적 장애(functional disability)로 이어진다.\n\n(본 절은 이 논문 초록이 기술한 내용이다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "병태생리 — 기전",
+            "body_ko": "SAE의 병태생리는 복잡하며, 신경전달(neurotransmission)의 교란과 더불어 여러 뇌세포 및 기능적 복합체 — 혈액뇌장벽(blood–brain barrier), 신경혈관 연결(neurovascular coupling), 시냅스(synapse) — 의 기능 이상을 포함한다.\n\n주요 과정은 신경염증(neuroinflammation)과 허혈(ischemia)이다. 세포 수준의 기전으로는 생체에너지 부전(bioenergetic failure)과 산화 스트레스(oxidative stress)가 관여한다.\n\n이러한 사건들에 특히 취약한 부위는 전두피질(frontal cortex), 해마(hippocampus), 변연계(limbic system), 그리고 뇌간(brainstem)이다.\n\n(본 절은 이 논문 초록이 기술한 내용이다. 각 기전의 세부 분자경로는 원문 본문에서 확인하지 못했다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "치료와 관리",
+            "body_ko": "현재의 관리는 주로 패혈증 자체를 조절하는 것과, 신경독성 약물(neurotoxic agents)의 회피를 포함한 섬망(delirium) 권고안을 적용하는 데 의존한다. 즉 SAE에 특이적인 치료법은 아직 확립되어 있지 않다.\n\n(본 절은 이 논문 초록이 기술한 내용이다.)",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "치료 발전을 위한 우선 과제",
+            "body_ko": "특이적 치료법의 개발은 (1) 적절한 실험 모델을 통한 병태생리의 더 나은 이해와, (2) 진단적·병태생리학적·예후적 가치를 지닌 생체표지자(biomarker)의 발굴에 달려 있을 것이다. 본 종설은 SAE의 역학, 기전, 특징, 합병증에 관한 현재의 자료와 함께 치료 발전을 위한 우선 과제를 종합한다.\n\n(본 절은 이 논문 초록이 기술한 내용이다.)",
+            "origin": "article"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "3905c808c05dcfeb933fd3f4c0be2776dccf9fea23f5116fc8ec846c5691c81a",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2026-12-31T02:03:57.282Z",
+          "resultFingerprint": "7ad1b42f35803d1eb7d1d9f824c4e65c98b57b0fd0b9a957a98edb78b59e3512",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "SAE는 ICU 패혈증 환자의 상당수에서 나타나며 그 자체가 특이 치료가 없는 상태이므로, 침상에서 달라지는 것은 '신경학적 악화를 패혈증 조절과 섬망 관리의 질로 다룬다'는 점이다 — 즉 원인 패혈증을 공격적으로 조절하고, 신경독성·과도한 진정을 피하며(얕은 진정·매일 중단·CAM-ICU 선별), 섬망/의식저하를 패혈증 중증도와 EEG 이상에 비례해 사망률이 오르는 예후 신호로 받아들인다. 또한 SAE가 가역적이라 해도 상당수 생존자에서 장기 인지·기능 장애가 남으므로, 생존 후 인지 추적과 재활 연계를 염두에 둘 근거가 된다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 42301312",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42301312/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-026-08489-0",
+            "url": "https://doi.org/10.1007/s00134-026-08489-0"
+          },
+          {
+            "label": "웹 — UK DRI 출판 기록 (초록·전체 저자 목록 확인)",
+            "url": "https://ukdri.ac.uk/publications/current-knowledge-and-challenges-sepsis-associated-encephalopathy"
+          },
+          {
+            "label": "웹 — Europe PMC REST API (open-access 여부·PMCID·초록 메타데이터)",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00134-026-08489-0&resultType=core&format=json"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -19395,9 +19472,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "outcome": "published",
-    "publishedId": "42257879"
+    "publishedId": "42301312"
   },
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
 }
