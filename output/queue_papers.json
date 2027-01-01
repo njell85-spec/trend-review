@@ -91,6 +91,126 @@
         "llmCalled": false
       },
       "addedAt": "2026-12-24"
+    },
+    {
+      "pmid": "42872958",
+      "title": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial.",
+      "journal": "JAMA",
+      "score": 8,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 8.0192,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "42390593",
+      "title": "Prehospital airway and ventilatory management: a collaborative and narrative review.",
+      "journal": "Intensive care medicine",
+      "score": 7.5,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.51,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "42399982",
+      "title": "Physiological and clinical effects of selected airway clearance techniques in mechanically ventilated adult ICU patients: a systematic review and synthesis without meta-analysis.",
+      "journal": "Critical care (London, England)",
+      "score": 7.4,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.389200000000001,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "43229323",
+      "title": "Association of inter-clinician diagnostic disagreement with increased mortality among patients with septic shock: a retrospective cohort study.",
+      "journal": "Critical care (London, England)",
+      "score": 7.2,
+      "topic": "sepsis_shock",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.1592,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "43001758",
+      "title": "Community and EMS Interventions to Improve Survival in Cardiac Arrest.",
+      "journal": "The New England journal of medicine",
+      "score": 9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.960000000000001,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "43020455",
+      "title": "Cycle-to-cycle prediction of return of spontaneous circulation using end-tidal carbon dioxide dynamics in out-of-hospital cardiac arrest.",
+      "journal": "Resuscitation",
+      "score": 8.5,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.460000000000001,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "42838496",
+      "title": "Automated external defibrillators for in-hospital cardiac arrest: a systematic review.",
+      "journal": "Resuscitation",
+      "score": 8,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 6.01,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
+    },
+    {
+      "pmid": "42956925",
+      "title": "Artificial intelligence-assisted, electrocardiogram-derived, sequential rule-based decision tree for exclusion of acute coronary syndrome as the etiology of out-of-hospital cardiac arrest: a single-center retrospective cohort study.",
+      "journal": "Resuscitation",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 5.9484,
+        "cooldownPenalty": -2,
+        "llmCalled": false
+      },
+      "addedAt": "2027-01-01"
     }
   ],
   "published": [

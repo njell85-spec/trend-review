@@ -8012,6 +8012,81 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2027-01-01",
+      "pmid": "42863592",
+      "title": "Mechanical versus manual bag-valve ventilation during cardiopulmonary resuscitation in adults with cardiac arrest: a systematic review and Bayesian meta-analysis.",
+      "title_ko": "성인 심정지 환자에서 심폐소생술 중 기계식 환기 대 수동 백-밸브 환기: 체계적 문헌고찰 및 Bayesian 메타분석",
+      "journal": "Resuscitation",
+      "doi": "10.1016/j.resuscitation.2026.111345",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "성인 심정지 환자에서 심폐소생술(CPR) 중 기계식 환기(MV)가 수동 백-밸브 환기(BV)와 비교해 더 나은 임상 결과(ROSC, 생존, 신경학적 예후)와 연관되는가?",
+      "pico": {
+        "population": "[Country NR] Adults with cardiac arrest receiving ventilation during CPR; eight studies involving 6847 patients, identified by searching 6 bibliographic databases from inception through May 31, 2026.",
+        "intervention": "Mechanical ventilation (MV) during CPR; patients receiving MV at any moment during CPR were classified as the MV group.",
+        "comparison": "Manual bag-valve (BV) ventilation; those receiving only BV comprised the BV group.",
+        "outcome": "Primary outcome return of spontaneous circulation (ROSC): MV use during CPR was associated with a higher rate of ROSC than BV use (pooled RR 1.20; 95% CrI 1.04–1.42), with a 99% posterior probability of benefit."
+      },
+      "pico_ko": {
+        "population": "[국가 미기재] CPR 중 환기를 받은 성인 심정지 환자; inception부터 2026년 5월 31일까지 6개 서지 데이터베이스 검색으로 확인된 8개 연구, 총 6847명.",
+        "intervention": "CPR 중 기계식 환기(MV); CPR 중 어느 시점에라도 MV를 받은 환자는 MV군으로 분류함.",
+        "comparison": "수동 백-밸브 환기(BV); BV만 받은 환자는 BV군으로 분류함.",
+        "outcome": "일차 결과인 return of spontaneous circulation(ROSC): CPR 중 MV 사용은 BV 사용보다 더 높은 ROSC율과 연관됨(pooled RR 1.20; 95% CrI 1.04–1.42), 이익의 posterior probability 99%."
+      },
+      "keyFindings": [
+        "Across 8 studies and 6847 patients, MV during CPR was associated with higher ROSC than manual BV (pooled RR 1.20; 95% CrI 1.04–1.42), with a 99% posterior probability of benefit.",
+        "For survival to admission, survival to discharge, and good neurological outcome, posterior probabilities favoring MV were 92.3%, 93.6%, and 92.2% respectively, but the evidence remained imprecise and inconclusive.",
+        "Pneumothorax incidence was similar between the MV and BV groups."
+      ],
+      "keyFindings_ko": [
+        "8개 연구, 6847명을 종합했을 때 CPR 중 MV는 수동 BV보다 높은 ROSC와 연관됨(pooled RR 1.20; 95% CrI 1.04–1.42), 이익의 posterior probability 99%.",
+        "Survival to admission, survival to discharge, good neurological outcome에 대해 MV를 선호하는 posterior probability는 각각 92.3%, 93.6%, 92.2%였으나 근거는 부정확하고 결론을 내리기 어려웠음.",
+        "기흉 발생률은 MV군과 BV군 간 유사하였음."
+      ],
+      "evidenceLevel": "Low",
+      "references": [
+        {
+          "label": "PubMed — PMID 42863592",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42863592/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.resuscitation.2026.111345",
+          "url": "https://doi.org/10.1016/j.resuscitation.2026.111345"
+        },
+        {
+          "label": "웹 — PubMed record (PMID 42863592)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42863592/"
+        },
+        {
+          "label": "웹 — NCBI E-utilities efetch (PMID 42863592) — abstract/citation confirmed",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42863592&rettype=abstract&retmode=text"
+        },
+        {
+          "label": "웹 — ScienceDirect article page (Resuscitation 2026;229:111345) — full text 403, not accessible",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0300957226023920"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed record (PMID 42863592)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42863592/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "NCBI E-utilities efetch (PMID 42863592) — abstract/citation confirmed",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42863592&rettype=abstract&retmode=text",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "ScienceDirect article page (Resuscitation 2026;229:111345) — full text 403, not accessible",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0300957226023920",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -8020,14 +8095,16 @@
       "2026-09": "1I2zh7dRNYVtfEuUtbaZ2o_opcm9-dX8r3JTAYSzNX78",
       "2026-10": "1MeR13Ar_8rFfeMCl0v_XehUzYfaIpRLKJpCYyN6g8MA",
       "2026-11": "1Uj1tSAix3fOZP6EUwJR0Yd23mYFhwRIUejcuImw0oXQ",
-      "2026-12": "1IfrLYYRHUjKxoJcFgMFotMrXrz3l_fLSd5BhK7Xw5x0"
+      "2026-12": "1IfrLYYRHUjKxoJcFgMFotMrXrz3l_fLSd5BhK7Xw5x0",
+      "2027-01": "1mk1Xo5ghGXOpaYiKmP5oRE5XykPxVT-RY6vnW6vhjCQ"
     },
     "folderIds": {
       "2026-07": "1t3xruJeH8pDo3sYl2FAvbLRM7B9_lvW3",
       "2026-09": "1OndH01JLWYAqBZulh50HKMMXnBZU8eCP",
       "2026-10": "1UC5d98WpCecIeTKQW_0cAp7_A5URUL68",
       "2026-11": "1d5QQhdIQD_fcpUERtgYqzTqFZdah8Iub",
-      "2026-12": "12WWXp8BsPgV_ZqIMBCCce6enyI8QhX7B"
+      "2026-12": "12WWXp8BsPgV_ZqIMBCCce6enyI8QhX7B",
+      "2027-01": "1vRUj18eSXbb1zVPlrv12fVeiu9_dDGXr"
     },
     "pdfFiles": {},
     "fulltextDocIds": {
@@ -8035,7 +8112,8 @@
       "2026-09": "1tPdqviRXL5SH83howmNt2OvEdvMGSm-P5vVvdv2tDB4",
       "2026-10": "1V6e_VvogNzWUA5LQXIzjBoWcewRhwig51L3kT-LgP_0",
       "2026-11": "14t-2pYUbJlOOczWEFHrX_WqDYL3Ee4WbHiqduvjeZ-o",
-      "2026-12": "1tf2XEccbbMh3k-p5VpCKQ-0f8M_KqplNYq5aHt7zGYY"
+      "2026-12": "1tf2XEccbbMh3k-p5VpCKQ-0f8M_KqplNYq5aHt7zGYY",
+      "2027-01": "1Rk-YCtN0xBxsJIkneG-e0CiBIGU1vfsrjpKkuNSR9jA"
     },
     "fulltextDone": {
       "2026-07": [
@@ -8127,6 +8205,9 @@
         "42895015",
         "42492623",
         "42378681"
+      ],
+      "2027-01": [
+        "42863592"
       ]
     },
     "fulltextLen": {
@@ -8134,7 +8215,8 @@
       "2026-09": 246949,
       "2026-10": 297559,
       "2026-11": 2050371,
-      "2026-12": 2240073
+      "2026-12": 2240073,
+      "2027-01": 677
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
