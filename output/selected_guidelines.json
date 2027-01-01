@@ -34413,8 +34413,8 @@
     {
       "id": "pmid:41964413",
       "pmid": "41964413",
-      "title": "Heart Failure in Pregnancy: Where the 2025 ESC Guidelines \"Cardiovascular disease and pregnancy\" Illuminate-and Where Shadows Remain.",
-      "pubDate": "2026 Apr 8",
+      "title": "Heart failure in pregnancy: where the 2025 ESC Guidelines 'cardiovascular disease and pregnancy' illuminate-and where shadows remain.",
+      "pubDate": "2026 Dec 22",
       "journal": "European journal of heart failure",
       "publicationTypes": [
         "Journal Article"
@@ -34426,10 +34426,10 @@
       "abstract": "",
       "meshTerms": [],
       "keywords": [
-        "bromocriptine",
-        "heart failure",
-        "peripartum cardiomyopathy",
-        "pregnancy"
+        "Bromocriptine",
+        "Heart failure",
+        "Peripartum cardiomyopathy",
+        "Pregnancy"
       ],
       "doi": "10.1093/ejhf/xuag124",
       "pmcid": "",
@@ -34464,7 +34464,7 @@
         "format-evidence",
         "publisher-evidence"
       ],
-      "lastSeenAt": "2026-08-17T04:40:19.239Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -34475,7 +34475,8 @@
       "lineageKey": "esc|heart-failure-pregnancy-where-cardiovascular-disease-pregnancy-illuminate-where-shadows-remain",
       "supersedes": [],
       "lineageReview": false,
-      "lineageReason": "no-matching-lineage"
+      "lineageReason": "no-matching-lineage",
+      "attempts": 0
     },
     {
       "id": "pmid:41933833",
@@ -38028,17 +38029,25 @@
       "id": "pmid:42240859",
       "pmid": "42240859",
       "title": "Bridging the gap: adapting heart failure guidelines for resource-limited settings: A European Journal of Heart Failure expert consensus document.",
-      "pubDate": "2026 Jun 4",
+      "pubDate": "2026 Dec 22",
       "journal": "European journal of heart failure",
       "publicationTypes": [
-        "Journal Article"
+        "Journal Article",
+        "Consensus Statement"
       ],
       "discoveredBy": [
         "pubmed-topic"
       ],
       "discoveredAt": "2026-08-17T04:40:34.154Z",
       "abstract": "Heart failure (HF) remains a leading cause of morbidity and mortality worldwide, with particularly poor outcomes in low- and middle-income countries (LMICs). Despite strong evidence for guideline-directed medical therapy in terms of mortality/morbidity reduction and improvement in quality of life, the real-world implementation remains suboptimal, even in high-income settings. In LMICs, barriers are compounded by limited access to diagnostics, essential pharmaceutical and device therapy, alongside socioeconomic constraints and fragmented healthcare systems. Structural inequities, including the underrepresentation of LMIC populations in clinical trials, further restrict the applicability of evidence-based interventions. This position document highlights key challenges to guideline implementation in resource-limited settings, including affordability, workforce shortages, cultural practices, and gaps in infrastructure and insurance coverage. Strategies to address these barriers include the use of accessible diagnostics, decentralization of care, expanded roles for non-specialist providers, and telemedicine-supported continuity of care. Broader systemic reforms, including improved insurance systems, stronger referral networks and the integration of primary prevention, are critical. Finally, equitable representation of LMIC populations in clinical research should be prioritized to ensure the safety and efficacy of future therapies. Bridging the gaps in HF care at the global level requires context-specific adaptation of international guidelines, targeted healthcare system strengthening, and innovative care delivery models that make evidence-based HF treatment accessible, affordable, and sustainable.",
-      "meshTerms": [],
+      "meshTerms": [
+        "Heart Failure",
+        "Resource-Limited Settings",
+        "Humans",
+        "Practice Guidelines as Topic",
+        "Developing Countries",
+        "Europe"
+      ],
       "keywords": [
         "Guidelines",
         "Heart failure",
@@ -38060,10 +38069,10 @@
         "officialDocument": false,
         "organizationId": null
       },
-      "priority": 7,
+      "priority": 8,
       "breakdown": {
         "authority": 0,
-        "topic": 3,
+        "topic": 4,
         "recency": 2,
         "scope": 0,
         "confidence": 2
@@ -38071,21 +38080,26 @@
       "organizationId": null,
       "tier": null,
       "topicMatched": true,
-      "status": "needsReview",
+      "status": "queued",
       "verdict": "guideline",
       "documentType": "guideline",
       "reasons": [
         "format-evidence",
         "normative-evidence"
       ],
-      "lastSeenAt": "2026-08-17T04:40:48.357Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 5,
         "keep": false,
         "reason": "자원제한 심부전 지침, 실무 적용 제한적",
         "at": "2026-08-17T04:43:32.344Z"
-      }
+      },
+      "attempts": 0,
+      "lineageKey": "unknown|bridging-gap-adapting-heart-failure-resource-limited-settings-european-journal-heart-failure-expert-consensus-document",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage"
     },
     {
       "id": "pmid:41968953",
@@ -41674,7 +41688,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-30T02:05:44.445Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "esc|artificial-intelligence-predicted-heart-failure",
       "supersedes": [],
       "llmFit": {
@@ -41774,7 +41788,7 @@
       "id": "pmid:42667281",
       "pmid": "42667281",
       "title": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in acute lower gastrointestinal bleeding.",
-      "pubDate": "2026 Aug 28",
+      "pubDate": "2027 Jan",
       "journal": "Gastrointestinal endoscopy",
       "publicationTypes": [
         "Journal Article",
@@ -41785,7 +41799,16 @@
       ],
       "discoveredAt": "2026-08-29T23:34:36.441Z",
       "abstract": "This clinical practice guideline from the American Society for Gastrointestinal Endoscopy provides evidence-based recommendations regarding the role of endoscopy in the diagnosis and management of acute lower GI bleeding (LGIB). This document was developed using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) framework. In the broad context of acute LGIB, this guideline addresses the use of colonoscopy versus CT +/- angiography as the first modality, urgent versus nonurgent colonoscopy, and prepped versus unprepped colonoscopy. For diverticular bleeding in particular, this guideline assesses endoscopic band ligation versus clipping and direct clipping of the bleeding site or vessel versus indirect clip closure of the diverticulum. All of these clinical questions were answered using the GRADE framework. The guideline also discusses the roles of upper endoscopy and surgery in the setting of acute LGIB and outlines the absolute and relative contraindications of colonoscopy. Finally, the guideline provides an overview of available endoscopic modalities to treat LGIB, with special attention to the evidence supporting the use of specific modalities according to lesion type. A summary of recommendations is provided in Table 1.",
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "Gastrointestinal Hemorrhage",
+        "Colonoscopy",
+        "Endoscopy, Gastrointestinal",
+        "Hemostasis, Endoscopic",
+        "Acute Disease",
+        "Ligation",
+        "Computed Tomography Angiography"
+      ],
       "keywords": [],
       "doi": "10.1016/j.gie.2026.06.046",
       "pmcid": "",
@@ -41822,7 +41845,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-09-26T23:50:13.329Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "unknown|american-society-gastrointestinal-endoscopy-role-endoscopy-acute-lower-gastrointestinal-bleeding",
       "supersedes": [],
       "llmFit": {
@@ -44132,17 +44155,27 @@
       "id": "pmid:42929804",
       "pmid": "42929804",
       "title": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline.",
-      "pubDate": "2026 Oct 26",
+      "pubDate": "2027 Jan 1",
       "journal": "Neurosurgery",
       "publicationTypes": [
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
       ],
       "discoveredBy": [
         "pubmed-topic"
       ],
       "discoveredAt": "2026-10-27T00:42:20.738Z",
       "abstract": "This practice guideline from the American Epilepsy Society and the Congress of Neurological Surgeons provides evidence-based recommendations for surgical treatment of epilepsy for adults and children. It is an update to previous practice parameters published by the Academy of Neurology in 2003. The multidisciplinary panel addressed resective procedures for mesial temporal epilepsy, neocortical epilepsy, and resection/disconnection of hypothalamic hamartoma. It also examined evidence for callosotomy in developmental and epileptic encephalopathies. It did not intentionally address neurostimulation treatment. A comprehensive literature review was conducted using Grading of Recommendations Assessment, Development, and Education methodology, and it was also used for decision making. This guideline considers not only seizure outcomes but also other critical and important outcomes. Seizures, quality of life, mortality, adverse events, and verbal memory loss were considered critical outcomes, whereas other neuropsychological deficits besides verbal memory loss (ie, naming, fluency), neuropsychiatric, and social outcomes were considered important outcomes.",
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "Epilepsy",
+        "Neurosurgical Procedures",
+        "Hamartoma",
+        "Societies, Medical",
+        "United States"
+      ],
       "keywords": [
         "Anterior temporal lobectomy",
         "Corpus callosotomy",
@@ -44159,14 +44192,14 @@
       "region": "us",
       "by": "nationality",
       "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
+        "expandedTitle": false,
         "approvedOrganization": false,
         "approvedOrgPath": false,
         "normativeContent": true,
         "explicitRecommendation": true,
-        "officialDocument": false,
+        "officialDocument": true,
         "organizationId": null
       },
       "priority": 5,
@@ -44185,10 +44218,11 @@
       "documentType": "guideline",
       "reasons": [
         "format-evidence",
-        "normative-evidence"
+        "normative-evidence",
+        "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-11-25T04:29:31.189Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -45071,44 +45105,56 @@
     {
       "id": "pmid:42974958",
       "pmid": "42974958",
-      "title": "As-needed inhaled corticosteroids in asthma: an Official American Thoracic Society clinical practice guideline.",
-      "pubDate": "2026 Nov 3",
+      "title": "As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline.",
+      "pubDate": "2027 Jan 1",
       "journal": "American journal of respiratory and critical care medicine",
       "publicationTypes": [
-        "Journal Article"
+        "Journal Article",
+        "Practice Guideline"
       ],
       "discoveredBy": [
         "pubmed-topic"
       ],
       "discoveredAt": "2026-11-04T01:36:03.110Z",
-      "abstract": "BACKGROUND: Inhaled corticosteroid (ICS)-containing reliever therapy has demonstrated efficacy in improving asthma outcomes when compared to short-acting beta2-agonists (SABA) alone but remains underutilized. The purpose of this guideline is to provide recommendations surrounding the use of combination ICS-formoterol or ICS+SABA (in combination or separate inhalers) as reliever therapy across the asthma severity spectrum in adolescents and adults.\nMETHODS: The American Thoracic Society clinical practice guideline panel evaluated six research questions in the PICO format addressing the use of ICS-containing reliever therapy across National Asthma Education and Prevention Program (NAEPP) asthma treatment steps 1-5. The methodology team conducted systematic literature reviews and GRADE assessments, which the panel utilized to inform the recommendations for each specific PICO and overall.\nRECOMMENDATIONS: In patients at NAEPP steps 1 and 2, the panel made strong recommendations for the use of as-needed-only ICS-SABA or ICS-formoterol over SABA-only therapy, and conditional recommendations over scheduled ICS + as-needed SABA. In patients at NAEPP steps 3-5, the taskforce made a strong recommendation for the use of maintenance-and-reliever therapy (MART) with ICS-formoterol over scheduled ICS-LABA plus as-needed SABA. In patients at NAEPP steps 3-5 who are using scheduled maintenance ICS-LABA, the panel made a conditional recommendation for use of ICS+SABA reliever over SABA reliever. In considering these recommendations, the panel valued the importance of preventing severe exacerbations and considered the risk of SABA-only treatment, as well as ICS and systemic corticosteroid (SCS) exposure.\nCONCLUSIONS: This clinical practice guideline, informed by systematic reviews and GRADE-based appraisals of PICO-framed evidence, makes these evidence-based recommendations for the safe and effective use of ICS-containing reliever therapy in asthma.",
-      "meshTerms": [],
+      "abstract": "BACKGROUND: Inhaled corticosteroid (ICS)-containing reliever therapy has demonstrated efficacy in improving asthma outcomes when compared to short-acting β2-agonists (SABA) alone but remains underutilized. The purpose of this guideline is to provide recommendations surrounding the use of combination ICS-formoterol or ICS + SABA (in combination or separate inhalers) as reliever therapy across the asthma severity spectrum in adolescents and adults.\nMETHODS: The American Thoracic Society clinical practice guideline panel evaluated 6 research questions in the PICO (Population, Intervention, Comparator, and Outcome) format addressing the use of ICS-containing reliever therapy across National Asthma Education and Prevention Program (NAEPP) asthma treatment steps 1-5. The methodology team conducted systematic -literature reviews and GRADE assessments, which the panel utilized to inform the recommendations for each specific PICO and overall.\nRECOMMENDATIONS: In patients at NAEPP steps 1 and 2, the panel made strong recommendations for the use of as-needed-only ICS-SABA or ICS-formoterol over SABA-only therapy, and conditional recommendations over scheduled ICS + as-needed SABA. In patients at NAEPP steps 3-5, the task force made a strong recommendation for the use of maintenance-and-reliever therapy with ICS-formoterol over scheduled ICS-LABA plus as-needed SABA. In patients at NAEPP steps 3-5 who are using scheduled maintenance ICS-LABA, the panel made a conditional recommendation for use of ICS + SABA reliever over SABA reliever. In considering these recommendations, the panel valued the importance of preventing severe exacerbations and considered the risk of SABA-only treatment, as well as ICS and systemic corticosteroid exposure.\nCONCLUSIONS: This clinical practice guideline, informed by systematic reviews and GRADE-based appraisals of PICO-framed evidence, makes these evidence-based recommendations for the safe and effective use of ICS-containing reliever therapy in asthma.",
+      "meshTerms": [
+        "Humans",
+        "Asthma",
+        "Administration, Inhalation",
+        "Adrenal Cortex Hormones",
+        "Formoterol Fumarate",
+        "Adolescent",
+        "Drug Therapy, Combination",
+        "United States",
+        "Anti-Asthmatic Agents",
+        "Adult"
+      ],
       "keywords": [
-        "anti-inflammatory reliever (AIR)",
-        "as-needed ICS+SABA",
-        "as-needed ICS-formoterol",
+        "MART",
+        "anti-inflammatory reliever",
+        "as-needed ICS",
         "asthma",
-        "maintenance and reliever therapy (MART)"
+        "maintenance and reliever therapy"
       ],
       "doi": "10.1093/ajrccm/aamag577",
       "pmcid": "",
       "region": "us",
       "by": "org-name",
       "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
+        "expandedTitle": false,
         "approvedOrganization": false,
         "approvedOrgPath": false,
         "normativeContent": true,
         "explicitRecommendation": true,
-        "officialDocument": false,
+        "officialDocument": true,
         "organizationId": null
       },
-      "priority": 7,
+      "priority": 8,
       "breakdown": {
         "authority": 0,
-        "topic": 3,
+        "topic": 4,
         "recency": 2,
         "scope": 0,
         "confidence": 2
@@ -45121,10 +45167,11 @@
       "documentType": "guideline",
       "reasons": [
         "format-evidence",
-        "normative-evidence"
+        "normative-evidence",
+        "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T16:58:23.623Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "unknown|as-needed-inhaled-corticosteroids-asthma-official-american-thoracic-society-clinical-practice",
       "supersedes": [],
       "lineageReview": false,
@@ -45971,7 +46018,7 @@
       "id": "pmid:43070175",
       "pmid": "43070175",
       "title": "Forecasting the Burden and Cost of Stroke in the United States: Projections by Sociodemographic Groups Through 2050: A Scientific Statement From the American Heart Association.",
-      "pubDate": "2026 Nov 23",
+      "pubDate": "2027 Jan",
       "journal": "Stroke",
       "publicationTypes": [
         "Journal Article",
@@ -45982,7 +46029,18 @@
       ],
       "discoveredAt": "2026-11-24T05:26:38.434Z",
       "abstract": "BACKGROUND: Given expected increases in stroke burden in the United States through 2050, forecasts of the burden by age, sex, race, ethnicity, education level, income level, and health insurance status are needed.\nMETHODS: We used National Health and Nutrition Examination Survey (January 2015-March 2020) and Medical Expenditure Panel Survey (2015-2019) data to estimate recent trends in stroke prevalence and costs, then projected prevalence and costs through 2050 accounting for population sociodemographic changes. We also projected prevalence by age, sex, race, and ethnicity strata.\nRESULTS: We estimate that stroke will affect >9.0 million of ≈148 million men (6.1%) and >10.4 million of ≈154 million women (6.7%) by 2050. Prevalence will be highest among Black, American Indian/Alaska Native, and multiracial adults, reaching 25% to 30% among those >80 years of age, compared with 16% among White adults of the same age. The largest relative increases will occur among Hispanic and Asian Americans, with a 2- to 6-fold increase in absolute case numbers, depending on age. Prevalence will remain high among people with lower levels of education or income and those without health insurance; however, absolute numbers will roughly double, and costs will increase 5- to 8-fold among high school and college graduates and middle- and high-income earners. Adjusted for inflation, annual stroke care costs will quintuple to $142 billion among people 45 to 64 years of age. Young adults 20 to 44 years of age and Hispanic, American Indian/Alaska Native, and multiracial populations will experience cost increases >1000%.\nCONCLUSIONS: The alarming rise in stroke burden projected by 2050 is expected to affect sociodemographic groups unequally. Programs and policies to prevent and treat stroke across age groups, mitigate widening healthcare disparities, and reduce costs are urgently needed.",
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "United States",
+        "Stroke",
+        "Female",
+        "Middle Aged",
+        "Forecasting",
+        "Cost of Illness",
+        "Male",
+        "Aged",
+        "Prevalence"
+      ],
       "keywords": [
         "AHA Scientific Statements",
         "health care costs",
@@ -46005,10 +46063,10 @@
         "officialDocument": false,
         "organizationId": "aha"
       },
-      "priority": 11,
+      "priority": 12,
       "breakdown": {
         "authority": 4,
-        "topic": 3,
+        "topic": 4,
         "recency": 2,
         "scope": 0,
         "confidence": 2
@@ -46024,7 +46082,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-23T01:34:52.715Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47166,7 +47224,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageReview": true,
       "lineageReason": "same-year-ambiguous",
       "llmFit": {
@@ -47290,7 +47348,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -47360,7 +47418,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -47513,7 +47571,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47580,7 +47638,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 9,
@@ -47652,7 +47710,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "lineageKey": "unknown|ers-esrs-clinical-practice-continuous-positive-airway-pressure-treatment-adult-obstructive-sleep-apnoea",
       "supersedes": [],
       "lineageReview": false,
@@ -47860,7 +47918,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -47919,7 +47977,7 @@
         "commentary-or-evaluation"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -47978,7 +48036,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48035,11 +48093,11 @@
         "officialDocument": false,
         "organizationId": null
       },
-      "priority": 3.33758632236303,
+      "priority": 3.3339076449039395,
       "breakdown": {
         "authority": 0,
         "topic": 0,
-        "recency": 1.33758632236303,
+        "recency": 1.3339076449039395,
         "scope": 0,
         "confidence": 2
       },
@@ -48054,7 +48112,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -48136,13 +48194,164 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2026-12-31T01:51:33.481Z",
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
       "llmFit": {
         "version": 1,
         "score": 4,
         "keep": false,
         "reason": "ICI 면역독성 장염·간염은 응급 발현 가능, 다만 종양내과 관리 중심",
         "at": "2026-12-31T01:51:35.023Z"
+      }
+    },
+    {
+      "id": "pmid:42927910",
+      "pmid": "42927910",
+      "title": "Swedish Consensus Recommendation for Follow-Up After ICU Stay.",
+      "pubDate": "2027 Jan",
+      "journal": "Acta anaesthesiologica Scandinavica",
+      "publicationTypes": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "discoveredBy": [
+        "pubmed-title"
+      ],
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "abstract": "BACKGROUND: A substantial proportion of intensive care unit (ICU) survivors experience long-term physical, psychological and cognitive impairments after critical illness. However, methods for identifying patients in need of post-ICU support vary widely. As a result, many patients are left without access to established rehabilitation pathways. This consensus recommendation provides a framework for the organisation and content of follow-up for adult ICU survivors in Sweden, informed by available evidence, stakeholder perspectives and expert consensus.\nMETHODS: The National System for Knowledge-Driven Healthcare Management (NPO) in Sweden commissioned the development of a practice recommendation for the follow-up of critically ill adults. Multidisciplinary experts in ICU survivorship formed a task force group. A systematic literature search in four databases was conducted in 2024 to identify pre-existing systematic reviews on the topic. The literature was reviewed, assessed for quality and recommendations were developed based on the literature evidence. The draft was discussed among multiprofessional groups involved in follow-up, in workshops with critical care nurses (n = 30) and professionals responsible for follow-up clinics (n = 74) and among patient representatives (n = 4). The final draft underwent external peer review by representatives from relevant professional organisations, the national registry for intensive care and governmental agencies in Sweden.\nRESULTS: The consensus recommendation suggests that all adult patients with an ICU length of stay ≥ 48 h are recommended for follow-up, with an initial contact within 1 week of ICU discharge to assess clinical status, identify early problems and ensure continuity of care. Patients and their families are recommended to be offered an outpatient follow-up visit at 2-3 months after discharge, led by ICU clinicians and, when possible, delivered by a multidisciplinary team. Validated screening tools and objective tests are recommended to assess relevant outcomes, including post-traumatic stress, anxiety, depression, cognitive impairment, physical function and Health-Related Quality of Life (HRQoL) as appropriate. Patients with identified problems should be referred to appropriate healthcare providers or specialist services for further management.\nCONCLUSION: This consensus recommendation provides a framework for patient selection, timing and assessment to support a more structured and equitable management of post-intensive care syndrome.\nEDITORIAL COMMENT: Systematic follow up of ICU survivors after hospital discharge is needed in order to assess long-term patient-centred outcomes. This is a consensus set of recommendations and not a GRADE-based clinical practice guideline for doing this, which can be considered by relevant ICUs.",
+      "meshTerms": [
+        "Humans",
+        "Intensive Care Units",
+        "Sweden",
+        "Critical Care",
+        "Critical Illness",
+        "Survivors",
+        "Aftercare"
+      ],
+      "keywords": [
+        "consensus recommendation",
+        "critical care",
+        "follow‐up",
+        "post intensive care syndrome",
+        "post‐ICU"
+      ],
+      "doi": "10.1111/aas.70361",
+      "pmcid": "PMC13696153",
+      "region": "eu",
+      "by": "nationality",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": null
+      },
+      "priority": 5.8,
+      "breakdown": {
+        "authority": 0,
+        "topic": 1.7999999999999998,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "needsReview",
+      "verdict": "guideline",
+      "documentType": "recommendations",
+      "reasons": [
+        "format-evidence",
+        "normative-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "llmFit": {
+        "version": 1,
+        "score": 4,
+        "keep": false,
+        "reason": "ICU 퇴실 후 추적 스웨덴 합의 — 중환자 주제지만 재활·제도 위주, 침상성 낮음",
+        "at": "2027-01-01T02:02:40.762Z"
+      }
+    },
+    {
+      "id": "pmid:43257538",
+      "pmid": "43257538",
+      "title": "HRS scientific statement on the use of artificial intelligence in the journey of a patient with atrial fibrillation.",
+      "pubDate": "2027 Jan",
+      "journal": "Heart rhythm",
+      "publicationTypes": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "abstract": "Artificial intelligence (AI) is rapidly transforming the care of patients with atrial fibrillation (AF) across the entire disease continuum, from early risk prediction and screening to procedural guidance and longitudinal management. In this scientific statement, we present a patient-centered framework that maps the integration of AI tools across real-world clinical workflows and highlights emerging opportunities to enhance care delivery. In individuals at risk for AF, AI-enabled analysis of sinus rhythm electrocardiograms and multimodal clinical data can identify latent disease and enable targeted screening strategies. In patients with established AF, wearable devices and advanced signal processing facilitate continuous rhythm monitoring, dynamic phenotyping, and the development of digital biomarkers. In the outpatient setting, large language model-based tools are increasingly deployed to support clinical documentation, patient communication, and education, with potential to improve efficiency and reduce clinician burden. Within the electrophysiology laboratory, AI applications support procedural planning, electroanatomic mapping, and workflow automation, contributing to greater standardization and potentially improved outcomes. In parallel, AI-enabled registries are emerging as scalable platforms for the near real-time evaluation of safety and effectiveness of evolving technologies, such as pulsed field ablation. Despite these advances, important challenges remain, including limited generalizability, gaps in prospective outcome data, concerns regarding interpretability and bias, and the need for robust privacy, regulatory, and governance frameworks. The increasing use of large language models and emerging agentic AI systems introduces additional considerations related to oversight and reliability. Future progress will depend on the development of integrated multimodal AI ecosystems embedded within closed-loop care pathways. Ultimately, successful implementation of AI in AF care will require rigorous validation, thoughtful clinical integration, and a sustained focus on improving meaningful patient-centered outcomes.",
+      "meshTerms": [
+        "Atrial Fibrillation",
+        "Humans",
+        "Artificial Intelligence",
+        "Digital Health",
+        "Electrocardiography"
+      ],
+      "keywords": [
+        "AI tools",
+        "Artificial intelligence",
+        "Atrial fibrillation",
+        "Patient journey"
+      ],
+      "doi": "10.1016/j.hrthm.2026.09.003",
+      "pmcid": "",
+      "region": "us",
+      "by": "org-acronym",
+      "signals": {
+        "guidelinePublicationType": true,
+        "pubmedPt": true,
+        "expandedTitle": false,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": true,
+        "organizationId": null
+      },
+      "priority": 8,
+      "breakdown": {
+        "authority": 0,
+        "topic": 4,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "needsReview",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "normative-evidence",
+        "official-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lineageKey": "unknown|hrs-use-artificial-intelligence-journey-patient-with-atrial-fibrillation",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "llmFit": {
+        "version": 1,
+        "score": 4,
+        "keep": false,
+        "reason": "심방세동 AI 활용 statement — 워크플로우 틀 위주, 침상 판단 변경은 제한적",
+        "at": "2027-01-01T02:02:40.762Z"
       }
     }
   ],
@@ -70624,6 +70833,182 @@
         ]
       },
       "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "pmid:43258659",
+      "pmid": "43258659",
+      "title": "Insights into the 2026 ESC guidelines for the management of heart failure.",
+      "pubDate": "2026 Dec 30",
+      "journal": "Revista espanola de cardiologia (English ed.)",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "abstract": "",
+      "meshTerms": [],
+      "keywords": [],
+      "doi": "10.1016/j.rec.2026.10.012",
+      "pmcid": "",
+      "region": "eu",
+      "by": "org-acronym",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": true,
+        "approvedOrgPath": false,
+        "normativeContent": false,
+        "explicitRecommendation": false,
+        "officialDocument": false,
+        "organizationId": "esc"
+      },
+      "priority": 10,
+      "breakdown": {
+        "authority": 4,
+        "topic": 2,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": "esc",
+      "tier": 1,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "publisher-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lineageKey": "esc|insights-into-heart-failure",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "llmFit": {
+        "version": 1,
+        "score": 8,
+        "keep": true,
+        "reason": "ESC 2026 심부전 지침 해설 — 심혈관 핵심, 응급·중환자 실무 직결",
+        "at": "2027-01-01T02:02:40.762Z"
+      },
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "43258659",
+          "title": "Insights into the 2026 ESC guidelines for the management of heart failure.",
+          "journal": "Revista espanola de cardiologia (English ed.)",
+          "pubDate": "2026 Dec 30",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43258659/",
+          "doi": "10.1016/j.rec.2026.10.012"
+        },
+        "org": "ESC (European Society of Cardiology)",
+        "version": "2026",
+        "title_ko": "2026 ESC 심부전 관리 가이드라인 주요 내용 정리(Insights)",
+        "scope_ko": "급성(이제 '비대상성')을 포함한 전 LVEF 스펙트럼의 심부전을 다루며, 위험군에서의 예방(stage A)부터 진행성 심부전(stage D)까지 만성·비대상성 심부전의 진단·약물·기기·중재 치료를 포괄한다. 성인 심부전 환자 및 고위험군이 대상이다.",
+        "summary": [
+          "Simplifies phenotypes to two categories: HFrEF (LVEF <50%, with symptoms/signs) and HFpEF (LVEF ≥50% with objective evidence of diastolic dysfunction); the HFmrEF (LVEF 41–49%) category is eliminated.",
+          "Adopts a 4-stage framework (Stage A at-risk/prevention → Stage D advanced disease), aligning with the 2022 AHA/ACC/HFSA staging model and emphasizing earlier detection and risk-factor intervention.",
+          "Mineralocorticoid receptor antagonists (MRAs) receive a Class I recommendation in chronic heart failure regardless of LVEF (level of evidence not stated in the secondary sources opened).",
+          "SGLT2 inhibitors are positioned as foundational medical therapy for both HFrEF and HFpEF.",
+          "Semaglutide or tirzepatide: Class IIa — should be considered for symptomatic HF with LVEF ≥45% and BMI ≥30 kg/m², regardless of diabetes status (first ESC recommendation of its kind for HFpEF with obesity).",
+          "Decompensated (formerly 'acute') HF: initiate SGLT2 inhibitors in hospital once the patient is stabilized, and use urinary sodium to guide diuretic therapy in the first days of treatment.",
+          "Replaces the single 'GDMT' label with three therapy classes — Foundational Medical Therapy (β-blocker, ACE-I/ARNI/ARB, MRA, SGLT2i for HFrEF; MRA + SGLT2i for HFpEF), Additional Medical Therapy (e.g., ivabradine, vericiguat, cardiac glycosides), and Guideline-Directed Interventional Therapy (e.g., CRT, mitral TEER).",
+          "Upgrades recommendations for digoxin/digitoxin in chronic HF, durable mechanical circulatory support, and transcatheter edge-to-edge repair (TEER) of the mitral valve (specific new classes not stated in the secondary sources opened)."
+        ],
+        "summary_ko": [
+          "표현형을 둘로 단순화: HFrEF(LVEF <50%, 증상/징후 동반)와 HFpEF(LVEF ≥50%에 이완기 기능장애의 객관적 증거). HFmrEF(LVEF 41–49%) 범주는 삭제.",
+          "4단계 체계(Stage A 고위험/예방 → Stage D 진행성 심부전)를 채택해 2022 AHA/ACC/HFSA 병기 모델과 정렬하고 조기 발견·위험인자 개입을 강조.",
+          "MRA는 LVEF와 무관하게 만성 심부전에서 Class I 권고(열어본 2차 자료에 근거등급은 명시 없음).",
+          "SGLT2 억제제는 HFrEF와 HFpEF 양쪽의 근간(foundational) 약물치료로 자리매김.",
+          "Semaglutide 또는 tirzepatide: Class IIa — 증상성 심부전에서 LVEF ≥45%, BMI ≥30 kg/m²이면 당뇨 유무와 무관하게 고려(HFpEF+비만에 대한 ESC 최초 권고).",
+          "비대상성('acute'에서 변경) 심부전: 안정화되면 입원 중 SGLT2 억제제 시작, 치료 초기 수일간 요중 나트륨으로 이뇨제 조절.",
+          "단일 'GDMT' 명칭을 세 치료군으로 대체 — Foundational Medical Therapy(HFrEF: β차단제, ACE-I/ARNI/ARB, MRA, SGLT2i / HFpEF: MRA + SGLT2i), Additional Medical Therapy(예: ivabradine, vericiguat, cardiac glycosides), Guideline-Directed Interventional Therapy(예: CRT, mitral TEER).",
+          "만성 심부전에서 digoxin/digitoxin, 지속형 기계적순환보조(durable MCS), 승모판 TEER 권고를 상향(구체적 신규 등급은 열어본 2차 자료에 미명시)."
+        ],
+        "keyChanges": [
+          {
+            "topic": "박출률 분류",
+            "detail": "Previous guidelines used three phenotypes (HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%). The 2026 guideline eliminates HFmrEF and defines only two: HFrEF as LVEF <50% and HFpEF as LVEF ≥50% (with objective diastolic dysfunction). Reason: to simplify phenotyping and reflect that therapies with benefit extend across the mid-range into reduced EF.",
+            "detail_ko": "이전에는 3표현형(HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%)을 썼다. 2026 가이드라인은 HFmrEF를 없애고 둘만 둔다: HFrEF = LVEF <50%, HFpEF = LVEF ≥50%(객관적 이완기 기능장애 동반). 이유: 표현형 단순화, 그리고 치료 효과가 중간범위를 넘어 저하군까지 이어진다는 점 반영."
+          },
+          {
+            "topic": "용어 변경(급성→비대상성)",
+            "detail": "'Acute heart failure' is renamed 'decompensated heart failure.' Reason: to better capture cases where cardiac function declines gradually rather than only abruptly.",
+            "detail_ko": "'Acute heart failure'를 'decompensated heart failure'로 개칭. 이유: 급격한 경우뿐 아니라 점진적으로 기능이 악화되는 사례까지 포괄하기 위함."
+          },
+          {
+            "topic": "치료 분류 체계(GDMT 폐기)",
+            "detail": "The umbrella term 'guideline-directed medical therapy (GDMT)' is replaced by three classes: Foundational Medical Therapy (strongest evidence for unselected patients), Additional Medical Therapy (symptom/QoL or outcome benefit in specific subsets), and Guideline-Directed Interventional Therapy (implantable devices/interventions). Reason: a structure meant to stay relevant as the evidence base evolves.",
+            "detail_ko": "포괄 용어 'GDMT'를 세 군으로 대체: Foundational Medical Therapy(비선택 환자에서 최강 근거), Additional Medical Therapy(특정 아군에서 증상/삶의질 또는 예후 개선), Guideline-Directed Interventional Therapy(이식형 기기/중재). 이유: 근거가 진화해도 유효한 틀을 유지하기 위함."
+          },
+          {
+            "topic": "MRA 권고 확대",
+            "detail": "MRAs now carry a Class I recommendation in chronic heart failure regardless of LVEF, extending a strong recommendation into the preserved-EF range where prior guidance was weaker/limited.",
+            "detail_ko": "MRA가 이제 LVEF와 무관하게 만성 심부전에서 Class I 권고로, 과거 권고가 약했던/제한적이던 보존 박출률 영역까지 강한 권고가 확장됨."
+          },
+          {
+            "topic": "비만 동반 HFpEF에 GLP-1/incretin",
+            "detail": "New: semaglutide or tirzepatide given a Class IIa recommendation for symptomatic HF with LVEF ≥45% and BMI ≥30 kg/m², regardless of diabetes status — the first such ESC HF recommendation. No equivalent recommendation existed in 2021.",
+            "detail_ko": "신규: semaglutide 또는 tirzepatide가 증상성 심부전·LVEF ≥45%·BMI ≥30 kg/m²(당뇨 유무 무관)에서 Class IIa 권고 — ESC 심부전 지침 최초. 2021년에는 해당 권고 없음."
+          },
+          {
+            "topic": "병기(staging) 도입",
+            "detail": "Adds a formal Stage A–D framework (at-risk → advanced), newly aligning ESC with the 2022 AHA/ACC/HFSA staging model and emphasizing prevention and early detection. Prior ESC guidelines did not use this A–D staging.",
+            "detail_ko": "공식적인 Stage A–D 체계(고위험 → 진행성)를 신설해 ESC를 2022 AHA/ACC/HFSA 병기 모델과 정렬, 예방·조기발견을 강조. 이전 ESC 지침에는 이 A–D 병기가 없었음."
+          },
+          {
+            "topic": "비대상성 심부전 입원 관리",
+            "detail": "New in-hospital recommendations: initiate SGLT2 inhibitors once the patient is stabilized (to reduce congestion and rehospitalization), and use urinary sodium to guide diuretic therapy in the first days of treatment. Class/level not stated in the secondary sources opened.",
+            "detail_ko": "입원 중 신규 권고: 안정화 후 SGLT2 억제제 시작(울혈·재입원 감소 목적), 치료 초기 수일간 요중 나트륨으로 이뇨제 조절. 열어본 2차 자료에 등급/근거수준은 미명시."
+          },
+          {
+            "topic": "약물/기기 권고 상향",
+            "detail": "Upgrades (specific new classes not stated in the opened secondary sources): digoxin/digitoxin in chronic HF, durable mechanical circulatory support, and transcatheter edge-to-edge mitral repair (TEER).",
+            "detail_ko": "상향 조정(열어본 2차 자료에 구체 신규 등급 미명시): 만성 심부전에서 digoxin/digitoxin, 지속형 기계적순환보조(durable MCS), 승모판 경피적 edge-to-edge 복원(TEER)."
+          },
+          {
+            "topic": "근거등급 체계 개편",
+            "detail": "All recommendations were regraded under a revised ESC evidence-grading system (reported as B1/B2 levels, resembling US guideline grading). Consequence: 2021 and 2026 levels of evidence are not directly comparable, so some apparent changes partly reflect the new grading rather than new trial data.",
+            "detail_ko": "모든 권고가 개정된 ESC 근거등급 체계(B1/B2 수준으로 보고, 미국식 등급과 유사)로 재평가됨. 결과: 2021년과 2026년 근거수준을 직접 비교할 수 없어, 일부 변화는 새 임상데이터가 아니라 등급 체계 변경을 반영."
+          }
+        ],
+        "changesUnavailable": false,
+        "augmentedSections": [
+          {
+            "heading_ko": "미국 병기 모델과의 정렬(2차 논평)",
+            "body_ko": "AJMC/ACC 정리는 2026 ESC가 채택한 Stage A–D 틀이 2022 AHA/ACC/HFSA 병기 모델과 정렬되며 조기 발견·위험인자 개입을 강조한다고 해설한다. 또 비대상성 심부전에 대해 초기관리·안정화·퇴원전/조기퇴원후라는 3단계 관리 틀을 제시한다고 전한다. 이는 지침을 해설한 2차 자료의 틀 설명이다.",
+            "sourceLabel": "ACC / AJMC 해설",
+            "sourceUrl": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/08/29/08/48/mon-guidelines-esc-2026"
+          }
+        ],
+        "fullTextSource": "abstract-only",
+        "practiceImpact": "At the bedside, drop the HFmrEF label and treat any symptomatic patient with LVEF <50% on the full foundational quadruple therapy, while HFpEF (LVEF ≥50%) patients should now receive MRA plus SGLT2 inhibitor as foundational therapy. For admitted decompensated-HF patients, start an SGLT2 inhibitor once hemodynamically stable rather than deferring to outpatient follow-up, and consider urinary-sodium-guided diuretic titration in the first days. In symptomatic HFpEF patients with obesity (BMI ≥30) and LVEF ≥45%, semaglutide or tirzepatide is now an explicit Class IIa option regardless of diabetes. Because the evidence-grading system was overhauled, compare a recommendation's class rather than assuming its letter-level maps onto the 2021 scale.",
+        "practiceImpact_ko": "현장에서는 HFmrEF 명칭을 버리고 LVEF <50%의 증상성 환자는 근간 4제 요법 전체를 적용하며, HFpEF(LVEF ≥50%)도 이제 MRA + SGLT2 억제제를 근간 치료로 받아야 한다. 입원한 비대상성 심부전 환자는 외래 추시로 미루지 말고 혈역학적으로 안정되면 즉시 SGLT2 억제제를 시작하고, 초기 수일간 요중 나트륨 기반 이뇨제 적정을 고려한다. 비만(BMI ≥30)·LVEF ≥45%의 증상성 HFpEF 환자에게는 당뇨 유무와 무관하게 semaglutide 또는 tirzepatide가 명시적 Class IIa 선택지가 되었다. 근거등급 체계가 개편되었으므로, 문자 등급이 2021년 척도와 같다고 가정하지 말고 권고의 class를 기준으로 비교하라.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 43258659",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43258659/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1016/j.rec.2026.10.012",
+            "url": "https://doi.org/10.1016/j.rec.2026.10.012"
+          },
+          {
+            "label": "웹 — ESC Press Release — Major changes made to the ESC guidelines on heart failure",
+            "url": "https://www.escardio.org/news/press/press-releases/major-changes-made-to-the-esc-guidelines-on-heart-failure/"
+          },
+          {
+            "label": "웹 — ACC — ESC Releases New Guidelines For Cardiac Rehab, CKD and HF (2026)",
+            "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/08/29/08/48/mon-guidelines-esc-2026"
+          }
+        ]
+      },
+      "publishedAt": "2027-01-01"
     }
   ],
   "rejected": [
@@ -76145,7 +76530,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-31T01:51:23.414Z",
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -76492,7 +76877,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-31T01:51:23.414Z",
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -76525,7 +76910,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-31T01:51:23.414Z",
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -76552,7 +76937,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-31T01:51:23.414Z",
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
       "abstract": "",
       "meshTerms": [
         "Heart Failure",
@@ -76585,7 +76970,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-31T01:51:23.414Z",
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
       "abstract": "BACKGROUND: Guideline-directed medical therapy at hospital discharge is crucial for secondary prevention following acute coronary syndrome (ACS), but real-world adherence is poorly reported in low- and middle-income settings. The study assessed adherence to guideline-recommended discharge therapy of the European Society of Cardiology and identified determinants of total adherence.\nPATIENTS AND METHODS: This was a prospective observational study that comprised 345 consecutive persons who were discharged with proven ACS from Assiut University Heart Hospital, Egypt, between April 2022 and March 2023. Adherence was defined as prescription of aspirin, a P2Y12 inhibitor, a statin, a beta-blocker, and an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker unless contraindicated. Chi-square test, Fisher's exact test and independent-samples t-test were employed as appropriate. Independent predictors were identified by multivariable binary logistic regression. Model calibration was evaluated using the Hosmer-Lemeshow test and Killip class discrimination was evaluated using receiver operating characteristic analysis. Sensitivity analysis considered a more strict definition of prescription-only.\nRESULTS: Of the 345, 305 (88.4%) had STEM patients had STEMI, 29 (8.4%) NSTEMI, and 11 (3.2%) UA. Complete five-medication therapy was prescribed to 263 patients (76.2%), whereas 82 patients (23.8%) did not receive all five medication classes. All patients were prescribed aspirin P2Y12 inhibitors, and statins, followed by ACE inhibitors/ARBs (91.0%), and beta-blockers (81.7%). Higher Killip class was an independent predictor of lower adherence (OR = 0.241, 95% CI 0.118-0.492; P < 0.001). Calibration was acceptable (P = 0.265), but discrimination was poor (AUC = 0.623). Results of sensitivity analysis were similar. P2Y12 inhibitor choice differed substantially by ACS subtype and in-hospital care method.\nCONCLUSION: Overall adherence was high although gaps persisted in beta-blocker use and complete five-drug therapy-targeted interventions to optimize discharge prescribing among clinically severe patients.",
       "meshTerms": [],
       "keywords": [
@@ -76618,7 +77003,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2026-12-31T01:51:23.414Z",
+      "discoveredAt": "2027-01-01T02:02:29.387Z",
       "abstract": "AIMS: The 2025 American Society of Echocardiography guidelines introduced a revised algorithm for grading left ventricular (LV) diastolic dysfunction (DD), but their performance in heart failure with reduced ejection fraction (HFrEF) remains uncertain. We assessed concordance between the 2025 and 2016 criteria and evaluated their comparative clinical and prognostic utility.\nMETHODS AND RESULTS: We retrospectively analyzed 700 stable outpatients with HFrEF in sinus rhythm. The primary endpoint was all-cause death or HF hospitalization. According to the 2025 criteria, 97 patients (14%) had no DD, whereas 218 (31%), 269 (38%), and 116 (17%) had grade 1, 2, and 3 DD, respectively. By contrast, the 2016 criteria classified 340 patients (49%) as grade 1, 136 (19%) as grade 2, and 224 (32%) as grade 3. Overall, 231 patients (33%) were reclassified, with poor concordance between algorithms (κ= -0.322, P<0.001). With the 2025 classification, worse DD was associated with older age, more advanced NYHA class, higher NT-proBNP, greater diuretic use, and shorter 6-minute walk distance (all P<0.001). Walking distance declined progressively across all adjacent 2025 categories (P< 0.001), whereas the 2016 criteria did not distinguish grade 2 from grade 3 (P=0.277). During a median follow-up of 41 (IQR, 20-67) months, 293 patients reached the primary endpoint. Grade 2 and grade 3 DD independently predicted outcome with both the 2016 criteria and the 2025 criteria, with comparable discrimination.\nCONCLUSION: In chronic stable HFrEF, the 2025 DD criteria substantially reclassify patients, provide more refined clinical and functional stratification, and preserve independent prognostic value.",
       "meshTerms": [],
       "keywords": [
@@ -76690,9 +77075,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20261231_104927:guideline:2026-12-31",
+    "runId": "trend_review_20270101_110000:guideline:2027-01-01",
     "outcome": "published",
-    "publishedId": "pmid:41500850",
+    "publishedId": "pmid:43258659",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -76701,8 +77086,8 @@
             "term": "((\"practice guideline\"[Publication Type]) OR (\"guideline\"[Publication Type])) AND (\"emergency medicine\"[MeSH] OR \"critical care\"[MeSH] OR \"sepsis\"[MeSH] OR \"respiratory distress syndrome\"[MeSH] OR \"resuscitation\"[MeSH] OR \"heart arrest\"[MeSH] OR \"shock\"[MeSH] OR \"respiration, artificial\"[MeSH])",
             "attempted": true,
             "succeeded": true,
-            "totalFound": 5,
-            "idsFetched": 5,
+            "totalFound": 3,
+            "idsFetched": 3,
             "truncated": false,
             "error": null
           },
@@ -76711,21 +77096,21 @@
             "term": "((consensus[Title] OR \"consensus statement\"[Title] OR \"scientific statement\"[Title] OR \"position statement\"[Title] OR \"focused update\"[Title] OR \"clinical recommendations\"[Title] OR \"practice recommendations\"[Title] OR \"expert recommendations\"[Title] OR statement[Title] OR recommendations[Title]) OR (consensus[Publication Type] OR statement[Publication Type] OR recommendations[Publication Type])) AND (\"emergency medicine\"[MeSH] OR \"critical care\"[MeSH] OR \"sepsis\"[MeSH] OR \"respiratory distress syndrome\"[MeSH] OR \"resuscitation\"[MeSH] OR \"heart arrest\"[MeSH] OR \"shock\"[MeSH] OR \"respiration, artificial\"[MeSH])",
             "attempted": true,
             "succeeded": true,
-            "totalFound": 13,
-            "idsFetched": 13,
+            "totalFound": 5,
+            "idsFetched": 5,
             "truncated": false,
             "error": null
           }
         ],
-        "mergedTotal": 174,
-        "overlapCount": 1,
-        "ptOnlyCount": 4,
-        "expandedOnlyCount": 12,
+        "mergedTotal": 119,
+        "overlapCount": 0,
+        "ptOnlyCount": 3,
+        "expandedOnlyCount": 5,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Mar",
         "window": {
-          "minDate": "2026/12/01",
-          "maxDate": "2026/12/31"
+          "minDate": "2026/12/02",
+          "maxDate": "2027/01/01"
         },
         "retmax": 60,
         "topics": [
@@ -76733,17 +77118,17 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 78,
-            "idsFetched": 60,
-            "truncated": true,
+            "totalFound": 50,
+            "idsFetched": 50,
+            "truncated": false,
             "error": null
           },
           {
             "id": "pubmed-topic:sepsis_shock",
             "label": "패혈증·쇼크·혈역학",
             "succeeded": true,
-            "totalFound": 11,
-            "idsFetched": 11,
+            "totalFound": 5,
+            "idsFetched": 5,
             "truncated": false,
             "error": null
           },
@@ -76751,8 +77136,8 @@
             "id": "pubmed-topic:resp_airway",
             "label": "호흡·기도·기계환기",
             "succeeded": true,
-            "totalFound": 12,
-            "idsFetched": 12,
+            "totalFound": 8,
+            "idsFetched": 8,
             "truncated": false,
             "error": null
           },
@@ -76760,8 +77145,8 @@
             "id": "pubmed-topic:infection",
             "label": "감염 (비패혈증 국소)",
             "succeeded": true,
-            "totalFound": 25,
-            "idsFetched": 25,
+            "totalFound": 15,
+            "idsFetched": 15,
             "truncated": false,
             "error": null
           },
@@ -76778,8 +77163,8 @@
             "id": "pubmed-topic:endo_metabolic",
             "label": "응급 내분비·대사",
             "succeeded": true,
-            "totalFound": 3,
-            "idsFetched": 3,
+            "totalFound": 2,
+            "idsFetched": 2,
             "truncated": false,
             "error": null
           },
@@ -76787,8 +77172,8 @@
             "id": "pubmed-topic:vascular_gi_other",
             "label": "혈관·소화기·기타 응급",
             "succeeded": true,
-            "totalFound": 17,
-            "idsFetched": 17,
+            "totalFound": 10,
+            "idsFetched": 10,
             "truncated": false,
             "error": null
           },
@@ -76796,8 +77181,8 @@
             "id": "pubmed-topic:trauma_hemorrhage",
             "label": "외상·출혈",
             "succeeded": true,
-            "totalFound": 2,
-            "idsFetched": 2,
+            "totalFound": 1,
+            "idsFetched": 1,
             "truncated": false,
             "error": null
           },
@@ -76805,8 +77190,8 @@
             "id": "pubmed-topic:critical_care_practice",
             "label": "중환자 진료 실무",
             "succeeded": true,
-            "totalFound": 16,
-            "idsFetched": 16,
+            "totalFound": 4,
+            "idsFetched": 4,
             "truncated": false,
             "error": null
           },
@@ -76814,8 +77199,8 @@
             "id": "pubmed-topic:toxicology_environmental",
             "label": "중독·환경 응급",
             "succeeded": true,
-            "totalFound": 3,
-            "idsFetched": 3,
+            "totalFound": 1,
+            "idsFetched": 1,
             "truncated": false,
             "error": null
           },
@@ -76823,26 +77208,24 @@
             "id": "pubmed-topic:procedure_dx",
             "label": "응급 술기·진단",
             "succeeded": true,
-            "totalFound": 1,
-            "idsFetched": 1,
+            "totalFound": 2,
+            "idsFetched": 2,
             "truncated": false,
             "error": null
           }
         ],
-        "topicOnlyCount": 157,
+        "topicOnlyCount": 111,
         "ptPmids": [
           "43186338",
           "43171626",
-          "42860272",
-          "42786382",
-          "42490058"
+          "42860272"
         ],
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 174,
-          "enriched": 174,
-          "withAbstract": 143,
+          "requested": 119,
+          "enriched": 119,
+          "withAbstract": 94,
           "error": null
         }
       },
@@ -76895,7 +77278,7 @@
       ],
       "collectionError": null,
       "fit": {
-        "scored": 2,
+        "scored": 3,
         "batches": 1,
         "failed": 0,
         "error": null
@@ -76938,36 +77321,15 @@
         },
         {
           "stage": "region",
-          "pmid": "43119415",
-          "title": "[Expert consensus on clinical trials of adult acute respiratory distress syndrome (2026 edition)].",
+          "pmid": "42962929",
+          "title": "Acute-on-chronic liver failure: A global multisociety consensus on definitions.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
         {
           "stage": "region",
-          "pmid": "43094267",
-          "title": "Expert-Selected Camera Viewpoints for Dispatcher-Assisted BLS: A Delphi Consensus Study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43055713",
-          "title": "Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arrest - A Joint Position Statement.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42988037",
-          "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42590856",
-          "title": "International multidisciplinary consensus statement on sepsis code guidelines: A Delphi approach.",
+          "pmid": "43262188",
+          "title": "From Evidence to Practice: Integrating the 2026 Multi-Society Pulmonary Embolism Guideline and PE- RADS into Radiology Practice.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -76975,13 +77337,6 @@
           "stage": "region",
           "pmid": "43256182",
           "title": "Guideline-Oriented Management of Acute Aortic Syndrome: An Integrated Review From Rapid Imaging-Based Phenotyping to Open and Endovascular Repair Strategies.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43238384",
-          "title": "Bridging the Evidence-Practice Gap in Heart Failure: An Expert Position Statement on the Role of Artificial Intelligence.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77071,71 +77426,8 @@
         },
         {
           "stage": "region",
-          "pmid": "43132455",
-          "title": "Maintaining Guideline Currency: A 12-Month Update of the 2025 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43118190",
-          "title": "Improving In-Hospital Cardiac Arrest Teamwork and Guideline Adherence Through a Novel Nurse Leader Role and Preassigned Nurse Roles.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43116621",
-          "title": "Deferred initiation of guideline-directed medical therapy in heart failure with corrected etiology: DELAY-HF trial.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43116421",
-          "title": "Worsening Heart Failure Events Associated With Higher Morbidity and Mortality in Patients Despite Guideline-Directed Medical Therapy.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43099939",
-          "title": "A Heart Failure Guideline-Directed Medical Therapy Program: Lessons for Clinical Translation and Future Implementation.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43015148",
-          "title": "2026 iCARDIO Alliance Global Implementation Guidelines on Heart Failure.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42992303",
-          "title": "Heart Failure With Reduced and Preserved Ejection Fraction: A Review of Guideline Directed Medical Therapy.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42988668",
-          "title": "What's Hot in Heart Failure Management: An Updated Perspective on Guidelines, Populations, and Innovation From the 2026 Cardiac Society of Australia and New Zealand Annual Scientific Meeting.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42977382",
-          "title": "Pulmonary Embolism Response Teams: Evolution of Guidelines, Our Institutional Model and Systematic Review of Published Literature.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42948947",
-          "title": "Navigating complexity: current evidence and recommendations for management of selected, non-malignant pleural effusions.",
+          "pmid": "43032792",
+          "title": "Guideline-directed medical therapy use, persistence, and cardiovascular outcomes following ST-segment elevation myocardial infarction: a pooled analysis of three randomised trials with external registry validation.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77148,13 +77440,6 @@
         },
         {
           "stage": "region",
-          "pmid": "42850367",
-          "title": "Correction: Autonomic effects of simulated periodic breathing in patients with chronic heart failure on contemporary guideline-directed therapy.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "42850059",
           "title": "Timing of heart failure diagnosis and uptake of newly recommended therapies following clinical guideline updates.",
           "region": null,
@@ -77162,8 +77447,8 @@
         },
         {
           "stage": "region",
-          "pmid": "42751124",
-          "title": "The 2026 pulmonary embolism guideline in a regional intensive care unit: Reading the recommendations without a catheter laboratory.",
+          "pmid": "42728833",
+          "title": "Restricted more often than prescribed: physical activity counselling and guideline adherence in ambulatory patients with atrial fibrillation.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77176,15 +77461,15 @@
         },
         {
           "stage": "region",
-          "pmid": "42711516",
-          "title": "Translating Guidelines into Practice: Implementation of NT-proBNP Testing for Early Heart Failure Detection in Diabetes, a Narrative Review.",
+          "pmid": "42706896",
+          "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
         {
           "stage": "region",
-          "pmid": "42706896",
-          "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial.",
+          "pmid": "42702264",
+          "title": "Incidence, medical therapy, and outcomes in heart failure with improved ejection fraction across guideline definitions.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77197,15 +77482,64 @@
         },
         {
           "stage": "region",
-          "pmid": "42683539",
-          "title": "Get With The Guidelines-Heart Failure Hospital Participation and Its Association With Guideline-Directed Medical Therapy and Outcomes.",
+          "pmid": "42647379",
+          "title": "Artificial intelligence and heart failure guidelines: prediction or judgement?",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
         {
           "stage": "region",
-          "pmid": "42679682",
-          "title": "Venous thromboembolism (VTE) in neurosurgery, a literature review. Assessing the evidence for a venous thromboembolism prophylaxis guideline.",
+          "pmid": "42628792",
+          "title": "Blood transfusion in patients with anemia and heart failure: Translating guidelines into practice.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42628596",
+          "title": "Decreasing the post surgical ooze: Utilizing a perioperative guideline to decrease transfusion needs following congenital diaphragmatic hernia repair on ECMO.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42617966",
+          "title": "The Robot Effect: How Surgical Approach Relates to Guideline-Directed Management of Concomitant Diseases During Mitral Valve Repair.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42397084",
+          "title": "Prevention of heart failure in women: an expert consensus statement on sex-specific risk factors.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42091454",
+          "title": "A Low Guideline-directed Medical Therapy Score Is Associated with Adverse Outcomes in Patients with Heart Failure with a Reduced Ejection Fraction and Renal Dysfunction.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42010302",
+          "title": "Reply to: Correspondence on 'Impact of contemporary guideline-directed medical therapy on secondary mitral and tricuspid regurgitation in heart failure with reduced ejection fraction'.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "41981980",
+          "title": "Letter regarding the article 'Impact of contemporary guideline-directed medical therapy on secondary mitral and tricuspid regurgitation in heart failure with reduced ejection fraction'.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "41771144",
+          "title": "Impact of contemporary guideline-directed medical therapy on secondary mitral and tricuspid regurgitation in heart failure with reduced ejection fraction.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77239,20 +77573,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43118182",
-          "title": "Key Changes in the 2026 Surviving Sepsis Campaign Guidelines.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42767105",
-          "title": "The 2026 Surviving Sepsis Campaign Guidelines: The dissenting opinion.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "43144859",
           "title": "[Key updates to the Chinese national guideline on diagnosis and management of cough (2026 edition)].",
           "region": null,
@@ -77274,36 +77594,8 @@
         },
         {
           "stage": "region",
-          "pmid": "43085577",
-          "title": "Clinical practice guidelines from the Societat Catalana d'Anestesiologia, Reanimació i Terapèutica del Dolor (SCARTD) for the comprehensive management of the difficult airway in obstetric patients.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42791180",
-          "title": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults: endobronchial intubation, an overlooked risk after difficult airway management. Comment on Br J Anaesth 2026; 136: 283-307.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42663256",
-          "title": "General emergency department management of pediatric asthma exacerbations: the impact of pediatric readiness on guideline-concordant care.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42580157",
-          "title": "Interventions with a significant mortality difference in acute respiratory distress syndrome: A systematic review and comparison with Guidelines.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42536117",
-          "title": "Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus.",
+          "pmid": "43032439",
+          "title": "Recommendations on the Use of Computed Tomography in Severe Asthma: A Consensus Document.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77393,29 +77685,8 @@
         },
         {
           "stage": "region",
-          "pmid": "42640391",
-          "title": "Guideline-concordant therapy for community-onset pneumonia considering risk factors for drug-resistant pathogens: a propensity score-matched study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42516005",
-          "title": "From Guidelines to Practice: Closing the Antibiotic Stewardship Gap in Acute Cholecystitis.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42393869",
-          "title": "Advancing FAIR phylogenetics for health threats: a systematic review of SARS-CoV-2 research and guidelines for future outbreaks.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "41729280",
-          "title": "[Psychiatric and psychotherapeutic recommendations for long/post-COVID and ME/CFS: a narrative review of international guidelines].",
+          "pmid": "43077614",
+          "title": "Assessment of Critical Care Nurses' Knowledge, Compliance, and Barriers Related to Implementation of the Ventilator-Associated Pneumonia Prevention Guidelines.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77423,13 +77694,6 @@
           "stage": "region",
           "pmid": "41686169",
           "title": "Vaccination in patients with cancer: Gaps in coverage, barriers, and the role of clinician recommendations.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "41661551",
-          "title": "Vaccine safety for individuals receiving immune checkpoint inhibitor therapy: A narrative review of current literature and recommendations for future research.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77491,20 +77755,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43123527",
-          "title": "Secondary Stroke Prevention in China: From Guideline Targets to Sustained Control.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43078408",
-          "title": "Ischemic stroke guidelines in Latin America: a systematic AGREE II appraisal.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "42928541",
           "title": "Clinical practice guidelines for managing psychosocial difficulties in adults with moderate-to-severe traumatic brain injury: considerations for people from culturally and linguistically diverse backgrounds.",
           "region": null,
@@ -77512,15 +77762,29 @@
         },
         {
           "stage": "region",
-          "pmid": "42762208",
-          "title": "Achievement of Guideline-Recommended Targets in Stroke Survivors in Guangdong Province, China.",
+          "pmid": "42919778",
+          "title": "Changes and Modifications Included in the 2026 Acute Ischemic Stroke Guidelines Relevant to the Adult and Pediatric Cardiac Surgery Populations.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
         {
           "stage": "region",
-          "pmid": "42700756",
-          "title": "The current state of clinical practice guidelines for women with epilepsy: a systematic review.",
+          "pmid": "42702505",
+          "title": "Contribution of Skull Fractures to Traumatic Brain Injury: A Descriptive Analysis of Skull Fracture Classification Within the modified Brain Injury Guidelines.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42630091",
+          "title": "Telestroke care in resource-limited settings: A World Stroke Organization scientific statement.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "42499002",
+          "title": "The Modified Brain Injury Guidelines Identify Low-Risk Traumatic Brain Injury Regardless of Age.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77547,13 +77811,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43077345",
-          "title": "Secondary adrenal insufficiency prevalence in patients with euvolaemic hyponatraemia: analysis of a randomized controlled, parallel-group trial (standard care versus guideline based).",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "43257199",
           "title": "Nutrition Intake and Compliance with Dietary Guidelines Among Israeli Hemodialysis Patients, Compared by Ethnicity: A Cross-Sectional Study.",
           "region": null,
@@ -77563,13 +77820,6 @@
           "stage": "region",
           "pmid": "43238869",
           "title": "Clinical Spectrum and Management of Hypertensive Crisis in the Emergency Department: Evaluation of Routine Clinical Practice and Guideline Adherence.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43234637",
-          "title": "Update on atypical hemolytic uremic syndrome and kidney transplantation: Consensus document of the Catalan Society of Transplantation.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77589,27 +77839,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43109973",
-          "title": "Impact of the 2021 Resuscitation Council UK anaphylaxis guideline on hospital admissions for anaphylaxis in England.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43003793",
-          "title": "Noninvasive assessments for identifying peripheral artery disease described within guidelines, consensus, and best practice statements: A rapid systematic review.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42859779",
-          "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition).",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "41773954",
           "title": "Hemoadsorption combined with hemodialysis (HAHD): a consensus statement from an international expert panel.",
           "region": null,
@@ -77617,8 +77846,8 @@
         },
         {
           "stage": "region",
-          "pmid": "42501931",
-          "title": "Implementation Determinants and Strategy Selection for Guideline-Recommended Cognitive Rehabilitation in the VHA Polytrauma/TBI System of Care.",
+          "pmid": "43206014",
+          "title": "Tranexamic Acid Timing in Major Trauma: Between Hypothesis Generation and Guideline Revision.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77638,55 +77867,6 @@
         },
         {
           "stage": "region",
-          "pmid": "43207281",
-          "title": "Changes in Clinician Dextrose Recommendations Following a Targeted Parenteral Nutrition Educational Intervention.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43121832",
-          "title": "Adherence to Evidence-Based Sedation Guidelines and Factors Associated With Relatively Lower Adherence Among ICU Healthcare Professionals in Ethiopia: A Multicenter Cross-Sectional Study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43085337",
-          "title": "[Guidelines in Practice: Delirium in Older Adults - Implications for Anesthesiologists].",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43078310",
-          "title": "Consensus document on best practices in paediatric anaesthesia in Spain.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42998532",
-          "title": "Restrictive versus liberal red blood cell transfusion thresholds in haemodynamically stable adults: explaining variability in patient blood management guidelines.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42971533",
-          "title": "Bridging the gap: Real-world parenteral nutrition practices versus ESPGHAN 2018 recommendations in very low birth weight infants.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42906879",
-          "title": "Clinical nutrition for critically ill patients: A practical appraisal of guideline gaps and perspectives for future research.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
           "pmid": "42766836",
           "title": "The 2025 revision of JPOS/JASCC clinical guidelines for delirium in adult patients with cancer: a summary of recommendations.",
           "region": null,
@@ -77694,36 +77874,10 @@
         },
         {
           "stage": "region",
-          "pmid": "42598832",
-          "title": "An international perspective on guidelines for anaesthesia and sedation for patients who are breastfeeding.",
+          "pmid": "43182741",
+          "title": "Guideline Adherence of Artificial Intelligence-Generated Responses in Central Venous Catheter Care: A Descriptive Comparative Study of ChatGPT Plus 5.2 and Gemini 1.5 Flash.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "42263742",
-          "title": "Postpartum Pharmacologic Thromboprophylaxis Guideline Adherence and Post-Delivery Complications: A Single-Center, Retrospective Cohort Study.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "41857455",
-          "title": "Policy recommendations for overdose response hotlines and applications as a harm reduction tool: A commentary.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "pediatric",
-          "pmid": "43051248",
-          "title": "Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arrest - A Joint Position Statement and Resource Document of NAEMSP, ACS-COT, ACEP, and AAP.",
-          "reason": "소아 전용"
-        },
-        {
-          "stage": "pediatric",
-          "pmid": "43139684",
-          "title": "Consensus statement of the Standards Committee of the Spanish Society of Neonatology on the diagnosis and management of neonatal polycythemia.",
-          "reason": "소아 전용"
         },
         {
           "stage": "pediatric",
@@ -77739,37 +77893,25 @@
         },
         {
           "stage": "pediatric",
-          "pmid": "42300867",
-          "title": "Post-pandemic impact on the epidemiology of invasive pneumococcal disease: consensus statement from the Latin American Society of Pediatric Infectious Diseases (SLIPE).",
-          "reason": "소아 전용"
-        },
-        {
-          "stage": "pediatric",
           "pmid": "43231020",
           "title": "Replacement of dislodged pediatric balloon gastrostomy tubes: Translating American Society for Parenteral and Enteral Nutrition guidelines into practice.",
-          "reason": "소아 전용"
-        },
-        {
-          "stage": "pediatric",
-          "pmid": "42810900",
-          "title": "Thromboprophylaxis in congenital and acquired heart disease across the lifespan. A French consensus position statement: Part 1 - from infancy to adolescence.",
           "reason": "소아 전용"
         }
       ],
       "decisions": {
-        "queued": 175,
-        "needsReview": 489,
+        "queued": 176,
+        "needsReview": 490,
         "rejected": 145,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:41500850",
+        "candidateId": "pmid:43258659",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2026-12-31T01:58:54.867Z",
+  "updatedAt": "2027-01-01T02:05:14.423Z",
   "configVersion": "guideline-v2"
 }

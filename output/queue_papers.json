@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42863592",
-      "title": "Mechanical versus manual bag-valve ventilation during cardiopulmonary resuscitation in adults with cardiac arrest: a systematic review and Bayesian meta-analysis.",
-      "journal": "Resuscitation",
-      "score": 9.2,
-      "topic": "cardiac_resus",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.699999999999999,
-        "cooldownPenalty": -1.5,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-24"
-    },
-    {
       "pmid": "42612901",
       "title": "Induction Agents for Tracheal Intubation of Critically Ill Patients: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
       "journal": "Chest",
@@ -1374,6 +1359,22 @@
       },
       "addedAt": "2026-12-24",
       "publishedAt": "2026-12-31"
+    },
+    {
+      "pmid": "42863592",
+      "title": "Mechanical versus manual bag-valve ventilation during cardiopulmonary resuscitation in adults with cardiac arrest: a systematic review and Bayesian meta-analysis.",
+      "journal": "Resuscitation",
+      "score": 9.2,
+      "topic": "cardiac_resus",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.699999999999999,
+        "cooldownPenalty": -1.5,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-24",
+      "publishedAt": "2027-01-01"
     }
   ],
   "rejected": [
@@ -1389,9 +1390,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "outcome": "published",
-    "publishedId": "42838500"
+    "publishedId": "42863592"
   },
-  "updatedAt": "2026-12-31"
+  "updatedAt": "2027-01-01"
 }
