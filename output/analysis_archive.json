@@ -8087,6 +8087,72 @@
         }
       ],
       "pdfLink": null
+    },
+    {
+      "date": "2027-01-02",
+      "pmid": "42612901",
+      "title": "Induction Agents for Tracheal Intubation of Critically Ill Patients: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
+      "title_ko": "중증 환자의 기관내삽관을 위한 유도(진정) 약제: 무작위대조시험의 체계적 문헌고찰 및 네트워크 메타분석",
+      "journal": "Chest",
+      "doi": "10.1016/j.chest.2026.07.5239",
+      "badge": "초록 + 웹보강",
+      "clinicalQuestion_ko": "응급실(ED), ICU, 수술실, 병원전 환경에서 기관내삽관을 받는 중증 성인 및 소아에서 여러 진정 유도 약제의 비교 효과와 안전성은 어떠한가?",
+      "pico": {
+        "population": "[International] critically ill adults or children undergoing endotracheal intubation; 21 RCTs enrolling 6,031 patients across ICU, ED, operating room, and prehospital settings, from databases searched from inception through December 10, 2025.",
+        "intervention": "Sedative (induction) agents compared in ≥ 2-arm RCTs — including ketamine and ketamine-propofol (ketofol) — used for endotracheal intubation of critically ill patients.",
+        "comparison": "Etomidate (reference comparator), and other sedative agents compared head-to-head within the network (e.g., ketamine, ketamine-propofol).",
+        "outcome": "Hemodynamic instability during intubation: compared with etomidate, more hemodynamic instability exists with ketamine (RR 1.31; 95% CI, 1.15-1.48; moderate certainty)."
+      },
+      "pico_ko": {
+        "population": "[다국가] 기관내삽관을 받는 중증 성인 또는 소아; ICU, ED, 수술실, 병원전 환경에 걸쳐 21개 RCT, 6,031명 환자 포함, 데이터베이스는 시작 시점부터 2025년 12월 10일까지 검색.",
+        "intervention": "중증 환자의 기관내삽관에 사용되는 진정(유도) 약제로, ketamine 및 ketamine-propofol(ketofol)을 포함하여 ≥ 2개 군 RCT에서 비교된 약제들.",
+        "comparison": "Etomidate(기준 비교약제), 그리고 네트워크 내에서 직접 비교된 기타 진정 약제(예: ketamine, ketamine-propofol).",
+        "outcome": "삽관 중 혈역학적 불안정성: etomidate와 비교해 ketamine에서 혈역학적 불안정성이 더 많음 (RR 1.31; 95% CI, 1.15-1.48; moderate certainty)."
+      },
+      "keyFindings": [
+        "Across 21 RCTs and 6,031 critically ill patients, ketamine was associated with MORE hemodynamic instability during intubation than etomidate (RR 1.31; 95% CI, 1.15-1.48; moderate certainty).",
+        "Ketamine-propofol may reduce hemodynamic instability versus both etomidate (RR 0.44; 95% CI, 0.27-0.72) and ketamine (RR 0.34; 95% CI, 0.21-0.56), but only at low certainty.",
+        "Etomidate caused more adrenal suppression than other agents and may increase the need for postintubation vasopressor initiation compared with ketamine (RR 0.80; 95% CI, 0.50-1.28; low certainty, CI crosses 1)."
+      ],
+      "keyFindings_ko": [
+        "21개 RCT, 6,031명의 중증 환자에서 ketamine은 etomidate보다 삽관 중 혈역학적 불안정성이 '더 많음'과 연관됨 (RR 1.31; 95% CI, 1.15-1.48; moderate certainty).",
+        "Ketamine-propofol은 etomidate(RR 0.44; 95% CI, 0.27-0.72) 및 ketamine(RR 0.34; 95% CI, 0.21-0.56) 모두에 비해 혈역학적 불안정성을 줄일 수 있으나 low certainty에 그침.",
+        "Etomidate는 다른 약제보다 부신 억제가 더 많았고, ketamine과 비교해 삽관 후 vasopressor 시작 필요성을 늘릴 수 있음 (RR 0.80; 95% CI, 0.50-1.28; low certainty, CI가 1을 포함)."
+      ],
+      "evidenceLevel": "Moderate",
+      "references": [
+        {
+          "label": "PubMed — PMID 42612901",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42612901/"
+        },
+        {
+          "label": "Journal (DOI) — 10.1016/j.chest.2026.07.5239",
+          "url": "https://doi.org/10.1016/j.chest.2026.07.5239"
+        },
+        {
+          "label": "웹 — PubMed entry (PMID 42612901)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42612901/"
+        },
+        {
+          "label": "웹 — SSRN listing (full author list and title confirmation)",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6586941"
+        }
+      ],
+      "fullText": null,
+      "fullTextSource": "abstract-only",
+      "dossier": [
+        {
+          "source": "PubMed entry (PMID 42612901)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42612901/",
+          "note": "웹보강 근거 (권위 소스)"
+        },
+        {
+          "source": "SSRN listing (full author list and title confirmation)",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6586941",
+          "note": "웹보강 근거 (권위 소스)"
+        }
+      ],
+      "pdfLink": null
     }
   ],
   "driveState": {
@@ -8207,7 +8273,8 @@
         "42378681"
       ],
       "2027-01": [
-        "42863592"
+        "42863592",
+        "42612901"
       ]
     },
     "fulltextLen": {
@@ -8216,7 +8283,7 @@
       "2026-10": 297559,
       "2026-11": 2050371,
       "2026-12": 2240073,
-      "2027-01": 677
+      "2027-01": 1280
     },
     "rootFolderId": "17BmQVjVylera5G-_HNeZexQEWtc8pR6A"
   }
