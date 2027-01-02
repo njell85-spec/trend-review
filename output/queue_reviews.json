@@ -547,23 +547,6 @@
       "status": "needsReview"
     },
     {
-      "pmid": "40768066",
-      "title": "Extracorporeal life support for adult patients with ARDS.",
-      "journal": "Intensive Care Med",
-      "score": 7.9,
-      "topic": "cardiac_resus",
-      "lowConfidence": false,
-      "addedAt": "2026-08-16",
-      "llmFit": {
-        "version": 1,
-        "score": 7,
-        "keep": true,
-        "reason": "성인 ARDS ECLS 종설, 소생·호흡 핵심",
-        "at": "2026-08-17T07:31:06.571Z"
-      },
-      "status": "queued"
-    },
-    {
       "pmid": "41051555",
       "title": "British societies guideline on the management of emergencies in patients on extracorporeal membrane oxygenation.",
       "journal": "Intensive Care Med",
@@ -19506,6 +19489,134 @@
           }
         ]
       }
+    },
+    {
+      "pmid": "40768066",
+      "title": "Extracorporeal life support for adult patients with ARDS.",
+      "journal": "Intensive Care Med",
+      "score": 7.9,
+      "topic": "cardiac_resus",
+      "lowConfidence": false,
+      "addedAt": "2026-08-16",
+      "llmFit": {
+        "version": 1,
+        "score": 7,
+        "keep": true,
+        "reason": "성인 ARDS ECLS 종설, 소생·호흡 핵심",
+        "at": "2026-08-17T07:31:06.571Z"
+      },
+      "status": "queued",
+      "publishedAt": "2027-01-02",
+      "card": {
+        "type": "review",
+        "paper": {
+          "pmid": "40768066",
+          "title": "Extracorporeal life support for adult patients with ARDS.",
+          "journal": "Intensive care medicine",
+          "pubDate": "2025-8-6",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40768066/",
+          "doi": "10.1007/s00134-025-08070-1"
+        },
+        "title_ko": "성인 ARDS 환자를 위한 체외생명유지술(ECLS)",
+        "scope_ko": "중증 호흡부전 성인 환자에서 정맥-정맥 체외막산소공급(VV ECMO)과 체외 이산화탄소 제거(ECCO2R)를 포함하는 체외생명유지술의 역할을 다루는 종설이다. 환자 선정, 개시 시점, 인공호흡·항응고 관리 등 현재 근거와 미해결 과제를 개관한다.",
+        "summary": [],
+        "summary_ko": [],
+        "sections": [
+          {
+            "heading_ko": "체외생명유지술(ECLS)의 개요 — VV ECMO와 ECCO2R",
+            "body_ko": "체외생명유지술(Extracorporeal Life Support, ECLS)은 중증 호흡부전 환자를 위한 '일시적(temporary)' 보조 수단으로, 정맥-정맥 체외막산소공급(venovenous extracorporeal membrane oxygenation, VV ECMO)과 체외 이산화탄소 제거(extracorporeal carbon dioxide removal, ECCO2R)를 포함한다.\n\n본 종설은 이 두 형태의 ECLS를 성인 급성호흡곤란증후군(ARDS) 환자에게 적용하는 문제를 다룬다. 여기까지가 본 논문 초록이 직접 밝히고 있는 범위이며, 아래 '참고: …'로 표시된 절들은 본문을 확보하지 못해 별도 2차 출처로 보강한 내용이다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "현재 근거와 최신 지침, 그리고 남아 있는 연구 과제",
+            "body_ko": "초록에 따르면, 현재의 데이터와 최근 지침(recent guidelines)은 '아주 중증의 호흡부전(very severe respiratory failure)'을 가진 '선별된(select)' 환자에서 VV ECMO 사용을 지지한다. 저자들은 이 기법이 '적절히 선별된(appropriately selected)' 환자에서 생존을 '향상시킬 수 있다(might improve survival)'고 서술하는데, 이 조건적·유보적 표현은 원문 그대로의 뉘앙스다. 즉 모든 중증 환자가 아니라 선별 기준을 충족하는 일부에서, 그리고 단정이 아니라 가능성의 수준에서 이득이 기대된다는 뜻이다.\n\n초록은 이어 다음 항목들이 '현재 진행 중인 연구 주제(a matter of ongoing research)'라고 명시한다: ① 환자 선정 기준(patient selection criteria), ② ECMO 개시 시점(timing of ECMO initiation), ③ 인공호흡(mechanical ventilation)과 항응고(anticoagulation)의 최적 관리, ④ 그 밖의 보조 치료 선택지(other adjunctive treatment options). 다시 말해 이 영역들은 아직 확정된 정답이 없는, 논쟁과 연구가 계속되는 부분임을 저자들이 분명히 하고 있다.",
+            "origin": "article"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): VV ECMO 환자 선정 기준과 역치 — EOLIA·CESAR",
+            "body_ko": "※ 아래는 본 2025년 논문 본문을 확보하지 못해, 같은 저자군(Schmidt·Combes 등)의 직전 ICM 종설(2020)에서 보강한 내용이다. 본 논문 자체의 서술이 아니다.\n\nEOLIA 시험의 등록 기준은 다음 중 하나였다: PaO2/FiO2 < 50 mmHg가 3시간 초과 지속, 또는 PaO2/FiO2 < 80 mmHg가 6시간 초과 지속, 또는 호흡수를 35회/분까지 올리고 고평부압(plateau pressure)을 ≤ 32 cmH2O로 유지했음에도 pH < 7.25이면서 PaCO2 ≥ 60 mmHg가 6시간 초과 지속.\n\nCESAR 시험은 18–65세, Murray 점수 > 3 또는 pH < 7.2이면서 가역성이 있을 수 있는(potentially reversible) 호흡부전 환자를 대상으로 했다. 직전 종설은 '이상적으로는 EOLIA 기준을 충족하는 환자에서' 폐보호환기와 복와위(prone positioning) 등 최적의 보존적 치료가 실패한 뒤 ECMO를 쓰는 것이라고 기술한다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) — 'Extracorporeal life support for adults with ARDS' (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) — 'Extracorporeal life support for adults with ARDS'",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): ECMO 개시 시점과 개시 전 인공호흡 기간",
+            "body_ko": "※ 직전 ICM 종설(2020, 동일 저자군)에서 보강한 내용이다.\n\nEOLIA 적격 요건은 개시 전 인공호흡 기간이 7일 이하일 것이었다. 직전 종설은 ECMO 적응이 될 때 이를 미루지 말고, 동시에 최적의 내과적 치료를 신속히 시행하라고 권고한다. 복와위를 적용하기 어려울 만큼 불안정하거나, 비전문 센터에서 안전한 이송이 필요한 경우에는 구조적(rescue) ECMO를 쓸 수 있다. 다만 중증 우심부전에 대한 구제(salvage) 목적 ECMO는 가능하면 피하라고 본다. 침습적 인공호흡이 7–10일을 넘긴 경우는 '상대적 금기(relative contraindication)'로 서술된다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): ECMO 중 인공호흡 관리",
+            "body_ko": "※ 직전 ICM 종설(2020, 동일 저자군)에서 보강한 내용이다.\n\nEOLIA식 ECMO 환기 설정(Table 2)은 다음과 같다: FiO2 0.3–0.5, PEEP > 10 cmH2O, 고평부압을 ≤ 24 cmH2O로 유지하도록 일회호흡량(VT)을 설정, 호흡수 10–30회/분. 목표는 '초(超)폐보호환기(ultra-protective ventilation)'이며, 호흡수를 10–15회/분 미만으로 낮추려면 깊은 진정과 신경근차단이 필요할 수 있다. 식도압(경폐압) 또는 EIT로 유도하는 개별화 PEEP은 유망하나 근거가 확정적이지 않고, ECMO 중 복와위는 RCT 확증이 필요하다고 서술된다. 저자들은 EOLIA 해석상 'ECMO의 주된 이득은 인공호흡기 유발 폐손상(VILI)을 완화하는 데 있다'고 본다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): 항응고",
+            "body_ko": "※ 직전 ICM 종설(2020, 동일 저자군)에서 보강한 내용이다.\n\n기본은 미분획 헤파린(unfractionated heparin)으로, 목표는 aPTT 40–55초 또는 anti-Xa 활성 0.2–0.3 IU/mL이다. COVID-19와 같은 과염증 상태나 혈관 손상이 있으면 목표치를 올려야 할 수 있으나 근거는 불명확하다고 기술된다. 헤파린 코팅 회로와 높은 ECMO 유량 덕분에 전신 항응고를 줄일 수 있게 되었다는 점도 언급된다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): 체외 이산화탄소 제거(ECCO2R)",
+            "body_ko": "※ 직전 ICM 종설(2020, 동일 저자군)에서 보강한 내용이다.\n\nECCO2R의 적응은 VT·고평부압·호흡수·구동압(driving pressure)·기계적 일률(mechanical power)을 낮춰 폐보호환기를 가능케 하는 것이며, 연구 환경 밖의 근거는 제한적이라고 서술된다. 약 400–1000 mL/분의 유량으로 CO2 생성의 약 20–70%를 제거할 수 있고 산소화 개선은 미미하며, 1–3 L/분 유량이면 대부분 환자의 CO2 생성을 거의 제거할 수 있다.\n\nSUPERNOVA 파일럿(중등도-중증 ARDS 95명)에서는 고평부압 27→24 cmH2O, VT 6→4 mL/kg, 호흡수 28→24회/분, 분당환기량 10→6 L/분으로 감소했고, 초폐보호 설정 도달률은 8시간 78%·24시간 82%였으며 PaCO2 상승은 20% 미만이었다. REST 시험(NCT02654327; V-V ECCO2R 대 VT 6 mL/kg 통상 환기, 1120명 계획)은 DSMB 권고로 모집이 중단되었고 직전 종설에는 결과가 제시되지 않았다. XTRAVENT(A-V ECCO2R, 79명)는 3 대 6 mL/kg PBW에서 60일 사망률이 유사했다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): 합병증",
+            "body_ko": "※ 직전 ICM 종설(2020, 동일 저자군)에서 보강한 내용이다.\n\n두개내출혈은 EOLIA에서 비교적 드물었으나 예후 불량과 연관되었고, 출혈성 뇌졸중 빈도는 양 군이 비슷했다. 개시 첫 24시간에 PaCO2가 20 mmHg/시보다 빠르게 떨어지면 신경학적 합병증과 연관되었다. 혈전·출혈·용혈이 발생하며, 혈전과 용혈은 저유량이나 ECCO2R에서 더 흔하다. ECCO2R 환자의 최대 40%에서 저산소혈증 악화가 나타났고, 고유량 장치에서 막(membrane) 혈전은 14%, 300–500 mL/분 저유량 장치에서 이상반응이 더 잦았다. 원내 감염 위험이 높아지고 항균제 약동학이 변한다. 6개월 생존자 중 불안 34%, 우울 25%, PTSD 증상 16%가 보고되었다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          },
+          {
+            "heading_ko": "[웹 보강] 참고(보강): 이탈(weaning)과 발관 기준",
+            "body_ko": "※ 직전 ICM 종설(2020, 동일 저자군)에서 보강한 내용이다.\n\n자가 폐기능이 적절한 산소화와 폐보호환기를 허용하면 이탈을 시작한다. 제시된 역치는 FiO2 ≤ 60%, 스윕 가스(sweep gas) < 8 L/분, VT ≥ 4.5 mL/kg PBW이면서 고평부압 ≤ 24 cmH2O 또는 구동압 ≤ 14 cmH2O이다. 이탈 시험은 스윕 가스를 끄고 시행한다. EOLIA 발관 기준은 FiO2 ≤ 60%에서 PaO2 ≥ 60 mmHg·SaO2 ≥ 90%, PaCO2 ≤ 50 mmHg 또는 pH ≥ 7.36, 호흡수 ≤ 28회/분, 고평부압 ≤ 28 cmH2O, 급성 폐성심 징후 없음이었다.\n— 보강 출처: Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군) (https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/)",
+            "origin": "augmented",
+            "sourceLabel": "Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          }
+        ],
+        "coverage": "abstract-only",
+        "coverageEvidence": {
+          "policyVersion": 1,
+          "inputFingerprint": "a97f04378d63a1927a0f9d970b35fcd9d8e187ee70dac18c9b3fad12ed5ae4c9",
+          "suppliedTextSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "suppliedTextChars": 0,
+          "suppliedTextSource": "abstract-only",
+          "generatedAt": "2027-01-02T02:19:45.232Z",
+          "resultFingerprint": "f5ad0ba44052f05f93c8b219e13bd50175f29d837242574e8aca100f904b97f9",
+          "modelReported": "abstract-only",
+          "coverage": "abstract-only",
+          "trustedWebSourceCount": 2,
+          "webRetrievalVerified": false
+        },
+        "fullTextSource": "abstract-only",
+        "practiceImpact_ko": "초록 수준에서 본 종설의 메시지는, '아주 중증'의 호흡부전 성인 중 선별 기준을 충족하는 일부에서 VV ECMO가 생존을 향상시킬 수 있으며 최근 지침도 이를 지지한다는 것이다 — 단, 단정이 아닌 조건부 이득이라는 원문의 유보를 유지해야 한다. 침상에서는 환자 선정, 개시 시점, ECMO 중 환기·항응고 관리가 여전히 미확정 연구 영역임을 전제로, 전문 센터에서 개별화해 결정해야 함을 시사한다. (개별 수치·역치는 본문을 확보하지 못해 본 논문 자체로는 확인하지 못했고, 위 '참고' 절의 구체치는 동일 저자군의 2020년 직전 종설에서 가져온 보강 자료다.)",
+        "sources": [
+          {
+            "label": "PubMed — PMID 40768066",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40768066/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1007/s00134-025-08070-1",
+            "url": "https://doi.org/10.1007/s00134-025-08070-1"
+          },
+          {
+            "label": "웹 — Europe PMC core 레코드 API (초록·저자·키워드 확인; DOI 10.1007/s00134-025-08070-1)",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00134-025-08070-1&resultType=core&format=json"
+          },
+          {
+            "label": "웹 — Schmidt, Combes 외, ICM 2020 직전 종설(동일 저자군, 본문 열람) — 'Extracorporeal life support for adults with ARDS'",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7605473/"
+          }
+        ]
+      }
     }
   ],
   "rejected": [
@@ -19563,9 +19674,9 @@
     }
   ],
   "lastRun": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "outcome": "published",
-    "publishedId": "42315625"
+    "publishedId": "40768066"
   },
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-02"
 }

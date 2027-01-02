@@ -3,21 +3,6 @@
   "track": "papers",
   "queue": [
     {
-      "pmid": "42612901",
-      "title": "Induction Agents for Tracheal Intubation of Critically Ill Patients: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
-      "journal": "Chest",
-      "score": 7.7,
-      "topic": "resp_airway",
-      "lowConfidence": true,
-      "selectionEvidence": {
-        "method": "metadata-with-topic-cooldown",
-        "rawScore": 7.6592,
-        "cooldownPenalty": 0,
-        "llmCalled": false
-      },
-      "addedAt": "2026-12-24"
-    },
-    {
       "pmid": "42474726",
       "title": "Prone positioning in ARDS.",
       "journal": "Intensive care medicine",
@@ -1495,6 +1480,22 @@
       },
       "addedAt": "2026-12-24",
       "publishedAt": "2027-01-01"
+    },
+    {
+      "pmid": "42612901",
+      "title": "Induction Agents for Tracheal Intubation of Critically Ill Patients: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "Chest",
+      "score": 7.7,
+      "topic": "resp_airway",
+      "lowConfidence": true,
+      "selectionEvidence": {
+        "method": "metadata-with-topic-cooldown",
+        "rawScore": 7.6592,
+        "cooldownPenalty": 0,
+        "llmCalled": false
+      },
+      "addedAt": "2026-12-24",
+      "publishedAt": "2027-01-02"
     }
   ],
   "rejected": [
@@ -1510,9 +1511,9 @@
     }
   ],
   "lastRun": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "outcome": "published",
-    "publishedId": "42863592"
+    "publishedId": "42612901"
   },
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-02"
 }

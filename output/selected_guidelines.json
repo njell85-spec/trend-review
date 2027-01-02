@@ -34464,7 +34464,7 @@
         "format-evidence",
         "publisher-evidence"
       ],
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 6,
@@ -38087,7 +38087,7 @@
         "format-evidence",
         "normative-evidence"
       ],
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 5,
@@ -41688,7 +41688,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "esc|artificial-intelligence-predicted-heart-failure",
       "supersedes": [],
       "llmFit": {
@@ -41845,7 +41845,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "unknown|american-society-gastrointestinal-endoscopy-role-endoscopy-acute-lower-gastrointestinal-bleeding",
       "supersedes": [],
       "llmFit": {
@@ -44222,7 +44222,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -45171,7 +45171,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "unknown|as-needed-inhaled-corticosteroids-asthma-official-american-thoracic-society-clinical-practice",
       "supersedes": [],
       "lineageReview": false,
@@ -46082,7 +46082,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "aha|forecasting-burden-cost-stroke-united-states-projections-by-sociodemographic-groups-through-from",
       "supersedes": [],
       "lineageReview": false,
@@ -47348,7 +47348,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "unknown|asia-pacific-heart-rhythm-society-aphrs-stroke-prevention-atrial-fibrillation-executive-summary",
       "supersedes": [],
       "lineageReview": false,
@@ -47418,7 +47418,7 @@
         "publisher-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "aha|comorbidities-medications-outcomes-heart-failure-by-cardiovascular-kidney-metabolic-disease-pattern-retrospective-real-world-analysis-under-acc-ada-asn",
       "supersedes": [],
       "lineageReview": false,
@@ -47571,80 +47571,13 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 3,
         "keep": false,
         "reason": "만성 유지투석 HDF 지침, 응급·중환자 급성처치와 무관",
         "at": "2026-12-08T07:15:06.969Z"
-      }
-    },
-    {
-      "id": "pmid:43191192",
-      "pmid": "43191192",
-      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
-      "pubDate": "2026 Dec 15",
-      "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "discoveredBy": [
-        "pubmed-topic"
-      ],
-      "discoveredAt": "2026-12-16T09:35:08.134Z",
-      "abstract": "",
-      "meshTerms": [],
-      "keywords": [
-        "acute respiratory distress syndrome",
-        "critical care",
-        "extracorporeal life support",
-        "extracorporeal membrane oxygenation",
-        "trauma",
-        "traumatic brain injury",
-        "veno-arterial ECMO",
-        "veno-venous ECMO"
-      ],
-      "doi": "10.1097/MAT.0000000000002936",
-      "pmcid": "",
-      "region": "eu",
-      "by": "org-name",
-      "signals": {
-        "guidelinePublicationType": false,
-        "pubmedPt": false,
-        "expandedTitle": true,
-        "approvedOrganization": false,
-        "approvedOrgPath": false,
-        "normativeContent": false,
-        "explicitRecommendation": false,
-        "officialDocument": false,
-        "organizationId": null
-      },
-      "priority": 7,
-      "breakdown": {
-        "authority": 0,
-        "topic": 4,
-        "recency": 2,
-        "scope": 0,
-        "confidence": 1
-      },
-      "organizationId": null,
-      "tier": null,
-      "topicMatched": true,
-      "status": "needsReview",
-      "verdict": "needsReview",
-      "documentType": "guideline",
-      "reasons": [
-        "insufficient-positive-evidence"
-      ],
-      "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
-      "llmFit": {
-        "version": 1,
-        "score": 9,
-        "keep": true,
-        "reason": "초록 없음, 제목 기준: 동일 외상 ECMO 지침(저널만 다름)",
-        "at": "2026-12-16T09:35:20.758Z"
       }
     },
     {
@@ -47710,7 +47643,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "unknown|ers-esrs-clinical-practice-continuous-positive-airway-pressure-treatment-adult-obstructive-sleep-apnoea",
       "supersedes": [],
       "lineageReview": false,
@@ -47918,7 +47851,7 @@
         "insufficient-positive-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 1,
@@ -47977,7 +47910,7 @@
         "commentary-or-evaluation"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48036,7 +47969,7 @@
         "conflicting-editorial-publication-type"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 3,
@@ -48093,11 +48026,11 @@
         "officialDocument": false,
         "organizationId": null
       },
-      "priority": 3.3339076449039395,
+      "priority": 3.3302392732141346,
       "breakdown": {
         "authority": 0,
         "topic": 0,
-        "recency": 1.3339076449039395,
+        "recency": 1.3302392732141346,
         "scope": 0,
         "confidence": 2
       },
@@ -48112,7 +48045,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 2,
@@ -48194,7 +48127,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -48268,7 +48201,7 @@
         "normative-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "llmFit": {
         "version": 1,
         "score": 4,
@@ -48332,7 +48265,7 @@
       "organizationId": null,
       "tier": null,
       "topicMatched": true,
-      "status": "needsReview",
+      "status": "queued",
       "verdict": "guideline",
       "documentType": "guideline",
       "reasons": [
@@ -48341,7 +48274,7 @@
         "official-evidence"
       ],
       "attempts": 0,
-      "lastSeenAt": "2027-01-01T02:02:39.362Z",
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
       "lineageKey": "unknown|hrs-use-artificial-intelligence-journey-patient-with-atrial-fibrillation",
       "supersedes": [],
       "lineageReview": false,
@@ -71009,6 +70942,134 @@
         ]
       },
       "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "pmid:43191192",
+      "pmid": "43191192",
+      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
+      "pubDate": "2026 Dec 15",
+      "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "discoveredBy": [
+        "pubmed-topic"
+      ],
+      "discoveredAt": "2026-12-16T09:35:08.134Z",
+      "abstract": " These guidelines are intended for educational use to build the knowledge of physicians and other health professionals in assessing the conditions and managing the treatment of patients undergoing extracorporeal life support (ECLS)/ECMO and describe what is believed to be useful and safe practice for ECLS and ECMO. The aim of clinical guidelines was to help clinicians make informed decisions about their patients. However, adherence to a guideline does not guarantee a successful outcome. Healthcare professionals must make their own treatment decisions about care on a case-by-case basis, after consultation with their patients, using their clinical judgment, knowledge, and expertise. These guidelines do not take the place of physicians’ and other health professionals’ judgment in diagnosing and treatment of patients. These guidelines are not intended to and should not be interpreted as setting a standard of care or being deemed inclusive of all proper methods of care nor exclusive of other methods of care directed at obtaining the same results. The ultimate judgment must be made by the physician and other health professionals and the patient considering all the circumstances presented by the individual patient, and the known variability and biologic behavior of the clinical condition. These guidelines reflect the data at the time the guidelines were prepared; the results of subsequent studies or other information may cause revisions to the recommendations in these guidelines to be prudent to reflect new data, but ELSO is under no obligation to provide updates. In no event will ELSO be liable for any decision made or action taken in reliance upon the information provided through these guidelines.",
+      "meshTerms": [],
+      "keywords": [
+        "acute respiratory distress syndrome",
+        "critical care",
+        "extracorporeal life support",
+        "extracorporeal membrane oxygenation",
+        "trauma",
+        "traumatic brain injury",
+        "veno-arterial ECMO",
+        "veno-venous ECMO"
+      ],
+      "doi": "10.1097/MAT.0000000000002936",
+      "pmcid": "PMC13932334",
+      "region": "eu",
+      "by": "org-name",
+      "signals": {
+        "guidelinePublicationType": false,
+        "pubmedPt": false,
+        "expandedTitle": true,
+        "approvedOrganization": false,
+        "approvedOrgPath": false,
+        "normativeContent": true,
+        "explicitRecommendation": true,
+        "officialDocument": false,
+        "organizationId": null
+      },
+      "priority": 8,
+      "breakdown": {
+        "authority": 0,
+        "topic": 4,
+        "recency": 2,
+        "scope": 0,
+        "confidence": 2
+      },
+      "organizationId": null,
+      "tier": null,
+      "topicMatched": true,
+      "status": "current",
+      "verdict": "guideline",
+      "documentType": "guideline",
+      "reasons": [
+        "format-evidence",
+        "normative-evidence"
+      ],
+      "attempts": 0,
+      "lastSeenAt": "2027-01-02T02:09:41.335Z",
+      "llmFit": {
+        "version": 1,
+        "score": 9,
+        "keep": true,
+        "reason": "초록 없음, 제목 기준: 동일 외상 ECMO 지침(저널만 다름)",
+        "at": "2026-12-16T09:35:20.758Z"
+      },
+      "lineageKey": "unknown|elso-aast-grade-consensus-extracorporeal-membrane-oxygenation-trauma-patients-developed-collaboration-with-european-society-trauma-emergency-surgery",
+      "supersedes": [],
+      "lineageReview": false,
+      "lineageReason": "no-matching-lineage",
+      "card": {
+        "type": "guideline",
+        "paper": {
+          "pmid": "43191192",
+          "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
+          "journal": "ASAIO journal (American Society for Artificial Internal Organs : 1992)",
+          "pubDate": "2026 Dec 15",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43191192/",
+          "doi": "10.1097/MAT.0000000000002936"
+        },
+        "org": "ELSO/AAST/ESTES",
+        "version": "2026",
+        "title_ko": "외상 환자에서의 체외막산소화(ECMO)에 관한 ELSO/AAST 2026 GRADE 합의 가이드라인 (유럽외상응급외과학회[ESTES] 공동 개발)",
+        "scope_ko": "중증 외상 환자에서 난치성 호흡부전(외상성 ARDS)·심인성 쇼크·외상성 심정지에 대한 손상통제(damage-control) 소생 보조수단으로서 VV/VA ECMO의 역할을 다룬다. 환자 선택, 호흡 보조, 화상·흡입 손상, 심장 보조, 항응고, 외상성 뇌손상(TBI), 수술 전후 보조, 이송, 소아 외상을 포괄하며, ECMO를 지혈·수술·중환자치료를 대체하는 것이 아니라 확정적 외상 치료를 촉진하는 보완 요법으로 규정한다.",
+        "summary": [
+          "Patient selection: Consider ECMO in trauma patients with potentially survivable injuries who fail or are too unstable for conventional therapy, as a complement to (not a delay of) hemorrhage control; ideally initiate/manage at centers with trauma surgery, critical care, ECLS and anticoagulation expertise, or transfer early (strong recommendation, very low certainty).",
+          "Adult trauma-related ARDS: Consider early VV ECMO as a bridge to recovery, allowing lung-protective ventilation, for severe ARDS not improving with optimal ventilation and rescue adjuncts, after multidisciplinary discussion (strong recommendation, low/very low certainty).",
+          "Burn and isolated inhalation injury: Use timely VV ECMO at experienced burn and ECMO centers for burn patients with severe ARDS and a high likelihood of survival, and for isolated inhalation injury with severe refractory ARDS and favorable neurologic prognosis (strong recommendation, very low certainty).",
+          "Traumatic cardiac arrest: Consider VA ECMO as a salvage strategy for refractory arrest with short downtime and potentially reversible injury, but it must NOT delay hemorrhage control or resuscitative thoracotomy (conditional recommendation, very low certainty).",
+          "Cardiogenic shock: Consider VA ECMO only after or alongside urgent hemorrhage control, as a bridge to stabilization or definitive intervention (conditional recommendation, very low certainty).",
+          "Anticoagulation: Consider systemic anticoagulation once bleeding risk is acceptable; in high-bleeding-risk patients favor delayed, low-dose or heparin-sparing strategies (e.g., PTT ~1.5–2.0× baseline), recognizing anticoagulant-coated circuits have reduced the need for heavy anticoagulation (conditional recommendation, very low certainty).",
+          "Traumatic brain injury: Consider VV ECMO at experienced centers for combined TBI with refractory hypoxemia/hypercapnia, using minimized/individualized anticoagulation, tight CO2 control (avoiding abrupt shifts), and neuromonitoring (conditional recommendation, low certainty).",
+          "Perioperative, transport and pediatric: Pre-/intraoperative VV ECMO as a bridge to airway and thoracic surgery when experienced clinicians are immediately available (strong, very low); cannulation by an experienced ECMO team then transport to a trauma+ECMO center for survivable severe ARDS (strong, very low); pediatric trauma patients can be considered for ECMO at specialized pediatric centers (conditional, low certainty)."
+        ],
+        "summary_ko": [
+          "환자 선택: 생존 가능성이 있는 손상을 가졌으나 통상 치료에 실패했거나 너무 불안정한 외상 환자에서 ECMO를 고려한다. 지혈을 지연시키지 않고 보완하는 수단으로 쓰며, 외상외과·중환자의학·ECLS·항응고 전문성을 갖춘 센터에서 시작·관리하거나 조기에 전원한다 (강한 권고, 매우 낮은 확실성).",
+          "성인 외상성 ARDS: 최적 환기·구조요법에도 호전되지 않는 중증 ARDS에서, 다학제 논의 후 폐보호환기를 가능케 하는 회복 교량으로서 조기 VV ECMO를 고려한다 (강한 권고, 낮음/매우 낮은 확실성).",
+          "화상 및 단독 흡입 손상: 중증 ARDS와 높은 생존 가능성을 가진 화상 환자, 그리고 난치성 중증 ARDS에 신경학적 예후가 양호한 단독 흡입 손상 환자에서, 경험 있는 화상·ECMO 센터에서 적시에 VV ECMO를 시행한다 (강한 권고, 매우 낮은 확실성).",
+          "외상성 심정지: 짧은 무맥박 시간(downtime)과 가역적 손상이 있는 난치성 심정지에서 구조요법으로 VA ECMO를 고려하되, 지혈이나 소생적 개흉술을 지연시켜서는 안 된다 (조건부 권고, 매우 낮은 확실성).",
+          "심인성 쇼크: 긴급 지혈 이후 또는 병행하는 경우에 한해, 안정화 또는 확정적 치료로의 교량으로 VA ECMO를 고려한다 (조건부 권고, 매우 낮은 확실성).",
+          "항응고: 출혈 위험이 수용 가능해지면 전신 항응고를 고려하고, 고출혈위험 환자에서는 지연·저용량·헤파린 절약 전략(예: PTT 기저치의 약 1.5–2.0배)을 선호한다. 항응고 코팅 회로가 고강도 항응고 필요성을 줄였음을 반영한다 (조건부 권고, 매우 낮은 확실성).",
+          "외상성 뇌손상(TBI): 난치성 저산소혈증/고탄산혈증이 동반된 TBI에서 경험 있는 센터에서 VV ECMO를 고려하며, 최소화·개별화된 항응고, 급격한 변동을 피하는 엄격한 CO2 조절, 신경모니터링을 병행한다 (조건부 권고, 낮은 확실성).",
+          "수술 전후·이송·소아: 경험 있는 임상의가 즉시 가용할 때 기도·흉부 수술의 교량으로 수술 전/중 VV ECMO를 시행(강함, 매우 낮음), 생존 가능한 중증 ARDS에서는 경험 있는 ECMO 팀이 캐뉼러 삽입 후 외상+ECMO 센터로 이송(강함, 매우 낮음), 소아 외상 환자는 전문 소아 센터에서 ECMO를 고려할 수 있다(조건부, 낮은 확실성)."
+        ],
+        "keyChanges": [],
+        "changesUnavailable": true,
+        "augmentedSections": [],
+        "fullTextSource": "PMC",
+        "practiceImpact": "This reframes ECMO in trauma from a last-resort rescue to an early, proactive damage-control adjunct in carefully selected patients — EM/CCM teams should consult or transfer to an experienced trauma-ECMO center early rather than waiting for conventional therapy to fully fail, and should treat TBI, coagulopathy, burns and even refractory traumatic cardiac arrest as potentially ECMO-eligible rather than automatic contraindications. Crucially, ECMO must never delay hemorrhage control, resuscitative thoracotomy, or definitive operative management; cannulation should proceed only after or in parallel with bleeding control. Because anticoagulant-coated circuits now permit delayed, low-dose, or heparin-free strategies, bleeding risk should no longer by itself exclude trauma patients from support. All recommendations rest on low/very low certainty observational data, so multidisciplinary, case-by-case decisions with explicit futility assessment remain essential.",
+        "practiceImpact_ko": "외상에서 ECMO를 '최후의 구조수단'이 아니라 선별된 환자에서 조기에 적극적으로 쓰는 손상통제 보조수단으로 재정의한다. 응급·중환자팀은 통상 치료가 완전히 실패할 때까지 기다리지 말고 조기에 경험 있는 외상-ECMO 센터에 자문·전원해야 하며, TBI·응고장애·화상·심지어 난치성 외상성 심정지도 자동 금기가 아니라 잠재적 ECMO 적응으로 보아야 한다. 다만 ECMO는 지혈·소생적 개흉술·확정적 수술을 절대 지연시켜서는 안 되며, 캐뉼러 삽입은 출혈 조절 이후 또는 병행해서만 진행한다. 항응고 코팅 회로로 지연·저용량·헤파린 없는 전략이 가능해졌으므로 출혈 위험만으로 외상 환자를 보조 대상에서 배제하지 않는다. 모든 권고는 낮음/매우 낮은 확실성의 관찰 근거에 기반하므로, 명확한 무용성(futility) 평가를 포함한 다학제적 개별 판단이 여전히 필수적이다.",
+        "sources": [
+          {
+            "label": "PubMed — PMID 43191192",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43191192/"
+          },
+          {
+            "label": "Journal (DOI) — 10.1097/MAT.0000000000002936",
+            "url": "https://doi.org/10.1097/MAT.0000000000002936"
+          },
+          {
+            "label": "웹 — ELSO/AAST 2026 GRADE Consensus Guideline on ECMO for Trauma Patients — full text (PMC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885727/"
+          }
+        ]
+      },
+      "publishedAt": "2027-01-02"
     }
   ],
   "rejected": [
@@ -76877,7 +76938,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "discoveredAt": "2027-01-02T02:09:31.643Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [
@@ -76910,7 +76971,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "discoveredAt": "2027-01-02T02:09:31.643Z",
       "abstract": "",
       "meshTerms": [],
       "keywords": [],
@@ -76937,7 +76998,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "discoveredAt": "2027-01-02T02:09:31.643Z",
       "abstract": "",
       "meshTerms": [
         "Heart Failure",
@@ -76970,7 +77031,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "discoveredAt": "2027-01-02T02:09:31.643Z",
       "abstract": "BACKGROUND: Guideline-directed medical therapy at hospital discharge is crucial for secondary prevention following acute coronary syndrome (ACS), but real-world adherence is poorly reported in low- and middle-income settings. The study assessed adherence to guideline-recommended discharge therapy of the European Society of Cardiology and identified determinants of total adherence.\nPATIENTS AND METHODS: This was a prospective observational study that comprised 345 consecutive persons who were discharged with proven ACS from Assiut University Heart Hospital, Egypt, between April 2022 and March 2023. Adherence was defined as prescription of aspirin, a P2Y12 inhibitor, a statin, a beta-blocker, and an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker unless contraindicated. Chi-square test, Fisher's exact test and independent-samples t-test were employed as appropriate. Independent predictors were identified by multivariable binary logistic regression. Model calibration was evaluated using the Hosmer-Lemeshow test and Killip class discrimination was evaluated using receiver operating characteristic analysis. Sensitivity analysis considered a more strict definition of prescription-only.\nRESULTS: Of the 345, 305 (88.4%) had STEM patients had STEMI, 29 (8.4%) NSTEMI, and 11 (3.2%) UA. Complete five-medication therapy was prescribed to 263 patients (76.2%), whereas 82 patients (23.8%) did not receive all five medication classes. All patients were prescribed aspirin P2Y12 inhibitors, and statins, followed by ACE inhibitors/ARBs (91.0%), and beta-blockers (81.7%). Higher Killip class was an independent predictor of lower adherence (OR = 0.241, 95% CI 0.118-0.492; P < 0.001). Calibration was acceptable (P = 0.265), but discrimination was poor (AUC = 0.623). Results of sensitivity analysis were similar. P2Y12 inhibitor choice differed substantially by ACS subtype and in-hospital care method.\nCONCLUSION: Overall adherence was high although gaps persisted in beta-blocker use and complete five-drug therapy-targeted interventions to optimize discharge prescribing among clinically severe patients.",
       "meshTerms": [],
       "keywords": [
@@ -77003,7 +77064,7 @@
       "discoveredBy": [
         "pubmed-topic"
       ],
-      "discoveredAt": "2027-01-01T02:02:29.387Z",
+      "discoveredAt": "2027-01-02T02:09:31.643Z",
       "abstract": "AIMS: The 2025 American Society of Echocardiography guidelines introduced a revised algorithm for grading left ventricular (LV) diastolic dysfunction (DD), but their performance in heart failure with reduced ejection fraction (HFrEF) remains uncertain. We assessed concordance between the 2025 and 2016 criteria and evaluated their comparative clinical and prognostic utility.\nMETHODS AND RESULTS: We retrospectively analyzed 700 stable outpatients with HFrEF in sinus rhythm. The primary endpoint was all-cause death or HF hospitalization. According to the 2025 criteria, 97 patients (14%) had no DD, whereas 218 (31%), 269 (38%), and 116 (17%) had grade 1, 2, and 3 DD, respectively. By contrast, the 2016 criteria classified 340 patients (49%) as grade 1, 136 (19%) as grade 2, and 224 (32%) as grade 3. Overall, 231 patients (33%) were reclassified, with poor concordance between algorithms (κ= -0.322, P<0.001). With the 2025 classification, worse DD was associated with older age, more advanced NYHA class, higher NT-proBNP, greater diuretic use, and shorter 6-minute walk distance (all P<0.001). Walking distance declined progressively across all adjacent 2025 categories (P< 0.001), whereas the 2016 criteria did not distinguish grade 2 from grade 3 (P=0.277). During a median follow-up of 41 (IQR, 20-67) months, 293 patients reached the primary endpoint. Grade 2 and grade 3 DD independently predicted outcome with both the 2016 criteria and the 2025 criteria, with comparable discrimination.\nCONCLUSION: In chronic stable HFrEF, the 2025 DD criteria substantially reclassify patients, provide more refined clinical and functional stratification, and preserve independent prognostic value.",
       "meshTerms": [],
       "keywords": [
@@ -77075,9 +77136,9 @@
     ]
   },
   "lastRun": {
-    "runId": "trend_review_20270101_110000:guideline:2027-01-01",
+    "runId": "trend_review_20270102_110741:guideline:2027-01-02",
     "outcome": "published",
-    "publishedId": "pmid:43258659",
+    "publishedId": "pmid:43191192",
     "manifest": {
       "pubmed": {
         "queries": [
@@ -77102,15 +77163,15 @@
             "error": null
           }
         ],
-        "mergedTotal": 119,
+        "mergedTotal": 118,
         "overlapCount": 0,
         "ptOnlyCount": 3,
         "expandedOnlyCount": 5,
         "oldestFetchedDate": "2026",
         "newestFetchedDate": "2027 Mar",
         "window": {
-          "minDate": "2026/12/02",
-          "maxDate": "2027/01/01"
+          "minDate": "2026/12/03",
+          "maxDate": "2027/01/02"
         },
         "retmax": 60,
         "topics": [
@@ -77118,8 +77179,8 @@
             "id": "pubmed-topic:cardiac_resus",
             "label": "심혈관·소생",
             "succeeded": true,
-            "totalFound": 50,
-            "idsFetched": 50,
+            "totalFound": 48,
+            "idsFetched": 48,
             "truncated": false,
             "error": null
           },
@@ -77136,8 +77197,8 @@
             "id": "pubmed-topic:resp_airway",
             "label": "호흡·기도·기계환기",
             "succeeded": true,
-            "totalFound": 8,
-            "idsFetched": 8,
+            "totalFound": 9,
+            "idsFetched": 9,
             "truncated": false,
             "error": null
           },
@@ -77214,7 +77275,7 @@
             "error": null
           }
         ],
-        "topicOnlyCount": 111,
+        "topicOnlyCount": 110,
         "ptPmids": [
           "43186338",
           "43171626",
@@ -77223,9 +77284,9 @@
         "supersetCheckable": true,
         "enrichment": {
           "attempted": true,
-          "requested": 119,
-          "enriched": 119,
-          "withAbstract": 94,
+          "requested": 118,
+          "enriched": 118,
+          "withAbstract": 95,
           "error": null
         }
       },
@@ -77278,10 +77339,8 @@
       ],
       "collectionError": null,
       "fit": {
-        "scored": 3,
-        "batches": 1,
-        "failed": 0,
-        "error": null
+        "skipped": "nothing-unscored",
+        "scored": 0
       },
       "scopeExclusions": [
         {
@@ -77594,8 +77653,22 @@
         },
         {
           "stage": "region",
+          "pmid": "43051249",
+          "title": "Meta-Analyses of Observational Studies: Principles, Challenges, and Recommendations.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
           "pmid": "43032439",
           "title": "Recommendations on the Use of Computed Tomography in Severe Asthma: A Consensus Document.",
+          "region": null,
+          "reason": "지역 판정 불가 (unknown)"
+        },
+        {
+          "stage": "region",
+          "pmid": "43264625",
+          "title": "Reducing ethnic disparities in vaccination: policy recommendations from understanding influenza and COVID-19 vaccine hesitancy.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77652,13 +77725,6 @@
           "stage": "region",
           "pmid": "43160526",
           "title": "Evolution in the management of acute cholecystitis and concomitant choledocholithiasis in Spain (2013-2023): impact of the Tokyo Guidelines 2018.",
-          "region": null,
-          "reason": "지역 판정 불가 (unknown)"
-        },
-        {
-          "stage": "region",
-          "pmid": "43159768",
-          "title": "Vaginal Estrogen for Urinary Tract Infection Prevention: A Narrative Review of Evidence, Guidelines, and Regulatory Gaps.",
           "region": null,
           "reason": "지역 판정 불가 (unknown)"
         },
@@ -77899,19 +77965,19 @@
         }
       ],
       "decisions": {
-        "queued": 176,
-        "needsReview": 490,
+        "queued": 177,
+        "needsReview": 488,
         "rejected": 145,
         "superseded": 0
       },
       "publish": {
         "attempted": true,
-        "candidateId": "pmid:43258659",
+        "candidateId": "pmid:43191192",
         "analyzed": true,
         "stateContainsPublishedId": true
       }
     }
   },
-  "updatedAt": "2027-01-01T02:05:14.423Z",
+  "updatedAt": "2027-01-02T02:11:51.862Z",
   "configVersion": "guideline-v2"
 }
